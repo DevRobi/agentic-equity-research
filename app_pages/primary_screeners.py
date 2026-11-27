@@ -46,6 +46,14 @@ def show(table, key, height=None, source=None):
         send_to_research_button(table, event.selection.rows, key, source)
 
 
+VIEWS = ['Strategy screens', 'Quality screen']
+view = st.segmented_control('View', VIEWS, default=VIEWS[0], key='primary_view', label_visibility='collapsed') or VIEWS[0]
+if view == 'Quality screen':
+    # Hand-picked quality businesses below 10x FCF (app_pages/quality.py), shown here rather than as its own tab.
+    exec(compile((Path(__file__).parent / 'quality.py').read_text(), str(Path(__file__).parent / 'quality.py'), 'exec'),
+         {'__name__': '__main__', '__file__': str(Path(__file__).parent / 'quality.py')})
+    st.stop()
+
 if not MODULE.exists():
     st.info(f'primary_screens.py not found in {FOLDER}.', icon=':material/info:')
     st.stop()

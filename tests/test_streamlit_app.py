@@ -34,7 +34,8 @@ class StreamlitAppSmokeTest(unittest.TestCase):
         at = self.app()
         self.assertEqual(at.title[0].value, 'Research')
         self.assertEqual(at.button[0].label, 'Research these stocks') if at.button else None
-        for page, expected in (('app_pages/quality.py', 'Quality universe'), ('app_pages/ask.py', None),
+        at.session_state['primary_view'] = 'Quality screen'  # the quality screen lives inside Primary screeners
+        for page, expected in (('app_pages/primary_screeners.py', 'Quality universe'), ('app_pages/ask.py', None),
                                ('app_pages/results.py', None)):
             at.switch_page(page).run()
             self.assertEqual([e.message for e in at.exception], [], page)

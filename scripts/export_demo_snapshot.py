@@ -53,7 +53,7 @@ MEDIA = re.compile(r'(^|\.)(yahoo\.com|fool\.com|tradingview\.com|quiverquant\.c
                    r'bloomberg\.com|marketwatch\.com|cnbc\.com|ft\.com|wsj\.com|barrons\.com|zacks\.com|'
                    r'benzinga\.com|globenewswire\.com|prnewswire\.com|businesswire\.com|accessnewswire\.com|'
                    r'simplywall\.st|morningstar\.com|nasdaq\.com|msn\.com|google\.com|ncbi\.nlm\.nih\.gov)$')
-PAGE_PATHS = ['research', 'results', 'ask', 'quality', 'primary_screeners', 'screeners']
+PAGE_PATHS = ['research', 'results', 'ask', 'primary_screeners', 'screeners', 'quality']
 REDIRECT = ('<!doctype html><meta charset="utf-8"><title>Agentic Equity Research</title>'
             '<meta http-equiv="refresh" content="0; url=../"><a href="../">Open the app</a>\n')
 ALT_ROWS = 150      # rows kept per alternative-screener table
@@ -291,9 +291,9 @@ def main(argv=None):
     (out / 'index.html').write_text(page.replace('{{STLITE_VERSION}}', STLITE_VERSION).replace('{{APP_VERSION}}', version))
     # Streamlit puts the page in the URL (.../quality); a static host has no such file, so a reload there
     # would 404. A stub per page sends the visitor back to the app.
-    for name in PAGE_PATHS:
+    for name in PAGE_PATHS:  # each stub reopens that tab (quality opens inside Primary screeners)
         (out / name).mkdir(exist_ok=True)
-        (out / name / 'index.html').write_text(REDIRECT)
+        (out / name / 'index.html').write_text(REDIRECT.replace('url=../', f'url=../?tab={name}').replace('href="../"', f'href="../?tab={name}"'))
 
     if args.samples:
         from equity_research import memo_report

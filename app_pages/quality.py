@@ -1,4 +1,4 @@
-"""Quality screen: hand-picked quality businesses flagged below 10x FY FCF."""
+"""Quality screen: hand-picked quality businesses flagged below 10x FY FCF. Shown as a view inside Primary screeners."""
 import io
 
 import pandas as pd
