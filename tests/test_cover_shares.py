@@ -2,7 +2,7 @@ import sqlite3
 import unittest
 from unittest import mock
 
-from sid_research import autonomous_valuation as av
+from equity_research import autonomous_valuation as av
 
 
 def db_with(texts):

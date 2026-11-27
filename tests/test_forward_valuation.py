@@ -3,9 +3,9 @@ from copy import deepcopy
 import tempfile
 import unittest
 from unittest.mock import patch
-from sid_research import agentic_profile,agentic_valuation,autonomous_valuation,document_research,driver_dcf,investment_memo
+from equity_research import agentic_profile,agentic_valuation,autonomous_valuation,document_research,driver_dcf,investment_memo
 from tests.test_agentic_strategy import spec,market
-from sid_research import valuation_audit
+from equity_research import valuation_audit
 
 
 def delayed_improvement():
@@ -113,7 +113,7 @@ class ForwardValuationTests(unittest.TestCase):
                 answer.pop('failure_case');answer.pop('failure_assumptions');answer.pop('failure_basis')
             return answer
         check=lambda candidate:agentic_valuation.validate_spec(candidate,market(),[],candidate['periods'],require_forward_path=True)
-        with patch('sid_research.document_research.app.call_model',side_effect=provider):
+        with patch('equity_research.document_research.app.call_model',side_effect=provider):
             result=document_research.call_json(None,'TEST','Choose scenarios','Source notes',32000,check)
         self.assertEqual(len(requests),2)
         feedback=requests[1]['messages'][-1]['content']

@@ -1,6 +1,6 @@
 import tempfile,unittest
 from unittest.mock import patch
-from sid_research import app,improvement,research_sources as src,news_articles as news
+from equity_research import app,improvement,research_sources as src,news_articles as news
 
 TEXT='Vishay Precision develops force sensors for industrial measurement. Customer qualification and product adoption determine manufacturing demand and capacity utilization. '
 HTML=('<html><head><title>Vishay Precision launches new sensors</title><meta property="article:published_time" content="2026-01-01T12:00:00Z"></head><body><article><h1>Vishay Precision launches new sensors</h1>'+''.join('<p>'+TEXT+str(i)+'</p>' for i in range(12))+'</article></body></html>').encode()
@@ -33,10 +33,10 @@ class ArticleTests(unittest.TestCase):
   for raw in [b'<title>Just a moment</title>',b'<html>Subscribe</html>']:
    with self.assertRaises(ValueError):news.extract(raw,'https://example.com')
  def test_google_destination_validated(self):
-  with patch('sid_research.news_articles.app.public_url') as guard,patch('googlenewsdecoder.gnewsdecoder',return_value={'success':True,'decoded_url':'https://publisher.example/article'}):
+  with patch('equity_research.news_articles.app.public_url') as guard,patch('googlenewsdecoder.gnewsdecoder',return_value={'success':True,'decoded_url':'https://publisher.example/article'}):
    self.assertEqual(news.resolve('https://news.google.com/rss/articles/id'),'https://publisher.example/article')
    self.assertEqual(guard.call_count,2)
  def test_robots_disallow_stops_publisher_fetch(self):
-  with patch('sid_research.news_articles.app.public_url'),patch('sid_research.news_articles.app.fetch',return_value=b'User-agent: *\nDisallow: /private'):
+  with patch('equity_research.news_articles.app.public_url'),patch('equity_research.news_articles.app.fetch',return_value=b'User-agent: *\nDisallow: /private'):
    client=news.PublisherClient()
    with self.assertRaisesRegex(ValueError,'disallows'):client.allowed('https://example.com/private/article')

@@ -1,5 +1,5 @@
 import json,tempfile,unittest
-from sid_research import app,improvement,free_news as news,research_sources as src
+from equity_research import app,improvement,free_news as news,research_sources as src
 
 class FreeNewsTests(unittest.TestCase):
  def setUp(self):

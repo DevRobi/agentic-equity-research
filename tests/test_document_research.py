@@ -7,7 +7,7 @@ from unittest.mock import patch
 
 from pypdf import PdfWriter
 
-from sid_research import app,disclosures,document_research as research,improvement,investment_memo,valuation
+from equity_research import app,disclosures,document_research as research,improvement,investment_memo,valuation
 
 
 class DocumentResearchTests(unittest.TestCase):
@@ -128,7 +128,7 @@ class DocumentResearchTests(unittest.TestCase):
    else:raise AssertionError('Unexpected prompt')
    return validator(value)
   jid=research.enqueue(self.db,['TEST'],profile='standard')[0]
-  with patch.object(research,'collect_sources',return_value=[]),patch.object(research,'market_snapshot',return_value=self.market()),patch.object(research.app,'call_model',side_effect=model),patch('sid_research.retrieval.index',side_effect=AssertionError('RAG must not run')),patch('sid_research.document_pipeline.prepare_company',side_effect=AssertionError('Docling must not run')):
+  with patch.object(research,'collect_sources',return_value=[]),patch.object(research,'market_snapshot',return_value=self.market()),patch.object(research.app,'call_model',side_effect=model),patch('equity_research.retrieval.index',side_effect=AssertionError('RAG must not run')),patch('equity_research.document_pipeline.prepare_company',side_effect=AssertionError('Docling must not run')):
    research.run_job(self.db,self.tmp.name,jid)
   job=self.db.execute('SELECT * FROM document_research_jobs WHERE id=?',(jid,)).fetchone()
   self.assertEqual(job['status'],'complete',job['message'])
@@ -150,7 +150,7 @@ class ReadingCapTests(unittest.TestCase):
     def test_large_archives_read_key_documents_in_full(self):
         import tempfile
         from unittest import mock
-        from sid_research import document_research as d
+        from equity_research import document_research as d
         docs = [dict(doc_type=kind, published_at=f'2026-{1 + i % 12:02d}-01', id=f'{kind}{i}')
                 for kind in ('annual', 'interim', 'results', 'announcement', 'other') for i in range(12)]
         with mock.patch.object(d, '_all_documents', return_value=docs):

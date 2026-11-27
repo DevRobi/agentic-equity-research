@@ -7,7 +7,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from sid_research import document_research as research
+from equity_research import document_research as research
 
 
 class ParallelReadingTests(unittest.TestCase):

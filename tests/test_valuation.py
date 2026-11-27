@@ -2,7 +2,7 @@ import unittest
 
 import pandas as pd
 
-from sid_research import valuation
+from equity_research import valuation
 
 
 class ValuationTests(unittest.TestCase):

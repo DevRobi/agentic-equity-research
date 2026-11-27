@@ -1,7 +1,7 @@
 import tempfile
 import unittest
 from datetime import date
-from sid_research import panic, app
+from equity_research import panic, app
 
 class PanicTests(unittest.TestCase):
     def row(self,**changes):

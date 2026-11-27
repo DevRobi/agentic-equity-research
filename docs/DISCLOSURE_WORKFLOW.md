@@ -11,9 +11,9 @@ For each issuer, gather its latest annual report and roughly two years of interi
 SEC sources accept `backfill_since: "2024-01-01"` and `max_history_files: 100`. Polling registers all forms returned, including amendments; it no longer filters forms. Collection enumerates HTML/PDF documents in each accession directory. XML/XBRL data and images are not independently interpreted. Other global regulators require manual document imports or registered feeds for now.
 
 ```sh
-python3 -m sid_research poll /absolute/path/sources.json
-python3 -m sid_research collect --limit 20
-python3 -m sid_research coverage
+python3 -m equity_research poll /absolute/path/sources.json
+python3 -m equity_research collect --limit 20
+python3 -m equity_research coverage
 ```
 
 Repeat collection to drain the inbox, including newly discovered SEC attachments. Use `collect --retry-failed` for download/extraction failures. Set `SEC_USER_AGENT` with your application name and email. Failed exhibit inventories are visible warnings; currently those require manual attachment import or re-registration rather than an automatic inventory retry.
@@ -23,8 +23,8 @@ Repeat collection to drain the inbox, including newly discovered SEC attachments
 UTF-8 text and HTML work without extra dependencies. For text-based PDFs, install `python3 -m pip install -r requirements-documents.txt` in your Python environment. Scanned pages need manual OCR; low-text pages are flagged. Text extraction can distort tables, so verify material numbers against originals.
 
 ```sh
-python3 -m sid_research ingest-document COMPANY_ID /absolute/path/annual.pdf --title 'Annual report 2024' --url 'https://issuer.example/annual.pdf' --published 2025-03-20 --doc-type annual --allow-ai
-python3 -m sid_research ingest-manifest /absolute/path/documents.json
+python3 -m equity_research ingest-document COMPANY_ID /absolute/path/annual.pdf --title 'Annual report 2024' --url 'https://issuer.example/annual.pdf' --published 2025-03-20 --doc-type annual --allow-ai
+python3 -m equity_research ingest-manifest /absolute/path/documents.json
 ```
 
 Manifest structure:
@@ -40,11 +40,11 @@ Original bytes are archived by hash; revisions remain separate documents. Every 
 ## 3. Read the universe incrementally
 
 ```sh
-python3 -m sid_research research --all --max-jobs 10 --dry-run
+python3 -m equity_research research --all --max-jobs 10 --dry-run
 # Set OPENAI_API_KEY locally before a paid run.
-python3 -m sid_research research --all --max-jobs 10
-python3 -m sid_research baseline COMPANY_ID
-python3 -m sid_research mechanisms --issuer COMPANY_ID
+python3 -m equity_research research --all --max-jobs 10
+python3 -m equity_research baseline COMPANY_ID
+python3 -m equity_research mechanisms --issuer COMPANY_ID
 ```
 
 Each job reads one section, classifies it as relevant/routine/uncertain, extracts baseline facts, and proposes business-change mechanisms. Jobs run in publication-date order. Successful sections are not billed again on subsequent runs. Failed jobs require `--retry-failed`; interrupted jobs have expiring leases. Repeat bounded batches to drain the queue. The shared local model allowance defaults to $10/month; it is a conservative reservation ledger, not the provider invoice. A global initial backfill may take many months under that cap; inspect the backlog and dry-run payloads before increasing it.
@@ -66,11 +66,11 @@ Each proposed mechanism records:
 New observations append to a mechanism history rather than overwriting earlier promises. Existing IDs can be reused by the model; differing titles can create duplicate mechanisms and need human reconciliation. A quotation check prevents fabricated quotes but does not prove causal reasoning or accurate arithmetic. No unsourced profit projection is a verified forecast.
 
 ```sh
-python3 -m sid_research review-mechanism MECHANISM_ID investigate --reason 'Verify customer orders and remaining capex'
-python3 -m sid_research review-mechanism MECHANISM_ID monitor --reason 'Await utilization evidence'
-python3 -m sid_research review-mechanism MECHANISM_ID reject --reason 'Incremental capacity is immaterial'
-python3 -m sid_research screen
-python3 -m sid_research report research_report.html
+python3 -m equity_research review-mechanism MECHANISM_ID investigate --reason 'Verify customer orders and remaining capex'
+python3 -m equity_research review-mechanism MECHANISM_ID monitor --reason 'Await utilization evidence'
+python3 -m equity_research review-mechanism MECHANISM_ID reject --reason 'Incremental capacity is immaterial'
+python3 -m equity_research screen
+python3 -m equity_research report research_report.html
 ```
 
 A new observation reopens review. Document leads enter the shared research queue even if the issuer failed the financial screens. Competitor/customer evidence can be ingested against the researched issuer, but automatic open-web corroboration and autonomous source discovery are not implemented.

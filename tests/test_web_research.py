@@ -7,7 +7,7 @@ import unittest
 from unittest.mock import Mock,patch
 from urllib.error import HTTPError
 
-from sid_research import app,disclosures,document_research as research,driver_dcf,improvement,web_research as web
+from equity_research import app,disclosures,document_research as research,driver_dcf,improvement,web_research as web
 
 
 def original(day='2026-05-01',modified=None):
@@ -54,7 +54,7 @@ class WebResearchTests(unittest.TestCase):
             result=search.run([dict(query='issuer reported revenue',question='What is reported?',allowed_domains=['issuer.example'])])
             self.assertEqual(len(result),1);self.assertEqual(saved[0][0],original())
             self.assertEqual(saved[0][1]['published_at'],'2026-05-01')
-            fetch.assert_called_once_with(good,'SidResearch original-source web research')
+            fetch.assert_called_once_with(good,'EquityResearch original-source web research')
             self.assertEqual(api.call_args.kwargs['allowed_domains'],['issuer.example'])
             self.assertIn('not present',search.state['attempts'][0]['rejected'][0]['reason'])
             resumed=web.Search(folder,'TEST','2026-06-01',Mock(),fetcher=fetch,api_fetcher=Mock(side_effect=AssertionError('Repeated search')))
@@ -183,7 +183,7 @@ class WebResearchTests(unittest.TestCase):
             try:
                 with patch.object(research,'collect_sources',return_value=[]),patch.object(research,'discover_clinical_sources',return_value=[]),\
                      patch.object(research,'read_document',side_effect=reader),patch.object(web,'live_research',side_effect=followup),\
-                     patch('sid_research.autonomous_valuation.build',side_effect=build),patch.object(research,'cached_output',side_effect=model),\
+                     patch('equity_research.autonomous_valuation.build',side_effect=build),patch.object(research,'cached_output',side_effect=model),\
                      patch.object(research,'market_snapshot',side_effect=AssertionError('Autonomous job must use its dated quote')):
                     research.run_job(db,folder,jid)
                 job=db.execute('SELECT * FROM document_research_jobs WHERE id=?',(jid,)).fetchone()

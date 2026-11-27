@@ -1,5 +1,5 @@
 import json,tempfile,unittest
-from sid_research import app,improvement,research_sources as src,international_filings as intl
+from equity_research import app,improvement,research_sources as src,international_filings as intl
 class GlobalFilingsTests(unittest.TestCase):
  def test_tdnet_exact_issuer(self):
   raw=b'<table><tr><td class="kjCode">74090</td><td><a href="a.pdf">Results</a></td></tr><tr><td class="kjCode">62680</td><td><a href="b.pdf">Results</a></td></tr></table>'

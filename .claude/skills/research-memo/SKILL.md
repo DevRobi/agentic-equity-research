@@ -1,6 +1,6 @@
 ---
 name: research-memo
-description: Research a stock and write an Agentic Valuation investment memo inside Claude Code (no API cost). Use when the user says "research TICKER", "write a memo on TICKER", or /research-memo TICKER [as-of YYYY-MM-DD]. Gathers SEC filings with the project CLI, reads them, writes the memo JSON with exact quotes and Bear/Base/Bull DCF drivers, then imports it through the same validation as the API path.
+description: Research a stock and write an Agentic Equity Research investment memo inside Claude Code (no API cost). Use when the user says "research TICKER", "write a memo on TICKER", or /research-memo TICKER [as-of YYYY-MM-DD]. Gathers SEC filings with the project CLI, reads them, writes the memo JSON with exact quotes and Bear/Base/Bull DCF drivers, then imports it through the same validation as the API path.
 ---
 
 # Research memo in Claude Code
@@ -15,7 +15,7 @@ For a historical cutoff, use only documents published on or before it, and do no
 ## 1. Gather the evidence
 
 ```sh
-.venv/bin/python -m sid_research gather TICKER --contact "$SEC_USER_AGENT" [--as-of YYYY-MM-DD]
+.venv/bin/python -m equity_research gather TICKER --contact "$SEC_USER_AGENT" [--as-of YYYY-MM-DD]
 ```
 
 If `SEC_USER_AGENT` is not set, ask the user for a contact email (the SEC requires one in the User-Agent). Do not invent one.
@@ -80,7 +80,7 @@ For a non-drug business, model revenue as customers or units × price. Use popul
 ## 5. Import, fix, repeat
 
 ```sh
-.venv/bin/python -m sid_research import-memo TICKER research/TICKER/memo.json
+.venv/bin/python -m equity_research import-memo TICKER research/TICKER/memo.json
 ```
 
 - `"status": "rejected"` lists every problem: quotes not found verbatim, sources after the cutoff, missing sections, unknown note ids, and valuation errors (including the calculator's diagnostics when the cash-flow path contradicts your `forward_path`). Fix them all, then run the import again. Do not soften a quote by paraphrasing it. Find the exact text, or drop the note.
@@ -92,6 +92,6 @@ Tell the user:
 - the values per share against the price
 - how many notes were verified
 - the main unresolved questions
-- that the memo is now first in the **Research results** table (`.venv/bin/streamlit run streamlit_app.py`) and exports as one-page HTML with `.venv/bin/python -m sid_research.memo_report TICKER -o TICKER_memo.html`
+- that the memo is now first in the **Research results** table (`.venv/bin/streamlit run streamlit_app.py`) and exports as one-page HTML with `.venv/bin/python -m equity_research.memo_report TICKER -o TICKER_memo.html`
 
 The values come from assumptions. Present them as scenarios, not price targets.

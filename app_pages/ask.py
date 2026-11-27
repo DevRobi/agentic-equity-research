@@ -2,11 +2,11 @@
 import pandas as pd
 import streamlit as st
 
-from sid_research import demo
+from equity_research import demo
 
 if not demo.ENABLED:  # the snapshot never loads retrieval, embeddings or the model client
-    from sid_research import ask, llm, retrieval
-    from sid_research.ui_common import open_db
+    from equity_research import ask, llm, retrieval
+    from equity_research.ui_common import open_db
 
 st.caption('Questions are answered only from the filings and documents saved for each company. '
            'Every claim cites a passage, and each quote is checked against the stored text.')

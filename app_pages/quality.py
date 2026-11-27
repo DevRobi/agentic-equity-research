@@ -4,8 +4,8 @@ import io
 import pandas as pd
 import streamlit as st
 
-from sid_research import demo, panic
-from sid_research.ui_common import open_db
+from equity_research import demo, panic
+from equity_research.ui_common import open_db
 
 db, root = open_db()
 st.write('Add businesses you already consider high quality, or import your Capital IQ quality screen. Flag companies when either Price/FY FCF or EV/FY FCF is strictly below 10×, with positive FCF.')
@@ -21,7 +21,7 @@ if list_kind=='manual' and not demo.ENABLED:
         st.caption('Fetches market cap from Yahoo Finance; prefers SEC annual cash-flow facts or verified regulator filings, with a labeled Yahoo fallback. Re-enter a ticker to refresh it. Your Excel import remains available below.')
         if submit:
             try:
-                from sid_research.quotes import add_or_update
+                from equity_research.quotes import add_or_update
                 with st.spinner('Fetching company and annual cash flow…'):
                     saved=add_or_update(db,ticker)
                 st.success(f"Saved {saved['name']} · {saved['currency']}")
@@ -59,7 +59,7 @@ if list_kind=='capital_iq' and not demo.ENABLED:
                     count=panic.save(db,rows,list_kind);st.success(f'Saved {count} companies. Matching company IDs were updated.')
             except Exception as exc:st.error(f'Import could not be completed: {exc}')
 if st.button('Refresh selected list',disabled=demo.ENABLED or not panic.load(db,list_kind),help='Fetch fresh Yahoo Finance market caps, latest annual filing cash flows and FX quotes for every saved ticker.'):
-    from sid_research.quotes import refresh_all
+    from equity_research.quotes import refresh_all
     progress=st.progress(0,text='Starting refresh…')
     outcomes=refresh_all(db,list_kind=list_kind,on_progress=lambda done,total,result:progress.progress(done/total,text=f"{done}/{total} · {result['ticker']}"))
     progress.empty()

@@ -1,8 +1,8 @@
 import unittest
 from unittest import mock
 
-from sid_research import autonomous_valuation as av
-from sid_research import document_research as research
+from equity_research import autonomous_valuation as av
+from equity_research import document_research as research
 
 
 class SpecShapeTests(unittest.TestCase):

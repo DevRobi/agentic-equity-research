@@ -4,8 +4,8 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from sid_research import app, disclosures, document_research as research, historical_test
-from sid_research import independent_profile, patient_dcf, investment_memo
+from equity_research import app, disclosures, document_research as research, historical_test
+from equity_research import independent_profile, patient_dcf, investment_memo
 
 
 class IndependentResearchTest(unittest.TestCase):

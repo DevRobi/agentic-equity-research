@@ -1,6 +1,6 @@
-# Agentic Valuation
+# Agentic Equity Research
 
-> **Live snapshot:** [https://devrobi.github.io/demo/agentic-valuation/](https://devrobi.github.io/demo/agentic-valuation/) (the real frontend on frozen data, no backend needed) · **All projects:** [https://devrobi.github.io](https://devrobi.github.io)
+> **Live snapshot:** [https://devrobi.github.io/demo/agentic-equity-research/](https://devrobi.github.io/demo/agentic-equity-research/) (the real frontend on frozen data, no backend needed) · **All projects:** [https://devrobi.github.io](https://devrobi.github.io)
 
 A runnable local prototype for two strategies: quality under panic selling, and businesses before material improvement. Python 3.10+; the core uses the standard library, with no installation or paid call required for imports, screening or reports.
 
@@ -8,9 +8,9 @@ New agentic research values a forward business transition over ten explicit fore
 
 ## Project map
 
-- [PORTFOLIO.md](PORTFOLIO.md) — short overview: what this is, how I use it, what went wrong.
-- `sid_research/` — the package (CLI: `python3 -m sid_research --help`); `streamlit_app.py` — the web app; `tests/` — unittest suite.
-- `docs/` — design and workflow notes: [research contract](docs/agentic_research_contract.md), [investing process](docs/investing_process_v0.md), [technical architecture](docs/technical_architecture_v0.md), [data and AI plan](docs/sid_v0_data_and_ai.md), [screener spec](docs/ai_screener_spec.md), [Capital IQ export guide](docs/CAPITAL_IQ_EXPORT_GUIDE.md), [event sources](docs/EVENT_SOURCES.md), [disclosure workflow](docs/DISCLOSURE_WORKFLOW.md), [improvement workflow](docs/IMPROVEMENT_WORKFLOW.md), [retrieval](docs/RETRIEVAL_WORKFLOW.md), [free news](docs/FREE_NEWS_WORKFLOW.md), [institutional source map](docs/INSTITUTIONAL_SOURCE_MAP.md), [research prompts](docs/RESEARCH_PROMPTS.md), [source coverage export](docs/SOURCE_COVERAGE.md).
+- [PORTFOLIO.md](PORTFOLIO.md) — short overview: what this is and how I use it.
+- `equity_research/` — the package (CLI: `python3 -m equity_research --help`); `streamlit_app.py` — the web app; `tests/` — unittest suite.
+- `docs/` — design and workflow notes: [research contract](docs/agentic_research_contract.md), [investing process](docs/investing_process_v0.md), [technical architecture](docs/technical_architecture_v0.md), [data and AI plan](docs/equity_research_v0_data_and_ai.md), [screener spec](docs/ai_screener_spec.md), [Capital IQ export guide](docs/CAPITAL_IQ_EXPORT_GUIDE.md), [event sources](docs/EVENT_SOURCES.md), [disclosure workflow](docs/DISCLOSURE_WORKFLOW.md), [improvement workflow](docs/IMPROVEMENT_WORKFLOW.md), [retrieval](docs/RETRIEVAL_WORKFLOW.md), [free news](docs/FREE_NEWS_WORKFLOW.md), [institutional source map](docs/INSTITUTIONAL_SOURCE_MAP.md), [research prompts](docs/RESEARCH_PROMPTS.md), [source coverage export](docs/SOURCE_COVERAGE.md).
 - `examples/` — a rendered one-page memo (`OMER_2026-06-01_memo.html`, historical replay) and the original synthetic two-lane report.
 - `outputs/` — saved research runs and their databases (local data, not in this public repo; the live snapshot includes a few).
 
@@ -19,8 +19,8 @@ New agentic research values a forward business transition over ten explicit fore
 The **Research memo viewer** tab lists every saved memo (live data dir plus `outputs/` replays) and shows value per share by scenario against the dated price, the ten-period FCFF path, the scenario table and each cited source note with its quote-verification status. It is read-only and makes no model or market-data calls. The same view exports a self-contained HTML memo; from the command line:
 
 ```sh
-.venv/bin/python -m sid_research.memo_report --list
-.venv/bin/python -m sid_research.memo_report OMER --db outputs/historical-tests/runs/OMER_2026-06-01_0196a563f8/research.sqlite3 -o omer_memo.html
+.venv/bin/python -m equity_research.memo_report --list
+.venv/bin/python -m equity_research.memo_report OMER --db outputs/historical-tests/runs/OMER_2026-06-01_0196a563f8/research.sqlite3 -o omer_memo.html
 ```
 
 ## Start with your exports
@@ -30,13 +30,13 @@ Read [CAPITAL_IQ_EXPORT_GUIDE.md](docs/CAPITAL_IQ_EXPORT_GUIDE.md) for exact fie
 From this project directory:
 
 ```sh
-python3 -m sid_research import companies /absolute/path/companies.csv
-python3 -m sid_research import financials /absolute/path/financials.csv
-python3 -m sid_research screen
-python3 -m sid_research report research_report.html
+python3 -m equity_research import companies /absolute/path/companies.csv
+python3 -m equity_research import financials /absolute/path/financials.csv
+python3 -m equity_research screen
+python3 -m equity_research report research_report.html
 ```
 
-Default database/archive location on this Mac: `~/Library/Application Support/SidResearch`, outside Synology synchronization. Override with `--data-dir /path/to/local/data` **before the subcommand**. Reports may be saved inside the project. Imports are atomic, originals are archived by hash, repeated files are idempotent, and later financial vintages do not erase originals.
+Default database/archive location on this Mac: `~/Library/Application Support/EquityResearch`, outside Synology synchronization. Override with `--data-dir /path/to/local/data` **before the subcommand**. Reports may be saved inside the project. Imports are atomic, originals are archived by hash, repeated files are idempotent, and later financial vintages do not erase originals.
 
 ## Evidence sources
 
@@ -45,7 +45,7 @@ Read [EVENT_SOURCES.md](docs/EVENT_SOURCES.md). Copy `config/sources.example.jso
 Set `SEC_USER_AGENT` to an application name and contact email for SEC requests, then:
 
 ```sh
-python3 -m sid_research poll /absolute/path/sources.json
+python3 -m equity_research poll /absolute/path/sources.json
 ```
 
 Polls run once. No background scheduler, email, brokerage connection or push notification is installed. Repeat through a scheduler only after source coverage and permissions are verified. The local report is the notification inbox for this release. Retry source discovery on the next poll. Document collection and research jobs have persisted status and explicit retries. Feed history can be incomplete.
@@ -53,25 +53,25 @@ Polls run once. No background scheduler, email, brokerage connection or push not
 Add permitted evidence text manually (UTF-8, no PDF):
 
 ```sh
-python3 -m sid_research add-evidence COMPANY_ID /absolute/path/excerpt.txt --title 'Trading update' --url 'https://issuer.example/report' --published 2026-10-19 --scope excerpt --allow-ai
+python3 -m equity_research add-evidence COMPANY_ID /absolute/path/excerpt.txt --title 'Trading update' --url 'https://issuer.example/report' --published 2026-10-19 --scope excerpt --allow-ai
 ```
 
 `--allow-ai` records permission to include that text in a model request. Omit it for locally stored evidence. For RSS entries, set `llm_allowed: true` only for content permitted for that processing. Capital IQ imports are excluded from AI packets regardless of this flag.
 
 ## Research model: Claude (three ways to run it)
 
-Every model call goes through `sid_research/llm.py`. The default model is **Claude Sonnet 5.5** (`claude-sonnet-5-5`, $2 / $10 per 1M input/output tokens on the API; no per-token charge through the Claude Code CLI). Override it with `SID_LLM_MODEL`. The universe pipeline also uses Sonnet for triage, PDF extraction and scoring (`SID_TRIAGE_MODEL`, `SID_EXTRACT_MODEL`, `SID_SCORE_MODEL`) and Opus 5.5 for the short-seller pass (`SID_SHORT_MODEL`). Choose the route with `SID_LLM_PROVIDER`:
+Every model call goes through `equity_research/llm.py`. The default model is **Claude Sonnet 5.5** (`claude-sonnet-5-5`, $2 / $10 per 1M input/output tokens on the API; no per-token charge through the Claude Code CLI). Override it with `EQUITY_RESEARCH_LLM_MODEL`. The universe pipeline also uses Sonnet for triage, PDF extraction and scoring (`EQUITY_RESEARCH_TRIAGE_MODEL`, `EQUITY_RESEARCH_EXTRACT_MODEL`, `EQUITY_RESEARCH_SCORE_MODEL`) and Opus 5.5 for the short-seller pass (`EQUITY_RESEARCH_SHORT_MODEL`). Choose the route with `EQUITY_RESEARCH_LLM_PROVIDER`:
 
 | Mode | How | Cost |
 | --- | --- | --- |
-| **Claude Code CLI** (`SID_LLM_PROVIDER=claude-code`; the default when no API key is set) | Every call runs `claude -p --output-format json --tools "" --no-session-persistence` with the prompt on stdin. Needs the `claude` CLI installed and logged in (`claude`, then `/login`). | Uses your Claude subscription; no API credits |
-| **In a Claude Code session** (skill `research-memo`) | In Claude Code, in this folder, type `/research-memo OMER` (or "research OMER"). Claude Code gathers filings (`python -m sid_research gather OMER`), reads them, writes the memo JSON and imports it (`python -m sid_research import-memo OMER research/OMER/memo.json`). The import re-runs the exact-quote check, the cutoff checks and the Python DCF. | No API calls at all |
-| **Anthropic API** (`SID_LLM_PROVIDER=anthropic`; the default when a key is set) | Set `ANTHROPIC_API_KEY`, or set `ANTHROPIC_API_KEY` in the environment. The official `anthropic` SDK sends `output_config={"effort": "low"}`, with no sampling parameters and no prefill. | Billed per token |
+| **Claude Code CLI** (`EQUITY_RESEARCH_LLM_PROVIDER=claude-code`; the default when no API key is set) | Every call runs `claude -p --output-format json --tools "" --no-session-persistence` with the prompt on stdin. Needs the `claude` CLI installed and logged in (`claude`, then `/login`). | Uses your Claude subscription; no API credits |
+| **In a Claude Code session** (skill `research-memo`) | In Claude Code, in this folder, type `/research-memo OMER` (or "research OMER"). Claude Code gathers filings (`python -m equity_research gather OMER`), reads them, writes the memo JSON and imports it (`python -m equity_research import-memo OMER research/OMER/memo.json`). The import re-runs the exact-quote check, the cutoff checks and the Python DCF. | No API calls at all |
+| **Anthropic API** (`EQUITY_RESEARCH_LLM_PROVIDER=anthropic`; the default when a key is set) | Set `ANTHROPIC_API_KEY`, or set `ANTHROPIC_API_KEY` in the environment. The official `anthropic` SDK sends `output_config={"effort": "low"}`, with no sampling parameters and no prefill. | Billed per token |
 
 Inspect the exact payload without any call:
 
 ```sh
-python3 -m sid_research analyze COMPANY_ID --dry-run
+python3 -m equity_research analyze COMPANY_ID --dry-run
 ```
 
 The adapter enforces several rules:
@@ -81,7 +81,7 @@ The adapter enforces several rules:
 - It separates rate limits and quota failures and never retries them automatically.
 - Only approved non-metadata evidence is sent. Capital IQ financial rows, holdings and broker data are never sent.
 
-The optional local allowance is off by default (`SID_MONTHLY_AI_CAP=0`):
+The optional local allowance is off by default (`EQUITY_RESEARCH_MONTHLY_AI_CAP=0`):
 
 - Each call first reserves twice the Haiku-priced estimate.
 - On success, an API call is booked at its real token cost and a Claude Code call at $0 (the API-equivalent cost is kept in `_usage`).
@@ -126,13 +126,13 @@ Open http://localhost:8501. The app has three pages:
 
 ### Static live snapshot (no server)
 
-The same app runs in the browser with [stlite](https://github.com/whitphx/stlite) (Streamlit on Pyodide) on a frozen copy of a few finished runs, the quality list and the saved screener tables. Under Pyodide (or with `SID_DEMO=1`) `sid_research/demo.py` switches on demo mode: Results, memos, Quality screen and the screeners read the snapshot; Research and Ask the filings show recorded examples; every Claude, network, refresh and run action is disabled.
+The same app runs in the browser with [stlite](https://github.com/whitphx/stlite) (Streamlit on Pyodide) on a frozen copy of a few finished runs, the quality list and the saved screener tables. Under Pyodide (or with `EQUITY_RESEARCH_DEMO=1`) `equity_research/demo.py` switches on demo mode: Results, memos, Quality screen and the screeners read the snapshot; Research and Ask the filings show recorded examples; every Claude, network, refresh and run action is disabled.
 
 ```sh
 # optional, costs a few Claude Code calls: record Ask-the-filings answers (read-only on the databases)
 .venv/bin/python scripts/record_demo_answers.py --spec questions.json -o examples/demo_ask_answers.json
 # build index.html + app.zip (runs and memos chosen in scripts/demo_snapshot.json); optional standalone HTML memos
-.venv/bin/python scripts/export_demo_snapshot.py --out ../showcase/demo/agentic-valuation --samples ../showcase/samples
+.venv/bin/python scripts/export_demo_snapshot.py --out ../showcase/demo/agentic-equity-research --samples ../showcase/samples
 ```
 
 The export copies memos only (no raw document text, search indexes or embeddings) and replaces quotes from third-party articles with a note; SEC, government and company IR excerpts are kept.
@@ -148,14 +148,14 @@ In the webapp, **Agentic fundamental research** provides ranked ideas, original-
 For a new historical investigation, enter only a ticker and cutoff in **Autonomous historical research**, or run:
 
 ```sh
-.venv/bin/python -m sid_research.autonomous_research OMER --as-of 2026-06-01
+.venv/bin/python -m equity_research.autonomous_research OMER --as-of 2026-06-01
 ```
 
 That command starts with a fresh database, resolves the issuer, selects pre-cutoff filings and exhibits, reads them, generates and executes follow-up searches, checks original-source dates, chooses numerical assumptions, calculates scenarios, and publishes a saved memo. It accepts no pitch, curated source-list or numerical forecast inputs. Jobs and their event logs are saved under `outputs/autonomous-research/`; frozen sources/manifests and final memos use the historical-test directories below. Partial source failures are logged. Coverage is bounded rather than exhaustive, and unverified/post-cutoff sources are excluded. A missing forecast parameter is estimated with uncertainty; unavailable issuer identity, a dated price, or reported equity anchors is a retrieval/configuration error to retry, not permission to invent a reported fact.
 
 Live autonomous jobs and new autonomous historical investigations share an evidence-led web-search loop. The agent creates focused questions about financial disclosures, operating denominators, pricing, competitors and financing; reads downloaded originals; then changes its searches in response to new notes, contradictions, empty results and failed downloads. After a preliminary valuation, it can search again for high-impact weak assumptions and rebuild the valuation using the new evidence. The loop allows up to eight search requests (each capped at four web-tool calls) and four original downloads per request, with a persisted budget and completed-phase checkpoints. PubMed and registered-source collectors remain separate. This bounds work rather than promising exhaustive coverage or a monetary spending ceiling.
 
-Only selected URLs present in the search tool's consulted-source list or citations can enter this loop. Search-generated claims never become document notes. Originals are downloaded, extracted and deduplicated by URL/content hash. Historical originals require a publisher metadata or visible header publication date, and detected post-cutoff revisions are rejected. Live originals with no verified date are explicitly labeled. Requests, responses, questions, accepted/rejected URLs and unresolved gaps are saved in `web_research/` inside each historical job (and copied to its final run); live audits are in `SID_DATA_DIR/web_jobs/<job-id>/web_research/`. Frozen historical replay still performs no web searches.
+Only selected URLs present in the search tool's consulted-source list or citations can enter this loop. Search-generated claims never become document notes. Originals are downloaded, extracted and deduplicated by URL/content hash. Historical originals require a publisher metadata or visible header publication date, and detected post-cutoff revisions are rejected. Live originals with no verified date are explicitly labeled. Requests, responses, questions, accepted/rejected URLs and unresolved gaps are saved in `web_research/` inside each historical job (and copied to its final run); live audits are in `EQUITY_RESEARCH_DATA_DIR/web_jobs/<job-id>/web_research/`. Frozen historical replay still performs no web searches.
 
 Exa is optional. Set `EXA_API_KEY` in the server environment. The field saves outside the project using the same owner-only credential store as the Anthropic key. New research runs read and retrieve issuer filings first, classify each question against original filing passages, and use Exa only for the unresolved portion. Missing, unread or unverifiable filing coverage blocks Exa. Issuer-filing bootstrap discovery uses the existing search provider. Exa failures can fall back to Claude web search for the same unanswered question. The routing audit records the filing answer and external question.
 
@@ -174,7 +174,7 @@ For live biomedical research, the document agent now generates focused PubMed se
 To search the web for additional patient, pricing, reimbursement or competition sources before freezing a historical packet:
 
 ```bash
-.venv/bin/python -m sid_research.web_discovery OMER --as-of 2026-06-01 --output outputs/historical-tests/OMER_2026-06-01_search_leads.json
+.venv/bin/python -m equity_research.web_discovery OMER --as-of 2026-06-01 --output outputs/historical-tests/OMER_2026-06-01_search_leads.json
 ```
 
 This uses Claude web search through the configured provider (Claude Code CLI or API key). Search output is labeled unverified and never enters a historical memo automatically: inspect the original source, verify that its information was available by the cutoff, then save a dated local copy or excerpt and its SHA-256 in the manifest.
@@ -183,8 +183,8 @@ The same search is available as **Find valuation source leads** in the web app's
 Run or validate a packet from the command line:
 
 ```sh
-.venv/bin/python -m sid_research.historical_test outputs/historical-tests/packets/OMER_2026-06-01.json --dry-run
-.venv/bin/python -m sid_research.historical_test outputs/historical-tests/packets/BME_L_2026-01-30.json
+.venv/bin/python -m equity_research.historical_test outputs/historical-tests/packets/OMER_2026-06-01.json --dry-run
+.venv/bin/python -m equity_research.historical_test outputs/historical-tests/packets/BME_L_2026-01-30.json
 ```
 
 Completed memos, source notes, audit files and the isolated SQLite database are written to `outputs/historical-tests/runs/`. A new ticker/date can use the same manifest format with locally frozen documents and hashes. The runner never calls the live source collector or live market snapshot.
@@ -193,7 +193,7 @@ The earlier OMER June 1 **Independent** variant (`independent-v1`) is retained f
 
 For quality, export one row per company with `issuer_id`, `name`, `ticker`, `market_cap`, `fcf`, `currency`, `fy_end`, `price_date`. Custom column names can be mapped in the app. Select the common financial units (millions/thousands/units); market cap and FCF must share currency and units. Use **latest reported FY FCF**, not LTM or forecast FCF. FCF means operating cash flow minus capital expenditure. Blank financial fields support a name-only watchlist. Workbooks must contain saved numeric values; unresolved Capital IQ formulas cannot be evaluated by the app.
 
-A candidate is flagged only when positive FY FCF and market cap yield a multiple strictly below 10. Exactly 10× is excluded. Stale snapshots are flagged; this is not a live-price feed or notification service. Quality is your manual/Capital IQ selection, not inferred from the valuation multiple. The database defaults to the existing local research directory; set `SID_DATA_DIR` to override it. Older dated imports are rejected rather than replacing newer observations. Imported rows replace matching IDs; omitted companies remain on the list.
+A candidate is flagged only when positive FY FCF and market cap yield a multiple strictly below 10. Exactly 10× is excluded. Stale snapshots are flagged; this is not a live-price feed or notification service. Quality is your manual/Capital IQ selection, not inferred from the valuation multiple. The database defaults to the existing local research directory; set `EQUITY_RESEARCH_DATA_DIR` to override it. Older dated imports are rejected rather than replacing newer observations. Imported rows replace matching IDs; omitted companies remain on the list.
 
 ### Ticker-only manual entry
 

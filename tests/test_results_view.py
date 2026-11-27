@@ -1,6 +1,6 @@
 import unittest
 
-from sid_research import results_view
+from equity_research import results_view
 
 
 def item(ticker, created, base_upside, company=None, **extra):

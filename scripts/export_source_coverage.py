@@ -3,8 +3,8 @@ import json,sys
 from pathlib import Path
 from collections import Counter
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from sid_research import app,improvement,research_sources as src
-root=Path.home()/'Library/Application Support/SidResearch';db=app.connect(root);improvement.initialize(db)
+from equity_research import app,improvement,research_sources as src
+root=Path.home()/'Library/Application Support/EquityResearch';db=app.connect(root);improvement.initialize(db)
 companies=improvement.universe(db);all_sources=[s for c in companies for s in src.sources(db,c['ticker'])]
 report=['# Improvement source coverage','',f'Exported {app.now()}. {len(companies)} companies; {len(all_sources)} saved source configurations. A source can be registered and still blocked or incomplete.','',
 'Counts include separate company contexts for shared publishers. SEC company sources, industry comparator sources, official indexes, linked reports, news-search snippets and valuation snapshots are distinct.','',

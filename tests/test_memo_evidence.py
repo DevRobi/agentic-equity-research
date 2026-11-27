@@ -1,5 +1,5 @@
 import unittest
-from sid_research.memo_evidence import encode,decode
+from equity_research.memo_evidence import encode,decode
 
 class EvidenceTests(unittest.TestCase):
  def test_complete_source_text_preserved(self):

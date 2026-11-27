@@ -6,9 +6,9 @@ import tempfile
 import unittest
 from unittest.mock import patch
 import numpy as np
-from sid_research import app,agentic_profile,agentic_valuation,disclosures,document_research as research
-from sid_research import driver_dcf,improvement,investment_memo,research_committee,research_memory,research_portfolio,research_schedule,retrieval
-from sid_research.research_evidence import eligible
+from equity_research import app,agentic_profile,agentic_valuation,disclosures,document_research as research
+from equity_research import driver_dcf,improvement,investment_memo,research_committee,research_memory,research_portfolio,research_schedule,retrieval
+from equity_research.research_evidence import eligible
 from tests.test_autonomous_research import specification
 
 
@@ -235,8 +235,8 @@ class AgenticStrategyTests(unittest.TestCase):
                 return validator(value)
             try:
                 with patch.object(research,'collect_sources',return_value=[]),patch.object(research,'discover_clinical_sources',return_value=[]),\
-                     patch.object(research,'read_document',side_effect=reader),patch('sid_research.web_research.live_research',return_value=[]),\
-                     patch.object(research_memory,'prepare',side_effect=prepare),patch('sid_research.autonomous_valuation.build',side_effect=build),\
+                     patch.object(research,'read_document',side_effect=reader),patch('equity_research.web_research.live_research',return_value=[]),\
+                     patch.object(research_memory,'prepare',side_effect=prepare),patch('equity_research.autonomous_valuation.build',side_effect=build),\
                      patch.object(research,'cached_output',side_effect=model):research.run_job(db,folder,jid)
                 job=db.execute('SELECT * FROM document_research_jobs WHERE id=?',(jid,)).fetchone()
                 self.assertEqual(job['status'],'complete',job['message'])

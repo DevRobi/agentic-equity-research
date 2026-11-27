@@ -2,8 +2,8 @@
 import argparse,json,sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from sid_research import app,improvement,free_news,retrieval
-p=argparse.ArgumentParser();p.add_argument('--tickers',nargs='+',required=True);p.add_argument('--register-only',action='store_true');p.add_argument('--root',type=Path,default=Path.home()/'Library/Application Support/SidResearch');args=p.parse_args()
+from equity_research import app,improvement,free_news,retrieval
+p=argparse.ArgumentParser();p.add_argument('--tickers',nargs='+',required=True);p.add_argument('--register-only',action='store_true');p.add_argument('--root',type=Path,default=Path.home()/'Library/Application Support/EquityResearch');args=p.parse_args()
 db=app.connect(args.root);improvement.initialize(db)
 cache={}
 def fetch(url,agent):

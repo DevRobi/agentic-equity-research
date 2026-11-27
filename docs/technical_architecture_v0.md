@@ -2,7 +2,7 @@
 
 19 October 2026 · Global equities · Multiyear holding periods
 
-Updated scope: only the two Sid strategies—quality under panic selling, across company sizes, and businesses before material improvement. See [the revised data and screening plan](sid_v0_data_and_ai.md) for provider research and the Capital IQ replacement path.
+Updated scope: only the two Sid strategies—quality under panic selling, across company sizes, and businesses before material improvement. See [the revised data and screening plan](equity_research_v0_data_and_ai.md) for provider research and the Capital IQ replacement path.
 
 ## 1. Decision
 
@@ -149,7 +149,7 @@ Save model ID, prompt version, retrieved evidence IDs, output, token cost and va
 
 ## 8. LLM APIs and cost control
 
-Use OpenAI directly as the v0 provider. Default to `gpt-6-luna` with `reasoning_effort: none` for the high-volume extraction and synthesis pipeline. Keep the model ID configurable through `SID_OPENAI_MODEL` and save the returned model version when available; an alias can change underneath us.
+Use OpenAI directly as the v0 provider. Default to `gpt-6-luna` with `reasoning_effort: none` for the high-volume extraction and synthesis pipeline. Keep the model ID configurable through `EQUITY_RESEARCH_OPENAI_MODEL` and save the returned model version when available; an alias can change underneath us.
 
 Use OpenAI Chat Completions JSON mode with `max_completion_tokens`. Validate outputs against the application's strict schemas, including empty/truncated responses, evidence references, units and dates. Financial calculations remain in code.
 
@@ -168,7 +168,7 @@ Reserve expected cost before a model job, reconcile actual usage afterwards, and
 
 ## 9. Monthly budget
 
-The revised [data and AI plan](sid_v0_data_and_ai.md) supersedes the original $89 budget. While Capital IQ exports remain available, keep using them. The optional local GPT-6 Luna allowance is disabled unless `SID_MONTHLY_AI_CAP` is set. For a data replacement, test EODHD fundamentals plus daily prices, subject to combined-plan availability, coverage and usage rights. No data subscriptions have been purchased.
+The revised [data and AI plan](equity_research_v0_data_and_ai.md) supersedes the original $89 budget. While Capital IQ exports remain available, keep using them. The optional local GPT-6 Luna allowance is disabled unless `EQUITY_RESEARCH_MONTHLY_AI_CAP` is set. For a data replacement, test EODHD fundamentals plus daily prices, subject to combined-plan availability, coverage and usage rights. No data subscriptions have been purchased.
 
 A strict sub-$100 budget favors local execution and free official filings/news. Always-on hosting must fit inside the remaining allowance; do not assume a sleeping laptop provides timely alerts. Annual-equivalent pricing requires upfront payment and is not monthly billing.
 

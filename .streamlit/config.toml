@@ -3,7 +3,7 @@ fileWatcherType = "none"
 runOnSave = false
 
 # Calm, light research-notebook theme. Scenario colours in charts are fixed per case
-# (Bear orange, Base blue, Bull green, No improvement grey) in sid_research/memo_report.py.
+# (Bear orange, Base blue, Bull green, No improvement grey) in equity_research/memo_report.py.
 [theme]
 base = "light"
 primaryColor = "#2a78d6"

@@ -2,8 +2,8 @@ import json
 import unittest
 from unittest import mock
 
-from sid_research import ask
-from sid_research.llm import Completion
+from equity_research import ask
+from equity_research.llm import Completion
 
 PASSAGES = [
     {'id': 'a', 'text': 'Gross profit margin was 38.9% compared to 41.0% in the prior year.',

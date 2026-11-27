@@ -1,6 +1,6 @@
 # Universe research pipeline (next direction)
 
-Status: **built** 2026-11-25 as `sid_research/pipeline/` (tests: `tests/test_pipeline.py`, `tests/test_ir_mapper.py`). The tables below describe the design; "Implementation" lists what runs today and what still needs keys or work.
+Status: **built** 2026-11-25 as `equity_research/pipeline/` (tests: `tests/test_pipeline.py`, `tests/test_ir_mapper.py`). The tables below describe the design; "Implementation" lists what runs today and what still needs keys or work.
 
 ## Goal
 
@@ -70,11 +70,11 @@ AI is used only in steps 3, 4b (classifying candidate IR pages, once per company
 
 ### 4b: IR source map (always on)
 
-**Built** 2026-11-25: `sid_research/ir_mapper.py`, tests in `tests/test_ir_mapper.py`.
+**Built** 2026-11-25: `equity_research/ir_mapper.py`, tests in `tests/test_ir_mapper.py`.
 ```sh
-.venv/bin/python -m sid_research.ir_mapper map CXZ.AX PESI 6268.T   # or: map --universe --limit 50
-.venv/bin/python -m sid_research.ir_mapper poll                     # daily: collect due sources, queue re-maps
-.venv/bin/python -m sid_research.ir_mapper status [TICKER]
+.venv/bin/python -m equity_research.ir_mapper map CXZ.AX PESI 6268.T   # or: map --universe --limit 50
+.venv/bin/python -m equity_research.ir_mapper poll                     # daily: collect due sources, queue re-maps
+.venv/bin/python -m equity_research.ir_mapper status [TICKER]
 ```
 First live run, 10 companies across the seven markets (CXZ.AX, PESI, 6268.T, 005930.KS, 0700.HK, TVA-B.TO, AIR.PA, XTB.WA, WSTL, KLNG):
 - **Results:** all 10 mapped in 67 s with 4 workers, every one by the rules plus a single Haiku call. Web search was not needed.
@@ -245,12 +245,12 @@ These figures were pulled on 2026-11-25 to see how the pipeline handles it. They
 ## Implementation (2026-11-25)
 
 ```sh
-.venv/bin/python -m sid_research.pipeline import screen.xlsx     # Capital IQ screen export (CSV or XLSX)
-.venv/bin/python -m sid_research.pipeline run                    # everything below, resumable
-.venv/bin/python -m sid_research.pipeline run --deep             # also queue agentic-v3 research for the top ~15%
-.venv/bin/python -m sid_research.pipeline refresh                # re-score only companies that changed
-.venv/bin/python -m sid_research.pipeline outcomes               # scores vs realized returns
-.venv/bin/python -m sid_research.pipeline status
+.venv/bin/python -m equity_research.pipeline import screen.xlsx     # Capital IQ screen export (CSV or XLSX)
+.venv/bin/python -m equity_research.pipeline run                    # everything below, resumable
+.venv/bin/python -m equity_research.pipeline run --deep             # also queue agentic-v3 research for the top ~15%
+.venv/bin/python -m equity_research.pipeline refresh                # re-score only companies that changed
+.venv/bin/python -m equity_research.pipeline outcomes               # scores vs realized returns
+.venv/bin/python -m equity_research.pipeline status
 ```
 
 Order as built: rules, then identity (Yahoo profile, SEC CIK, LEI, EDINET and DART codes), then triage (it reads Yahoo's public business summary, not Capital IQ text), then the IR map and poll, then regulator filings, then financials (a PDF needs the stored annual report first), then score, then the short-seller pass, then rank and the Excel export.
@@ -259,7 +259,7 @@ Order as built: rules, then identity (Yahoo profile, SEC CIK, LEI, EDINET and DA
 |---|---|---|
 | `universe.py` | 1–2 | Header aliases for Capital IQ exports (title rows above the header are skipped). Exchange codes map to Yahoo symbols. Rules are conservative: unclear companies go on to triage. |
 | `identity.py` | 3 | The SEC ticker file and EDINET code list are free. DART codes need `OPENDART_API_KEY`. The LEI comes from GLEIF by ISIN only (no name guessing). |
-| `triage.py` | 4 | Haiku, 25 companies per call, JSON schema; unknown tickers are ignored. Capital IQ text is sent only with `SID_ALLOW_CIQ_TEXT=1`. |
+| `triage.py` | 4 | Haiku, 25 companies per call, JSON schema; unknown tickers are ignored. Capital IQ text is sent only with `EQUITY_RESEARCH_ALLOW_CIQ_TEXT=1`. |
 | `ir_mapper.py` | 4b | See above; the daily launch agent covers everything that reaches filings. |
 | `filings.py` | 6 | SEC (existing collector), ASX (4E/4D/4C/presentations), ESEF annual report, EDINET (key), OpenDART (key). Canada and Hong Kong rely on the IR map. |
 | `financials.py` | 5 | SEC companyfacts (per-period tag fallback), ESEF xBRL-JSON, EDINET CSV (key), OpenDART (key), Yahoo, and PDF extraction (Haiku copies printed numbers; any number not found in the text is dropped). Checks cover balance-sheet balance and primary versus Yahoo within 2%. |

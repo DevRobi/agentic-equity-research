@@ -2,9 +2,9 @@
 import argparse,json,sys,logging
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from sid_research import app,improvement,research_sources as src
+from equity_research import app,improvement,research_sources as src
 logging.getLogger('pypdf').setLevel(logging.ERROR)
-p=argparse.ArgumentParser();p.add_argument('--root',type=Path,default=Path.home()/'Library/Application Support/SidResearch');p.add_argument('--all-sources',action='store_true');p.add_argument('--tickers',nargs='*');p.add_argument('--skip-collected',action='store_true',help='Bootstrap only: skip any source with a prior run; omit for refreshes.');args=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('--root',type=Path,default=Path.home()/'Library/Application Support/EquityResearch');p.add_argument('--all-sources',action='store_true');p.add_argument('--tickers',nargs='*');p.add_argument('--skip-collected',action='store_true',help='Bootstrap only: skip any source with a prior run; omit for refreshes.');args=p.parse_args()
 db=app.connect(args.root);improvement.initialize(db)
 row=db.execute("SELECT value FROM improvement_settings WHERE key='sec_contact'").fetchone();contact=row[0] if row else ''
 for company in improvement.universe(db):

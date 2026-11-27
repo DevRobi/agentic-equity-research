@@ -21,7 +21,7 @@ def fetch_vpg_news(days=90, limit=10):
         'q': query, 'hl': 'en-US', 'gl': 'US', 'ceid': 'US:en',
     })
     request = Request(url, headers={
-        'User-Agent': 'SidResearch-RSS-Example/1.0',
+        'User-Agent': 'EquityResearch-RSS-Example/1.0',
         'Accept': 'application/rss+xml, application/xml, text/xml',
     })
     with urlopen(request, timeout=30) as response:

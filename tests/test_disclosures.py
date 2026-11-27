@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
-from sid_research import app, disclosures as d
+from equity_research import app, disclosures as d
 
 class DisclosureTests(unittest.TestCase):
     def setUp(self):

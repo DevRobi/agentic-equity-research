@@ -1,6 +1,6 @@
 import unittest
 
-from sid_research import research_memory as rm
+from equity_research import research_memory as rm
 
 
 def answer(q):

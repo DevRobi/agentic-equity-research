@@ -2,7 +2,7 @@ import json
 import unittest
 from unittest import mock
 
-from sid_research import document_research as research
+from equity_research import document_research as research
 
 
 class PatchMergeTests(unittest.TestCase):

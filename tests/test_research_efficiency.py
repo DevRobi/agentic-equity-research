@@ -1,7 +1,7 @@
 from copy import deepcopy
 import tempfile,unittest
 from unittest.mock import patch
-from sid_research import app,document_research as research,research_memory
+from equity_research import app,document_research as research,research_memory
 
 
 class ResearchEfficiencyTests(unittest.TestCase):

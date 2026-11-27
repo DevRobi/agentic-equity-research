@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from datetime import date, datetime, timedelta, timezone
 
-from sid_research import app, improvement, ir_mapper as m, llm, research_sources as src
+from equity_research import app, improvement, ir_mapper as m, llm, research_sources as src
 
 TODAY = date.today().isoformat()  # local date: the collector drops items dated after today
 

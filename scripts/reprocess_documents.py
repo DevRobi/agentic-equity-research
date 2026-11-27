@@ -2,8 +2,8 @@
 import sys,time,json
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from sid_research import app,document_pipeline as pipeline
-root=Path.home()/'Library/Application Support/SidResearch';db=app.connect(root)
+from equity_research import app,document_pipeline as pipeline
+root=Path.home()/'Library/Application Support/EquityResearch';db=app.connect(root)
 last=0
 def progress(message):
  global last

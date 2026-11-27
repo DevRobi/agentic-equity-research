@@ -3,7 +3,7 @@ from copy import deepcopy
 import unittest
 from unittest.mock import Mock,patch
 
-from sid_research import filing_gate as gate
+from equity_research import filing_gate as gate
 
 
 class FilingGateTests(unittest.TestCase):

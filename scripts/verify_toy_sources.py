@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin,urlparse
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from sid_research import app,disclosures
+from equity_research import app,disclosures
 class Links(HTMLParser):
  def __init__(self):super().__init__();self.links=[]
  def handle_starttag(self,t,attrs):
@@ -17,7 +17,7 @@ def inspect(row):
  for source in list(row['sources']):
   url=source['url']
   try:
-   raw=app.fetch(url,'SidResearch personal research source validation')
+   raw=app.fetch(url,'EquityResearch personal research source validation')
    pages,_,_=disclosures.extract(raw,url)
    source['check']='retrieved';source['checked_at']=app.now();source['extracted_characters']=sum(len(t) for _,t in pages)
    if raw.startswith(b'%PDF'):continue
@@ -30,7 +30,7 @@ def inspect(row):
     elif re.search(r'\.pdf(?:\?|$)',link,re.I) and not re.search(r'(privacy|cookie|terms|policy|remuneration)',link,re.I):pdfs.append(link)
    for link in list(dict.fromkeys(feeds))[:2]:
     try:
-     items=app.parse_feed(app.fetch(link,'SidResearch source validation'))
+     items=app.parse_feed(app.fetch(link,'EquityResearch source validation'))
      if items:additions.append(dict(kind='rss',url=link,notes='Feed linked by official issuer page; no automatic inference of independent corroboration.',check='feed parsed',items=len(items)))
     except Exception:pass
    # Register a small initial subset, preserving index for future discovery. Not exhaustive.

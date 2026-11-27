@@ -7,7 +7,7 @@ import tempfile
 from types import SimpleNamespace
 import unittest
 from unittest.mock import Mock,patch
-from sid_research import credentials,exa_search,web_research as web
+from equity_research import credentials,exa_search,web_research as web
 
 
 class ExaTests(unittest.TestCase):
@@ -110,7 +110,7 @@ class ExaTests(unittest.TestCase):
             self.assertEqual(search.state['calls'],1)
 
     def test_pubmed_original_abstract_identity_and_conservative_date(self):
-        from sid_research.medical_sources import original_abstract
+        from equity_research.medical_sources import original_abstract
         raw=b'<PubmedArticleSet><PubmedArticle><MedlineCitation><PMID>123</PMID><Article><ArticleTitle>Cohort</ArticleTitle><Journal><JournalIssue><PubDate><Year>2025</Year><Month>Feb</Month></PubDate></JournalIssue></Journal><Abstract><AbstractText>Original eligible population observations.</AbstractText></Abstract></Article></MedlineCitation></PubmedArticle></PubmedArticleSet>'
         result=original_abstract('https://pubmed.ncbi.nlm.nih.gov/123/',Mock(return_value=raw))
         self.assertEqual(result['published_at'],'2025-02-28');self.assertEqual(result['scope'],'excerpt')

@@ -1,9 +1,9 @@
-"""Agentic Valuation: research a list of stocks; ask their filings; quality screen; value screeners."""
+"""Agentic Equity Research: research a list of stocks; ask their filings; quality screen; value screeners."""
 import streamlit as st
 
-from sid_research import demo
+from equity_research import demo
 
-st.set_page_config(page_title='Agentic Valuation', page_icon=':material/query_stats:', layout='wide')
+st.set_page_config(page_title='Agentic Equity Research', page_icon=':material/query_stats:', layout='wide')
 
 # The static snapshot (demo mode) opens on Results, since research cannot run there.
 page = st.navigation([

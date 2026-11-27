@@ -1,6 +1,6 @@
 # AI investment screener — draft specification
 
-> Scope update, 24 October 2026: v0 includes only the two Sid strategies: high-quality businesses under panic selling (large or small), and businesses before material improvement. Other strategies below are a future backlog. GPT-6 Luna is the selected LLM. See [revised data and AI plan](sid_v0_data_and_ai.md).
+> Scope update, 24 October 2026: v0 includes only the two Sid strategies: high-quality businesses under panic selling (large or small), and businesses before material improvement. Other strategies below are a future backlog. GPT-6 Luna is the selected LLM. See [revised data and AI plan](equity_research_v0_data_and_ai.md).
 Based on the user's supplied Methodology Basics. Draft dated 2026-10-19.
 
 ## Purpose

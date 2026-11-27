@@ -2,7 +2,7 @@ import json
 import tempfile
 import unittest
 from unittest.mock import patch
-from sid_research import app, disclosures, improvement, investment_memo as memo
+from equity_research import app, disclosures, improvement, investment_memo as memo
 
 class MemoTests(unittest.TestCase):
     def setUp(self):
@@ -25,7 +25,7 @@ class MemoTests(unittest.TestCase):
         self.assertTrue(all(len({r['document_id'] for r in g})==1 for g in groups))
     def test_full_memo_and_cached_resume(self):
         self.ingest();self.ingest(1)
-        with patch('sid_research.app.call_model',side_effect=self.fake) as model:
+        with patch('equity_research.app.call_model',side_effect=self.fake) as model:
             result=memo.run(self.db,self.tmp.name,'TEST',api_key='test')
             self.assertEqual(result['reading']['processed_sections'],2)
             self.assertEqual(len(result['sections']),9)
@@ -41,10 +41,10 @@ class MemoTests(unittest.TestCase):
             calls+=1
             if calls==1:raise TimeoutError('offline')
             return self.fake(*args,**kwargs)
-        with patch('sid_research.app.call_model',side_effect=flaky):
+        with patch('equity_research.app.call_model',side_effect=flaky):
             self.assertEqual(memo.run(self.db,self.tmp.name,'TEST',api_key='test')['status'],'retry_needed')
         self.assertEqual(self.db.execute('SELECT count(*) FROM investment_memos').fetchone()[0],0)
-        with patch('sid_research.app.call_model',side_effect=self.fake) as model:
+        with patch('equity_research.app.call_model',side_effect=self.fake) as model:
             self.assertIn('sections',memo.run(self.db,self.tmp.name,'TEST',api_key='test'))
             self.assertEqual(model.call_count,3)
     def test_future_and_revoked_sources_excluded(self):
@@ -89,7 +89,7 @@ class MemoTests(unittest.TestCase):
         self.ingest()
         def invalid(db,issuer,payload,ids,validator,*args,**kwargs):
             return validator(dict(claims=[dict(statement='Bad',evidence_ids=['P999'])],gaps=[]))
-        with patch('sid_research.app.call_model',side_effect=invalid):
+        with patch('equity_research.app.call_model',side_effect=invalid):
             with self.assertRaises(memo.EvidenceValidationError):
                 memo.request(self.db,'TEST','read',memo.READ,{'sections':[{'id':'actual','content':'Actual quotation'}]},lambda v:memo.validate_digest(v,{'actual':'Actual quotation'}))
         row=self.db.execute('SELECT error,response FROM memo_validation_failures LIMIT 1').fetchone()
@@ -104,14 +104,14 @@ class MemoTests(unittest.TestCase):
             content=malformed if len(packets)<=2 else valid
             return json.dumps(dict(content=[dict(type='text',text=content)],stop_reason='end_turn')).encode()
         packet=dict(sections=[dict(id='original',content='Revenue was $12 million.')])
-        with patch('sid_research.app.time.sleep'):
+        with patch('equity_research.app.time.sleep'):
             result=memo.request(self.db,'TEST','read',memo.READ,packet,lambda v:memo.validate_digest(v,{'original':'Revenue was $12 million.'}),fetcher=fetch,api_key='test')
         self.assertEqual(len(packets),3)
         self.assertIn('invalid JSON',packets[-1]['messages'][-1]['content'])
         self.assertEqual(packets[-1]['messages'][-2]['content'],malformed)
         self.assertEqual(result['claims'][0]['citations'][0]['quote'],'Revenue was $12 million.')
         self.assertEqual(self.db.execute('SELECT count(*) FROM memo_validation_failures').fetchone()[0],1)
-        with patch('sid_research.app.call_model') as model:
+        with patch('equity_research.app.call_model') as model:
             memo.request(self.db,'TEST','read',memo.READ,packet,lambda v:memo.validate_digest(v,{'original':'Revenue was $12 million.'}),api_key='test')
             model.assert_not_called()
 

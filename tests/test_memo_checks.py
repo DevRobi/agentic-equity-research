@@ -1,5 +1,5 @@
 import unittest
-from sid_research import memo_checks
+from equity_research import memo_checks
 
 
 class MemoChecksTests(unittest.TestCase):

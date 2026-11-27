@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from datetime import date
 from unittest.mock import patch
-from sid_research.app import (connect, load_csv, latest, screen, parse_feed, poll,
+from equity_research.app import (connect, load_csv, latest, screen, parse_feed, poll,
     save_evidence, analyze, validate_analysis, report, COMPANY_REQUIRED, FIN_REQUIRED)
 
 class ResearchTests(unittest.TestCase):
@@ -102,7 +102,7 @@ class ResearchTests(unittest.TestCase):
         event=self.evidence()
         result={'lane':'pre_improvement','summary':'Qualification is a lead.','claims':[{'claim':'Qualification complete','evidence_id':event['id'],'quote':'qualification is complete','kind':'reported_fact'}],'questions':['Will orders follow?'],'falsifiers':['No orders.']}
         response=json.dumps({'content':[{'type':'text','text':json.dumps(result)}],'stop_reason':'end_turn','usage':{}}).encode()
-        with patch.dict(os.environ,{'ANTHROPIC_API_KEY':'test','SID_MONTHLY_AI_CAP':'0.007','SID_LLM_MODEL':'claude-haiku-5-5'}):  # cap sized for Haiku prices
+        with patch.dict(os.environ,{'ANTHROPIC_API_KEY':'test','EQUITY_RESEARCH_MONTHLY_AI_CAP':'0.007','EQUITY_RESEARCH_LLM_MODEL':'claude-haiku-5-5'}):  # cap sized for Haiku prices
             self.assertTrue(analyze(self.db,'DEMO1',fetcher=lambda *a:response)['_review_required'])
             with self.assertRaisesRegex(ValueError,'allowance'):analyze(self.db,'DEMO1',fetcher=lambda *a:response)
     def test_incomplete_ai_rejected_and_budget_retained(self):

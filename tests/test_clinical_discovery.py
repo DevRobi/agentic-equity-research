@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from sid_research import app, clinical_discovery, disclosures
+from equity_research import app, clinical_discovery, disclosures
 
 
 class ClinicalDiscoveryTest(unittest.TestCase):

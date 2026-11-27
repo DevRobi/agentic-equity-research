@@ -1,6 +1,6 @@
 import unittest
-from sid_research.filing_financials import annual_cashflow,OCF,PPE
-from sid_research.quotes import lookup
+from equity_research.filing_financials import annual_cashflow,OCF,PPE
+from equity_research.quotes import lookup
 from test_quotes import Stock
 
 class FilingTests(unittest.TestCase):

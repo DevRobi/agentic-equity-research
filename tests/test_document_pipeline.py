@@ -1,7 +1,7 @@
 import json,tempfile,unittest
 from pathlib import Path
 from unittest.mock import patch
-from sid_research import app,disclosures as d,improvement as imp,document_pipeline as p
+from equity_research import app,disclosures as d,improvement as imp,document_pipeline as p
 class DocumentPipelineTests(unittest.TestCase):
  def setUp(self):
   self.tmp=tempfile.TemporaryDirectory();self.root=Path(self.tmp.name);self.db=app.connect(self.root);imp.initialize(self.db)

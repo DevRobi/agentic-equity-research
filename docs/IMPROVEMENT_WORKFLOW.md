@@ -7,7 +7,7 @@ The Streamlit **Businesses before improvement** tab maintains its own universe. 
 1. Add tickers, select the companies, and enter a contact email for SEC requests.
 2. Collect documents. Exact SEC ticker mapping retrieves up to two annual, three quarterly and three event reports from recent submissions; selected Exhibit 99 earnings releases are downloaded too. The source text and document hashes are archived locally.
 3. For non-SEC listings, enter dated official IR/exchange PDF or HTML document URLs. For a single company, optionally supply up to three related SEC tickers and dated official industry/customer/supplier sources. A supplied ticker does not establish a commercial relationship.
-4. Supply an OpenAI key in the password input, or set OPENAI_API_KEY. The input is held in the browser session and passed to the backend, not saved in SQLite. SEC_USER_AGENT may supply the contact identity. SID_OPENAI_MODEL defaults to gpt-6-luna. The optional SID_MONTHLY_AI_CAP guard is off by default (0); a positive value opts in. Historical reservations are not the provider balance.
+4. Supply an OpenAI key in the password input, or set OPENAI_API_KEY. The input is held in the browser session and passed to the backend, not saved in SQLite. SEC_USER_AGENT may supply the contact identity. EQUITY_RESEARCH_OPENAI_MODEL defaults to gpt-6-luna. The optional EQUITY_RESEARCH_MONTHLY_AI_CAP guard is off by default (0); a positive value opts in. Historical reservations are not the provider balance.
 5. Run/continue research. Each run reads at most the selected section budget per company. Successfully read sections are reused, failed sections can be retried, and expired job leases are reclaimable. Two additional model calls synthesize and challenge a thesis once supported mechanisms exist.
 
 ## Reasoning stages
@@ -67,7 +67,7 @@ No background schedule or push alert has been enabled. Collection/discovery runs
 ### International filing routes
 
 The initial twelve non-US listings now have explicit issuer mappings in
-`sid_research/international_filings.py`, persisted as `exchange` sources. Selecting
+`equity_research/international_filings.py`, persisted as `exchange` sources. Selecting
 **Collect saved sources** runs these routes; **Collect evidence** registers the route
 and then runs the same saved-source collector. Known global issuers no longer require
 an SEC listing or an SEC contact email for their own reports. US-listed foreign
@@ -121,8 +121,8 @@ documents are cached. Current report citations display page/block locations.
 
 Visual pages remain explicit coverage gaps until a human reviews them. The UI displays
 page images and accepts reviewed observations as attributed analyst excerpts. Optional
-vision analysis requires environment variables `SID_VISION_BASE_URL` (API base including
-`/v1` if needed), `SID_VISION_MODEL`, and `SID_VISION_API_KEY`; the endpoint must implement
+vision analysis requires environment variables `EQUITY_RESEARCH_VISION_BASE_URL` (API base including
+`/v1` if needed), `EQUITY_RESEARCH_VISION_MODEL`, and `EQUITY_RESEARCH_VISION_API_KEY`; the endpoint must implement
 OpenAI-compatible image chat requests and JSON output. It runs only on a button click,
 shares the local model allowance (an estimate, not a provider billing guarantee), and
 its output remains review metadata until a human verifies it. No vision provider is
@@ -158,7 +158,7 @@ interpretation; exact source validation and human review remain necessary.
 
 ## Full investment memos (October 22, 2026)
 
-The default improvement research button now starts `sid_research.investment_memo` as a detached sequential worker. It reads all eligible saved text, grouped by document into approximately 36,000-character input batches. It reuses parsed originals and stores content/prompt/model-keyed checkpoints. Browser refreshes or a Streamlit restart do not stop the worker. A machine reboot or worker failure requires clicking resume; this is not an operating-system service.
+The default improvement research button now starts `equity_research.investment_memo` as a detached sequential worker. It reads all eligible saved text, grouped by document into approximately 36,000-character input batches. It reuses parsed originals and stores content/prompt/model-keyed checkpoints. Browser refreshes or a Streamlit restart do not stop the worker. A machine reboot or worker failure requires clicking resume; this is not an operating-system service.
 
 The worker processes VPG, Minebea and other selected companies independently. Successful batches survive errors. Any failed reading batch withholds a new memo; later companies still run. Evidence digests are combined through bounded hierarchical reduction, without the legacy latest-60-observations cutoff. This reduction is lossy: all text entering the pipeline does not guarantee every detail survives synthesis. Exact quotes are validated, but citation matching does not prove the model's interpretation or arithmetic correct.
 

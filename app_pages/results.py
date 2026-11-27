@@ -5,9 +5,9 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
-from sid_research import demo
-from sid_research.memo_ui import history, render_memo
-from sid_research.ui_common import data_root
+from equity_research import demo
+from equity_research.memo_ui import history, render_memo
+from equity_research.ui_common import data_root
 
 
 def workspaces():

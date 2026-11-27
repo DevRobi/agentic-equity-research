@@ -1,14 +1,14 @@
 """Build the static in-browser demo: this app on stlite (Streamlit on Pyodide) with a frozen data snapshot.
 
-    .venv/bin/python scripts/export_demo_snapshot.py --out ../showcase/demo/agentic-valuation \
+    .venv/bin/python scripts/export_demo_snapshot.py --out ../showcase/demo/agentic-equity-research \
         [--spec scripts/demo_snapshot.json] [--samples ../showcase/samples]
 
 Writes, into --out:
   index.html   loads a pinned @stlite/browser from a CDN and mounts app.zip (relative URL, any base path)
-  app.zip      the app code (streamlit_app.py, app_pages/, sid_research/, .streamlit/) plus snapshot/
+  app.zip      the app code (streamlit_app.py, app_pages/, equity_research/, .streamlit/) plus snapshot/
 
 snapshot/ holds only what the demo pages read, copied read-only from the saved databases:
-  SidResearch*/research.sqlite3  one per workspace: the chosen memos (memo, valuation, notes and citation
+  EquityResearch*/research.sqlite3  one per workspace: the chosen memos (memo, valuation, notes and citation
                                  quotes in the memo JSON) and, for the main one, the quality-screen lists.
                                  Raw document text, search indexes, embeddings and the raw diligence
                                  passages are left out.
@@ -20,7 +20,7 @@ snapshot/ holds only what the demo pages read, copied read-only from the saved d
 
 Third-party articles are not republished: citation quotes and passages from news or aggregator sites are
 replaced by a note (title and link stay). SEC filings, government sites and company IR pages are kept.
-With --samples, also writes standalone HTML memos (sid_research.memo_report) for the chosen tickers.
+With --samples, also writes standalone HTML memos (equity_research.memo_report) for the chosen tickers.
 No model calls, no network. Source databases are never modified.
 """
 import argparse
@@ -44,7 +44,7 @@ APP_FILES = ['streamlit_app.py']
 # stlite 1.12 crashes on theme fonts given as "'Name':https://..." URLs; the demo names the fonts and index.html
 # loads them from Google Fonts instead.
 FONT_URL = re.compile(r'''^(\w*[fF]ont) = "'([^']+)':https?://[^"]+"''', re.M)
-APP_DIRS = ['app_pages', 'sid_research']
+APP_DIRS = ['app_pages', 'equity_research']
 OMITTED = 'Excerpt from a third-party article, not included in the public snapshot. Follow the link to read it.'
 # Sources that may be quoted: regulators/governments, and the company's own IR site (relation 'company').
 FIRST_PARTY = re.compile(r'(^|\.)(sec\.gov|[a-z0-9-]+\.gov|europa\.eu)$')
@@ -54,7 +54,7 @@ MEDIA = re.compile(r'(^|\.)(yahoo\.com|fool\.com|tradingview\.com|quiverquant\.c
                    r'benzinga\.com|globenewswire\.com|prnewswire\.com|businesswire\.com|accessnewswire\.com|'
                    r'simplywall\.st|morningstar\.com|nasdaq\.com|msn\.com|google\.com|ncbi\.nlm\.nih\.gov)$')
 PAGE_PATHS = ['research', 'results', 'ask', 'quality', 'primary_screeners', 'screeners']
-REDIRECT = ('<!doctype html><meta charset="utf-8"><title>Agentic Valuation</title>'
+REDIRECT = ('<!doctype html><meta charset="utf-8"><title>Agentic Equity Research</title>'
             '<meta http-equiv="refresh" content="0; url=../"><a href="../">Open the app</a>\n')
 ALT_ROWS = 150      # rows kept per alternative-screener table
 PRIMARY_ROWS = 100  # top companies kept per primary screen
@@ -96,7 +96,7 @@ def sanitize_memo(memo, omitted):
 
 
 def sanitize_answers(answers, omitted):
-    from sid_research.ask import source_label
+    from equity_research.ask import source_label
     out = []
     for turn in answers:
         passages = []
@@ -249,8 +249,8 @@ def main(argv=None):
     parser.add_argument('--spec', default=str(REPO / 'scripts' / 'demo_snapshot.json'))
     parser.add_argument('--out', required=True, help='static site folder (index.html + app.zip)')
     parser.add_argument('--project', default=str(REPO), help='checkout whose outputs/ holds the saved runs')
-    parser.add_argument('--data-dir', default=os.environ.get('SID_DATA_DIR', str(Path.home() / 'Library/Application Support/SidResearch')))
-    parser.add_argument('--screeners-dir', default=os.environ.get('SID_SCREENERS_DIR', str(Path.home() / 'SynologyDrive/Python_3/DataScience')))
+    parser.add_argument('--data-dir', default=os.environ.get('EQUITY_RESEARCH_DATA_DIR', str(Path.home() / 'Library/Application Support/EquityResearch')))
+    parser.add_argument('--screeners-dir', default=os.environ.get('EQUITY_RESEARCH_SCREENERS_DIR', str(Path.home() / 'SynologyDrive/Python_3/DataScience')))
     parser.add_argument('--as-of', default=date.today().isoformat(), help='date shown in the banner')
     parser.add_argument('--samples', help='also write standalone HTML memos here (<TICKER>_memo.html)')
     args = parser.parse_args(argv)
@@ -273,7 +273,7 @@ def main(argv=None):
     if spec.get('log'):
         (snapshot / 'research_log.txt').write_text(clean_log(expand(spec['log']['path'], values)))
     quality = []
-    with closing(sqlite3.connect(snapshot / 'SidResearch' / 'research.sqlite3')) as db:
+    with closing(sqlite3.connect(snapshot / 'EquityResearch' / 'research.sqlite3')) as db:
         for table in ('quality_watchlist', 'quality_imports'):
             if db.execute("SELECT 1 FROM sqlite_master WHERE name=?", (table,)).fetchone():
                 quality += [json.loads(r[0]).get('ticker') for r in db.execute(f'SELECT payload FROM {table}')]
@@ -296,7 +296,7 @@ def main(argv=None):
         (out / name / 'index.html').write_text(REDIRECT)
 
     if args.samples:
-        from sid_research import memo_report
+        from equity_research import memo_report
         samples = Path(args.samples).expanduser()
         samples.mkdir(parents=True, exist_ok=True)
         for ticker in spec.get('samples', []):

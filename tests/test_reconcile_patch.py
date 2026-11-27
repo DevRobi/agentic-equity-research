@@ -2,8 +2,8 @@ import tempfile
 import unittest
 from unittest import mock
 
-from sid_research import document_research as research
-from sid_research import research_committee as committee
+from equity_research import document_research as research
+from equity_research import research_committee as committee
 
 
 class ReconcilePatchTests(unittest.TestCase):

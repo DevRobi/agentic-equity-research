@@ -5,7 +5,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from sid_research import app, disclosures, document_research, historical_test, improvement
+from equity_research import app, disclosures, document_research, historical_test, improvement
 
 
 class HistoricalTestValidation(unittest.TestCase):
@@ -108,7 +108,7 @@ class HistoricalTestValidation(unittest.TestCase):
         db = app.connect(self.root / 'run')
         try:
             jid = document_research.enqueue_historical(db, 'TEST', '2025-01-03', market, 'manifest')
-            with patch('sid_research.valuation.fetch_snapshot', side_effect=AssertionError('live vendor called')):
+            with patch('equity_research.valuation.fetch_snapshot', side_effect=AssertionError('live vendor called')):
                 frozen = document_research.market_snapshot(db, 'TEST', as_of='2025-01-03', historical_job_id=jid)
             self.assertEqual(frozen['price_date'], '2025-01-03')
             self.assertEqual(frozen['market_cap'], 1000)

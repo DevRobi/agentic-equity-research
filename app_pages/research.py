@@ -6,9 +6,9 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
-from sid_research import demo
-from sid_research.memo_ui import log_tail
-from sid_research.ui_common import data_root
+from equity_research import demo
+from equity_research.memo_ui import log_tail
+from equity_research.ui_common import data_root
 
 
 def recorded_run():
@@ -36,8 +36,8 @@ if demo.ENABLED:
 
 
 def connect(root):
-    from sid_research import app, improvement
-    from sid_research.pipeline import store
+    from equity_research import app, improvement
+    from equity_research.pipeline import store
     db = app.connect(root)
     improvement.initialize(db)
     store.initialize(db)
@@ -63,7 +63,7 @@ def running(root):
         out = subprocess.run(['ps', '-Ao', 'command='], capture_output=True, text=True, timeout=5).stdout
     except Exception:
         return False
-    return any(re.search(r'sid_research\.(pipeline|document_research)', line) and str(root) in line
+    return any(re.search(r'equity_research\.(pipeline|document_research)', line) and str(root) in line
                and ' status' not in line for line in out.splitlines())
 
 
@@ -86,8 +86,8 @@ with st.form('research_form', border=True):
 if busy:
     st.caption('Research is running; new stocks can be added when it finishes.')
 if go and pasted.strip():
-    from sid_research.pipeline import universe
-    from sid_research.pipeline.__main__ import launch
+    from equity_research.pipeline import universe
+    from equity_research.pipeline.__main__ import launch
     with st.spinner('Matching tickers…'):
         resolved = universe.resolve_lines([l for l in pasted.splitlines() if l.strip()])
     found = [r for r in resolved if r['ticker']]

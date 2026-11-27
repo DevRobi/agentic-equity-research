@@ -1,7 +1,7 @@
 import json,tempfile,unittest
 from unittest.mock import Mock,patch
 from urllib.error import HTTPError
-from sid_research import medical_sources as medical,web_research as web
+from equity_research import medical_sources as medical,web_research as web
 
 
 def record(doi='10.1234/test',day='2025-03-01'):

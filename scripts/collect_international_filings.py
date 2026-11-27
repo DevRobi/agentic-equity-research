@@ -2,8 +2,8 @@
 import sys,json
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from sid_research import app,improvement,research_sources as src,international_filings as intl
-root=Path.home()/'Library/Application Support/SidResearch'
+from equity_research import app,improvement,research_sources as src,international_filings as intl
+root=Path.home()/'Library/Application Support/EquityResearch'
 db=app.connect(root);improvement.initialize(db)
 r=db.execute("SELECT value FROM improvement_settings WHERE key='sec_contact'").fetchone();contact=r[0] if r else ''
 report=[]

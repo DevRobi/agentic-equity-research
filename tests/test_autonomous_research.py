@@ -5,8 +5,8 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from sid_research import app,autonomous_profile,autonomous_research,autonomous_valuation
-from sid_research import document_research,driver_dcf,investment_memo
+from equity_research import app,autonomous_profile,autonomous_research,autonomous_valuation
+from equity_research import document_research,driver_dcf,investment_memo
 
 
 def specification():

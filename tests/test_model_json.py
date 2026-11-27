@@ -1,6 +1,6 @@
 import json
 import unittest
-from sid_research.model_json import parse
+from equity_research.model_json import parse
 
 class ModelJSONTests(unittest.TestCase):
  def test_redundant_brace_in_gaps(self):

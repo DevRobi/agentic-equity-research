@@ -2,8 +2,8 @@ import json,tempfile,unittest
 from unittest.mock import patch
 import numpy as np
 from urllib.error import HTTPError
-from sid_research import app,disclosures,improvement,retrieval as rag,research_agent as agent
-from sid_research.financial_math import fcf
+from equity_research import app,disclosures,improvement,retrieval as rag,research_agent as agent
+from equity_research.financial_math import fcf
 
 def embed(texts,root):
  result=[]
@@ -56,7 +56,7 @@ class RetrievalTests(unittest.TestCase):
  def test_request_cap_includes_retries(self):
   self.indexed();jid=agent.enqueue(self.db,['TEST'],'discover',1)[0];calls=[]
   def fetch(*args):calls.append(1);return b'{"content":null}'
-  with patch('sid_research.credentials.anthropic_key',return_value='test'),patch('sid_research.app.time.sleep'):
+  with patch('equity_research.credentials.anthropic_key',return_value='test'),patch('equity_research.app.time.sleep'):
    agent.run_job(self.db,self.tmp.name,jid,fetcher=fetch,embedder=embed)
   job=self.db.execute('SELECT * FROM research_jobs WHERE id=?',(jid,)).fetchone()
   self.assertEqual(len(calls),1);self.assertEqual(job['status'],'budget_reached');self.assertEqual(job['requests_used'],1)
@@ -66,18 +66,18 @@ class RetrievalTests(unittest.TestCase):
   return json.dumps(dict(content=[dict(type='text',text=json.dumps(card))],stop_reason='end_turn')).encode()
  def test_discovery_persists_notebook_monitor_skips_seen(self):
   self.indexed();jid=agent.enqueue(self.db,['TEST'],'discover',2)[0]
-  with patch('sid_research.credentials.anthropic_key',return_value='test'):
+  with patch('equity_research.credentials.anthropic_key',return_value='test'):
    agent.run_job(self.db,self.tmp.name,jid,fetcher=self.fake,embedder=embed)
   self.assertEqual(self.db.execute('SELECT status FROM research_jobs WHERE id=?',(jid,)).fetchone()[0],'complete')
   self.assertEqual(len(agent.notebook(self.db,'TEST')),1)
   jid=agent.enqueue(self.db,['TEST'],'monitor',2)[0]
-  with patch('sid_research.app.call_model') as model:agent.run_job(self.db,self.tmp.name,jid,embedder=embed);model.assert_not_called()
+  with patch('equity_research.app.call_model') as model:agent.run_job(self.db,self.tmp.name,jid,embedder=embed);model.assert_not_called()
  def test_payment_error_not_retried(self):
   self.indexed();jid=agent.enqueue(self.db,['TEST'],'discover',4)[0];calls=[]
   def fetch(*args):
-   from sid_research.llm import LLMError
+   from equity_research.llm import LLMError
    calls.append(1);raise LLMError('No credits','quota')
-  with patch('sid_research.credentials.anthropic_key',return_value='test'):
+  with patch('equity_research.credentials.anthropic_key',return_value='test'):
    with self.assertRaises(agent.FundingRequired):agent.run_job(self.db,self.tmp.name,jid,fetcher=fetch,embedder=embed)
   self.assertEqual(len(calls),1)
  def test_math_rejects_currency_and_period_mixing(self):
@@ -99,7 +99,7 @@ class RetrievalTests(unittest.TestCase):
    if mode=='memo':
     with db:db.execute('INSERT OR REPLACE INTO investment_memos VALUES(?,?,?)',(ticker,'{}',app.now()))
    agent.status(db,jid,'running',mode+' finished')
-  with patch('sid_research.improvement.collect',side_effect=collect),patch('sid_research.free_news.register'),patch('sid_research.research_sources.discover_registered',return_value=[]),patch('sid_research.research_sources.collect_registered',return_value=[]),patch('sid_research.news_articles.collect',return_value=[]),patch('sid_research.document_pipeline.available',return_value=False),patch.object(agent,'run_job',side_effect=stage):
+  with patch('equity_research.improvement.collect',side_effect=collect),patch('equity_research.free_news.register'),patch('equity_research.research_sources.discover_registered',return_value=[]),patch('equity_research.research_sources.collect_registered',return_value=[]),patch('equity_research.news_articles.collect',return_value=[]),patch('equity_research.document_pipeline.available',return_value=False),patch.object(agent,'run_job',side_effect=stage):
    agent.run_pipeline(self.db,self.tmp.name,ids[0])
    self.assertEqual(self.db.execute('SELECT status FROM research_jobs WHERE id=?',(ids[0],)).fetchone()[0],'retry_needed')
    agent.run_pipeline(self.db,self.tmp.name,ids[1])

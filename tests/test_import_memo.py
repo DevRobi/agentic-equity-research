@@ -8,8 +8,8 @@ import unittest
 from datetime import date
 from pathlib import Path
 
-from sid_research import import_memo, memo_report
-from sid_research.document_research import HEADINGS
+from equity_research import import_memo, memo_report
+from equity_research.document_research import HEADINGS
 
 SPEC = Path(__file__).resolve().parents[1] / '.claude/skills/research-memo/example_valuation_spec.json'
 SOURCE = ('Omeros Corporation quarterly report. YARTEMLEA net sales were $9.9 million for the three months ended '

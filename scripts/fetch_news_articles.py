@@ -2,8 +2,8 @@
 import argparse,json,sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from sid_research import app,improvement,news_articles
-p=argparse.ArgumentParser();p.add_argument('--tickers',nargs='+',required=True);p.add_argument('--limit',type=int,default=8);p.add_argument('--contains',help='Optional headline substring');p.add_argument('--root',type=Path,default=Path.home()/'Library/Application Support/SidResearch');a=p.parse_args()
+from equity_research import app,improvement,news_articles
+p=argparse.ArgumentParser();p.add_argument('--tickers',nargs='+',required=True);p.add_argument('--limit',type=int,default=8);p.add_argument('--contains',help='Optional headline substring');p.add_argument('--root',type=Path,default=Path.home()/'Library/Application Support/EquityResearch');a=p.parse_args()
 db=app.connect(a.root);improvement.initialize(db)
 for ticker in a.tickers:
  ids=None

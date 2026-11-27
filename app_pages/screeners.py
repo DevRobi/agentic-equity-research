@@ -8,11 +8,11 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
-from sid_research import demo
-from sid_research.ui_common import send_to_research_button
+from equity_research import demo
+from equity_research.ui_common import send_to_research_button
 
 FOLDER = demo.screeners_dir() if demo.ENABLED else \
-    Path(os.environ.get('SID_SCREENERS_DIR', Path.home() / 'SynologyDrive' / 'Python_3' / 'DataScience'))
+    Path(os.environ.get('EQUITY_RESEARCH_SCREENERS_DIR', Path.home() / 'SynologyDrive' / 'Python_3' / 'DataScience'))
 
 
 def runner():

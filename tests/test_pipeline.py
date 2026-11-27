@@ -4,8 +4,8 @@ import unittest
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from sid_research import app, improvement, llm
-from sid_research.pipeline import factpack, filings, financials, identity, report, score, store, triage, universe
+from equity_research import app, improvement, llm
+from equity_research.pipeline import factpack, filings, financials, identity, report, score, store, triage, universe
 
 
 class Info:
@@ -281,8 +281,8 @@ class ScoreReportTests(unittest.TestCase):
 
 class HarvestTests(unittest.TestCase):
     def test_crawl_follows_pagination_and_stores_every_document_once(self):
-        from sid_research import ir_mapper, research_sources
-        from sid_research.pipeline import harvest
+        from equity_research import ir_mapper, research_sources
+        from equity_research.pipeline import harvest
         with tempfile.TemporaryDirectory() as tmp:
             db = db_with(tmp)
             ir_mapper.initialize(db)
@@ -314,7 +314,7 @@ class HarvestTests(unittest.TestCase):
             db.close()
 
     def test_gap_fill_keeps_only_tool_returned_trusted_urls(self):
-        from sid_research.pipeline import harvest
+        from equity_research.pipeline import harvest
         with tempfile.TemporaryDirectory() as tmp:
             db = db_with(tmp)
             with db:

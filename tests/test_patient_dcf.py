@@ -3,7 +3,7 @@ from pathlib import Path
 import unittest
 from unittest.mock import patch
 
-from sid_research import historical_test, investment_memo, web_discovery
+from equity_research import historical_test, investment_memo, web_discovery
 
 
 PACKET = Path(__file__).resolve().parents[1] / 'outputs/historical-tests/packets/OMER_2026-06-01.json'

@@ -15,7 +15,7 @@ APP = Path(__file__).resolve().parents[1] / 'streamlit_app.py'
 class StreamlitAppSmokeTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
-        self.env = mock.patch.dict(os.environ, {'SID_DATA_DIR': self.tmp.name})
+        self.env = mock.patch.dict(os.environ, {'EQUITY_RESEARCH_DATA_DIR': self.tmp.name})
         self.env.start()
         os.environ.pop('ANTHROPIC_API_KEY', None)
 
@@ -65,7 +65,7 @@ class StreamlitAppSmokeTest(unittest.TestCase):
         runner = Path.home() / 'SynologyDrive' / 'Python_3' / 'DataScience' / 'run_screener.py'
         if runner.exists():
             (folder / 'run_screener.py').write_text(runner.read_text())
-        with mock.patch.dict(os.environ, {'SID_SCREENERS_DIR': str(folder)}):
+        with mock.patch.dict(os.environ, {'EQUITY_RESEARCH_SCREENERS_DIR': str(folder)}):
             at = self.app()
             at.switch_page('app_pages/screeners.py').run()
             self.assertEqual([e.message for e in at.exception], [])

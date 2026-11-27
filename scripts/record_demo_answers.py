@@ -21,9 +21,9 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO))
-os.environ['SID_LLM_PROVIDER'] = 'claude-code'  # subscription via `claude -p`, never API credits
+os.environ['EQUITY_RESEARCH_LLM_PROVIDER'] = 'claude-code'  # subscription via `claude -p`, never API credits
 
-from sid_research import ask, retrieval  # noqa: E402
+from equity_research import ask, retrieval  # noqa: E402
 
 
 def embedder_for(project, cache):
@@ -54,7 +54,7 @@ def main(argv=None):
     parser.add_argument('--spec', required=True, help='JSON list of {db, tickers, question}')
     parser.add_argument('-o', '--output', required=True)
     parser.add_argument('--project', default=str(REPO), help='checkout whose .venv-docling runs the embeddings')
-    parser.add_argument('--cache', default=str(Path.home() / 'Library/Application Support/SidResearch/embedding-models'))
+    parser.add_argument('--cache', default=str(Path.home() / 'Library/Application Support/EquityResearch/embedding-models'))
     args = parser.parse_args(argv)
 
     embed = embedder_for(args.project, args.cache)
@@ -62,7 +62,7 @@ def main(argv=None):
 
     def query_vector(db, root, query, embedder):  # cached vector if present, otherwise compute without saving
         import numpy as np
-        from sid_research import app
+        from equity_research import app
         key = app.digest((retrieval.MODEL + query).encode())
         row = db.execute('SELECT vector FROM rag_query_vectors WHERE key=?', (key,)).fetchone()
         if row:

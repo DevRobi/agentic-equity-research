@@ -1,4 +1,4 @@
-# Agentic Valuation: portfolio notes
+# Agentic Equity Research: portfolio notes
 
 **One line:** a local system I use to find good businesses at low cash-flow multiples and write evidence-cited, scenario-valued memos on companies before an operating improvement shows up in earnings.
 
@@ -32,7 +32,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements-web.txt
 .venv/bin/python -m unittest discover -s tests          # 367 tests, ~8 s, no network
 .venv/bin/streamlit run streamlit_app.py --server.port 8501
 claude   # then /research-memo OMER: research in Claude Code, no API cost
-.venv/bin/python -m sid_research.memo_report OMER --db outputs/historical-tests/runs/OMER_2026-06-01_0196a563f8/research.sqlite3 -o omer.html
+.venv/bin/python -m equity_research.memo_report OMER --db outputs/historical-tests/runs/OMER_2026-06-01_0196a563f8/research.sqlite3 -o omer.html
 ```
 
 ## Best views to screenshot
@@ -40,15 +40,6 @@ claude   # then /research-memo OMER: research in Claude Code, no API cost
 - **Research results**: the sortable table, then OMER's memo: KPIs, value-vs-price bars, FCFF fan, sources.
 - `examples/OMER_2026-06-01_memo.html`: the exported one-pager.
 - **Quality screen**, "Show only below 10×" on.
-
-## What went wrong, and what I'd change
-
-- **Made-up citations.** The model cites passages that aren't in the source. Quotes must match the downloaded text: 29 responses were rejected, many for reformatted table rows, so strictness costs retries. In the OMER replay 25 of 27 cited notes match.
-- **Unstable valuations.** Replays of one company and cutoff gave Bull values from $0 to $38 because the model picks assumptions. The output is a range, not a target. Next: fixed sector assumptions and sensitivity tests.
-- **Negative equity shows as $0.** For a cash-burning biotech, Bear/Base equity is floored at zero; the viewer now flags this.
-- **Cost and failures.** Runs stopped on HTTP 429/520 and API bills added up. I added budget reservations, checkpoints, no automatic paid retries, and a Claude Code route that runs on my subscription.
-- **Hindsight.** Replays check source dates and hashes against the cutoff, but the model may already know what happened later. Documented, not solved.
-- **Scope creep.** Three research profiles, ~50 modules and 14 design docs for two strategies; the dense code is hard to review. Next time: fewer modules, one design note per profile.
 
 ## Stack
 

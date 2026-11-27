@@ -8,7 +8,7 @@ import unittest
 from contextlib import closing
 from pathlib import Path
 
-from sid_research import memo_report as report
+from equity_research import memo_report as report
 
 
 def case(name, value, raw=None, forecast=(), **extra):
@@ -150,7 +150,7 @@ class LoadingTests(unittest.TestCase):
 @unittest.skipUnless(importlib.util.find_spec('streamlit') and importlib.util.find_spec('altair'), 'web extras not installed')
 class ChartTests(unittest.TestCase):
     def test_altair_specs_include_price_rule_and_all_cases(self):
-        from sid_research import memo_viewer_ui as ui
+        from equity_research import memo_viewer_ui as ui
         valuation = sample_memo()['valuation']
         spec = ui.scenario_chart(valuation).to_dict()
         self.assertEqual(len(spec['layer']), 4)  # bars, labels, price rule, price label

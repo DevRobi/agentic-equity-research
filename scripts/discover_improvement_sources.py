@@ -4,8 +4,8 @@ logging.getLogger("pypdf").setLevel(logging.ERROR)
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from sid_research import app,disclosures
-from sid_research.source_discovery import discover
+from equity_research import app,disclosures
+from equity_research.source_discovery import discover
 
 PATH=Path(__file__).resolve().parents[1]/'config/improvement_toy_universe.json'
 
@@ -16,7 +16,7 @@ def inspect(row):
         url=source['url'];target='https://fred.stlouisfed.org/graph/fredgraph.csv?id='+url if source['kind']=='fred' else url
         source.pop('error',None)
         try:
-            raw=app.fetch(target,'SidResearch public source discovery');source['checked_at']=app.now()
+            raw=app.fetch(target,'EquityResearch public source discovery');source['checked_at']=app.now()
             cache=PATH.parent.parent/'.cache/source_validation';cache.mkdir(parents=True,exist_ok=True)
             (cache/app.digest(target.encode())).write_bytes(raw)
             if source['kind'] in ('rss','news_search'):

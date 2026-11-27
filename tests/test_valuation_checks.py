@@ -2,7 +2,7 @@
 from copy import deepcopy
 import sqlite3
 import unittest
-from sid_research import agentic_valuation, driver_dcf, research_committee, valuation_checks, web_research
+from equity_research import agentic_valuation, driver_dcf, research_committee, valuation_checks, web_research
 from tests.test_agentic_strategy import market
 
 

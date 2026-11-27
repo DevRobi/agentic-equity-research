@@ -2,7 +2,7 @@ import json
 import tempfile
 import unittest
 from unittest.mock import patch
-from sid_research import app, disclosures, improvement as imp
+from equity_research import app, disclosures, improvement as imp
 
 class ImprovementTests(unittest.TestCase):
     def setUp(self):
@@ -20,7 +20,7 @@ class ImprovementTests(unittest.TestCase):
     def test_fabricated_quote_rejected(self):
         with self.assertRaises(ValueError):imp.validate_citations([{'statement':'growth','citations':[{'chunk_id':'x','quote':'invented evidence'}]}],{'x':'real evidence'})
     def test_missing_key_and_evidence_do_not_make_rank(self):
-        with patch.dict('os.environ',{},clear=True), patch('sid_research.credentials.research_key',return_value=False):
+        with patch.dict('os.environ',{},clear=True), patch('equity_research.credentials.research_key',return_value=False):
             self.assertEqual(imp.research(self.db,'TEST')['status'],'missing_data')
             self.ingest()
             self.assertEqual(imp.research(self.db,'TEST')['status'],'configuration_needed')
@@ -42,7 +42,7 @@ class ImprovementTests(unittest.TestCase):
             if 'thesis' in packet:
                 return validator(dict(verdict='watch',critique='Scale is unknown',unsupported_claims=[],counterevidence=[],priority_cap=60,next_checks=['Verify scale']))
             return validator(dict(cases={k:'Conditional operating path; scale unknown' for k in ('base','bull','thesis_fails','severe_downside')},downside=dict(status='unverified',assessment='Need financials',valuation_as_of='unknown',existing_business='unknown',balance_sheet='unknown',cash_conversion='unknown',dilution='unknown',evidence=[],missing_evidence=['Valuation']),thesis='Qualification may lead to ramp',stage='early_signal',mechanism_chain='Qualification → volume → margin',structural_vs_cyclical='Unknown',market_expectations='Unknown',horizon='2–3 years',scores={k:4 for k in ['evidence','materiality','durability','execution','early_signal']},claims=[dict(statement='Qualification completed',citations=[ref])],risks=['Demand'],falsifiers=['No shipments'],milestones=[dict(indicator='Shipments',expected_window='Next year',disconfirming_outcome='Delayed')],research_gaps=['Scale'],next_sources=['Customer reports']))
-        with patch('sid_research.app.call_model',side_effect=call):
+        with patch('equity_research.app.call_model',side_effect=call):
             r=imp.research(self.db,'TEST',api_key='test')
             self.assertEqual(r['priority'],60);self.assertEqual(len(calls),3)
             imp.research(self.db,'TEST',api_key='test')
@@ -52,9 +52,9 @@ class ImprovementTests(unittest.TestCase):
         with self.db:self.db.execute("DELETE FROM improvement_checkpoints WHERE stage='review'")
         before=len(calls)
         def fail_review(*args,**kwargs):raise TimeoutError('Provider temporarily unavailable')
-        with patch('sid_research.app.call_model',side_effect=fail_review):
+        with patch('equity_research.app.call_model',side_effect=fail_review):
             self.assertEqual(imp.research(self.db,'TEST',api_key='test')['status'],'retry_needed')
-        with patch('sid_research.app.call_model',side_effect=call):
+        with patch('equity_research.app.call_model',side_effect=call):
             self.assertIn('thesis',imp.research(self.db,'TEST',api_key='test'))
         self.assertEqual(len(calls),before+1) # only the failed review is called again
     def test_invalid_citation_retries_once_and_retains_failed_section(self):
@@ -63,7 +63,7 @@ class ImprovementTests(unittest.TestCase):
             calls.append(payload)
             c=json.loads(payload['messages'][1]['content'])['current']
             return validator(dict(disposition='relevant',rationale='test',facts=[dict(category='capacity',statement='Unsupported',citations=[dict(chunk_id=c['id'],quote='Invented passage absent from source')])],mechanisms=[],questions=[]))
-        with patch('sid_research.app.call_model',side_effect=call):
+        with patch('equity_research.app.call_model',side_effect=call):
             self.assertEqual(imp.research(self.db,'TEST',max_sections=1,api_key='test')['status'],'needs_more_evidence')
         self.assertEqual(len(calls),2)
         self.assertIn('previous response failed validation',calls[1]['messages'][-1]['content'])

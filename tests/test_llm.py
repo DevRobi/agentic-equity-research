@@ -8,7 +8,7 @@ import unittest
 from types import SimpleNamespace
 from unittest.mock import Mock, patch
 
-from sid_research import llm
+from equity_research import llm
 
 
 def cli_result(**fields):
@@ -22,7 +22,7 @@ class ProviderTests(unittest.TestCase):
     def test_default_model_is_sonnet_and_overridable(self):
         with patch.dict(os.environ, {}, clear=True):
             self.assertEqual(llm.model(), 'claude-sonnet-5-5')
-        with patch.dict(os.environ, {'SID_LLM_MODEL': 'claude-sonnet-5-5'}):
+        with patch.dict(os.environ, {'EQUITY_RESEARCH_LLM_MODEL': 'claude-sonnet-5-5'}):
             self.assertEqual(llm.model(), 'claude-sonnet-5-5')
 
     def test_provider_defaults_to_claude_code_without_a_key(self):
@@ -30,9 +30,9 @@ class ProviderTests(unittest.TestCase):
             self.assertEqual(llm.provider(), 'claude-code')
         with patch.dict(os.environ, {}, clear=True), patch.object(llm, '_api_key', return_value='k'):
             self.assertEqual(llm.provider(), 'anthropic')
-        with patch.dict(os.environ, {'SID_LLM_PROVIDER': 'claude-code'}), patch.object(llm, '_api_key', return_value='k'):
+        with patch.dict(os.environ, {'EQUITY_RESEARCH_LLM_PROVIDER': 'claude-code'}), patch.object(llm, '_api_key', return_value='k'):
             self.assertEqual(llm.provider(), 'claude-code')
-        with patch.dict(os.environ, {'SID_LLM_PROVIDER': 'openai'}):
+        with patch.dict(os.environ, {'EQUITY_RESEARCH_LLM_PROVIDER': 'openai'}):
             with self.assertRaises(ValueError):
                 llm.provider()
 

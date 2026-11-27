@@ -1,7 +1,7 @@
 import json
 import tempfile
 import unittest
-from sid_research import app,improvement,research_sources as src
+from equity_research import app,improvement,research_sources as src
 
 class SourceTests(unittest.TestCase):
     def setUp(self):
@@ -77,7 +77,7 @@ class SourceTests(unittest.TestCase):
         src.discover_registered(self.db,'MU',fetcher=lambda u,a:page)
         self.assertEqual(len(src.sources(self.db,'MU')),2)
     def test_discovery_excludes_noise_and_external_html(self):
-        from sid_research.source_discovery import discover
+        from equity_research.source_discovery import discover
         page=b'<a href="/privacy.pdf">Privacy report</a><a href="http://example.com/report.pdf">Report</a><a href="https://other.com/news">News</a><a href="https://cdn.example.com/results.pdf#page=2">Results</a>'
         links=discover(page,'https://example.com/')
         self.assertEqual([x['url'] for x in links],['https://cdn.example.com/results.pdf'])
@@ -101,7 +101,7 @@ class SourceTests(unittest.TestCase):
             self.assertEqual(app.fetch('https://example.com/report','test'),b'<html>Annual report</html>')
             check.assert_called_once_with('https://example.com/report')
     def test_extensionless_publisher_reports(self):
-        from sid_research.source_discovery import discover
+        from equity_research.source_discovery import discover
         for base,href in [('https://www.groupetva.ca/','/fichier/378/telecharger'),('https://www.aena.es/','/sites/Satellite?blobwhere=123&ssbinary=true')]:
             links=discover(f'<a href="{href}">English version</a>'.encode(),base)
             self.assertEqual(len(links),1)

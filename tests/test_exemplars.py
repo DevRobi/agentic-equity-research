@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-from sid_research import agentic_profile, llm
+from equity_research import agentic_profile, llm
 
 
 class ExemplarTests(unittest.TestCase):
