@@ -1,0 +1,1453 @@
+{
+ "cases": {
+  "Bear": {
+   "money_unit": "units",
+   "discount_rate": 0.18,
+   "terminal_growth": 0.005,
+   "tax_rate": 0,
+   "opening_working_capital": 1000000,
+   "share_count_multiplier": 1.35,
+   "net_claims_adjustment": 20000000,
+   "nonoperating_value": 0,
+   "cogs_ratio": [
+    0.45,
+    0.45,
+    0.45,
+    0.45,
+    0.46,
+    0.47,
+    0.48,
+    0.49,
+    0.5,
+    0.5
+   ],
+   "annual_fixed_opex": [
+    100000000,
+    130000000,
+    145000000,
+    145000000,
+    140000000,
+    135000000,
+    130000000,
+    125000000,
+    120000000,
+    120000000
+   ],
+   "annual_depreciation": [
+    1500000.0,
+    2000000,
+    2500000.0,
+    3000000,
+    3000000,
+    3000000,
+    3000000,
+    3000000,
+    3000000,
+    3000000
+   ],
+   "annual_capex": [
+    4000000,
+    5000000,
+    5000000,
+    5000000,
+    4000000,
+    4000000,
+    4000000,
+    4000000,
+    4000000,
+    4000000
+   ],
+   "working_capital_ratio": [
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1
+   ],
+   "drivers": [
+    {
+     "name": "YARTEMLEA U.S. TA-TMA",
+     "unit_type": "patients",
+     "population_stage": "upstream",
+     "unit_definition": "Annual U.S. allogeneic hematopoietic cell transplant recipients at risk of developing TA-TMA before incidence, diagnosis/eligibility, annual treatment uptake and regulatory factor; one served patient represents one assumed treatment course in that year.",
+     "price_unit": "units",
+     "annual_market_units": [
+      22000,
+      22000,
+      22000,
+      22000,
+      22000,
+      22000,
+      22000,
+      22000,
+      22000,
+      22000
+     ],
+     "incidence": [
+      0.04,
+      0.04,
+      0.04,
+      0.04,
+      0.04,
+      0.04,
+      0.04,
+      0.04,
+      0.04,
+      0.04
+     ],
+     "eligible_share": [
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35
+     ],
+     "penetration": [
+      0.05,
+      0.07,
+      0.08,
+      0.09,
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1
+     ],
+     "net_revenue_per_unit": [
+      250000,
+      250000,
+      250000,
+      250000,
+      250000,
+      250000,
+      250000,
+      250000,
+      250000,
+      250000
+     ],
+     "approval_probability": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "economic_share": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "original_price_unit": "units"
+    },
+    {
+     "name": "YARTEMLEA EU TA-TMA",
+     "unit_type": "patients",
+     "population_stage": "upstream",
+     "unit_definition": "Annual EU allogeneic hematopoietic cell transplant recipients at risk of TA-TMA before incidence, diagnosis/eligibility, annual treatment uptake and EMA approval factor; one served patient represents one assumed treatment course in that year.",
+     "price_unit": "units",
+     "annual_market_units": [
+      40000,
+      40000,
+      40000,
+      40000,
+      40000,
+      40000,
+      40000,
+      40000,
+      40000,
+      40000
+     ],
+     "incidence": [
+      0.04,
+      0.04,
+      0.04,
+      0.04,
+      0.04,
+      0.04,
+      0.04,
+      0.04,
+      0.04,
+      0.04
+     ],
+     "eligible_share": [
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.3
+     ],
+     "penetration": [
+      0,
+      0,
+      0.01,
+      0.02,
+      0.03,
+      0.04,
+      0.04,
+      0.04,
+      0.04,
+      0.04
+     ],
+     "net_revenue_per_unit": [
+      110000,
+      110000,
+      110000,
+      110000,
+      110000,
+      110000,
+      110000,
+      110000,
+      110000,
+      110000
+     ],
+     "approval_probability": [
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35,
+      0.35
+     ],
+     "economic_share": [
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7
+     ],
+     "original_price_unit": "units"
+    }
+   ],
+   "forward_path": {
+    "mechanism": "U.S. YARTEMLEA remains approved and launched, but difficult diagnosis, uncertain real-world comparative benefit, limited access and poor repeat ordering constrain commercial value capture. EU uptake is small and probability-weighted. Zaltenibart contingent payments and early pipeline value are excluded.",
+    "adoption_and_scale": "For the 2026 stub through 2035, U.S. uptake rises from 5% to 10% of the assumed eligible incident pool. EU uptake begins in 2028 only in the probability-weighted case. Q1 wholesaler sales may include channel stocking and are not assumed to equal recurring patient demand; these are analyst assumptions, not issuer forecasts.",
+    "margin_and_reinvestment": "COGS normalizes upward from launch-period low-basis inventory to 50% by maturity. Fixed costs rise during launch buildout and moderate only gradually. Capex and working capital remain explicit, so incremental revenue does not convert directly to FCFF.",
+    "funding_and_dilution": "Reported March 31, 2026 cash and short-term investments were $135.316 million; 2029 Notes principal was $70.785 million due June 2029. Assume 35% share-count expansion and $20 million additional claims for estimated post-balance-date use and financing friction. This is not a full financing schedule; forecast FCFF burn is not deducted again.",
+    "competitive_and_duration": "U.S. FDA approval for TA-TMA is achieved and set to probability 1. Supplied clinical evidence is retrospective, mixed and not product-specific; diagnosis is challenging and serious infections were reported in 36% (10/28) of treated trial patients regardless of causality. Competition, access, safety and outsourced manufacturing constrain duration.",
+    "terminal_basis": "Terminal value uses final-year FCFF with 0.5% growth and an 18% discount rate; it is floored at zero if final FCFF is negative. No temporary launch peak, pipeline success or contingent milestone ceiling is capitalized.",
+    "no_positive_cash_flow_reason": "Assumed annual patient-course revenue remains immaterial relative to $120\u2013145 million fixed operating expense, COGS and reinvestment. FCFF remains negative through 2035, reflecting weak uptake with a continuing organization, not automatic liquidation."
+   },
+   "original_money_unit": "millions"
+  },
+  "Base": {
+   "money_unit": "units",
+   "discount_rate": 0.15,
+   "terminal_growth": 0.01,
+   "tax_rate": 0,
+   "opening_working_capital": 1000000,
+   "share_count_multiplier": 1.2,
+   "net_claims_adjustment": 10000000,
+   "nonoperating_value": 0,
+   "cogs_ratio": [
+    0.35,
+    0.32,
+    0.3,
+    0.29,
+    0.28,
+    0.28,
+    0.29,
+    0.3,
+    0.31,
+    0.32
+   ],
+   "annual_fixed_opex": [
+    90000000,
+    115000000,
+    125000000,
+    125000000,
+    120000000,
+    115000000,
+    110000000,
+    105000000,
+    100000000,
+    100000000
+   ],
+   "annual_depreciation": [
+    1500000.0,
+    2000000,
+    2500000.0,
+    3000000,
+    3000000,
+    3000000,
+    3000000,
+    3000000,
+    3000000,
+    3000000
+   ],
+   "annual_capex": [
+    4000000,
+    5000000,
+    5000000,
+    5000000,
+    4000000,
+    4000000,
+    4000000,
+    4000000,
+    4000000,
+    4000000
+   ],
+   "working_capital_ratio": [
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08,
+    0.08
+   ],
+   "drivers": [
+    {
+     "name": "YARTEMLEA U.S. TA-TMA",
+     "unit_type": "patients",
+     "population_stage": "upstream",
+     "unit_definition": "Annual U.S. allogeneic hematopoietic cell transplant recipients at risk of developing TA-TMA before incidence, diagnosis/eligibility, annual treatment uptake and regulatory factor; one served patient represents one assumed treatment course in that year.",
+     "price_unit": "units",
+     "annual_market_units": [
+      22000,
+      22000,
+      22000,
+      22000,
+      22000,
+      22000,
+      22000,
+      22000,
+      22000,
+      22000
+     ],
+     "incidence": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05
+     ],
+     "eligible_share": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "penetration": [
+      0.08,
+      0.14,
+      0.2,
+      0.26,
+      0.3,
+      0.33,
+      0.35,
+      0.36,
+      0.36,
+      0.35
+     ],
+     "net_revenue_per_unit": [
+      300000,
+      300000,
+      300000,
+      300000,
+      300000,
+      300000,
+      300000,
+      300000,
+      300000,
+      300000
+     ],
+     "approval_probability": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "economic_share": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "original_price_unit": "units"
+    },
+    {
+     "name": "YARTEMLEA EU TA-TMA",
+     "unit_type": "patients",
+     "population_stage": "upstream",
+     "unit_definition": "Annual EU allogeneic hematopoietic cell transplant recipients at risk of TA-TMA before incidence, diagnosis/eligibility, annual treatment uptake and EMA approval factor; one served patient represents one assumed treatment course in that year.",
+     "price_unit": "units",
+     "annual_market_units": [
+      40000,
+      40000,
+      40000,
+      40000,
+      40000,
+      40000,
+      40000,
+      40000,
+      40000,
+      40000
+     ],
+     "incidence": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.05
+     ],
+     "eligible_share": [
+      0.45,
+      0.45,
+      0.45,
+      0.45,
+      0.45,
+      0.45,
+      0.45,
+      0.45,
+      0.45,
+      0.45
+     ],
+     "penetration": [
+      0,
+      0,
+      0.03,
+      0.06,
+      0.1,
+      0.14,
+      0.17,
+      0.19,
+      0.2,
+      0.2
+     ],
+     "net_revenue_per_unit": [
+      150000,
+      150000,
+      150000,
+      150000,
+      150000,
+      150000,
+      150000,
+      150000,
+      150000,
+      150000
+     ],
+     "approval_probability": [
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.65
+     ],
+     "economic_share": [
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8
+     ],
+     "original_price_unit": "units"
+    }
+   ],
+   "forward_path": {
+    "mechanism": "The approved U.S. product grows into a specialized center-led franchise as diagnosis awareness, formularies and reimbursement improve. Q1 sales and 30 ordering accounts establish initial launch access, not recurrent patient demand. EU contribution is separately probability-weighted; zaltenibart milestones and royalties are excluded because achievement and timing are uncertain and controlled by Novo Nordisk.",
+    "adoption_and_scale": "U.S. penetration rises from 8% in the 2026 run-rate to 36% in 2033\u201334 before modest saturation. Counts represent assumed annual treatment courses, not lifetime patients. EU commercialization begins in 2028 in the probability-weighted model, with lower net pricing and retained economics. Funnel and price are analyst assumptions, not disclosed forecasts.",
+    "margin_and_reinvestment": "COGS moves from 35% toward 28% before rising to 32% as mature competition and pricing pressure affect economics. Fixed costs rise during launch expansion then decline through pipeline prioritization and a more focused organization. Capex and 8% sales-based working capital are explicit.",
+    "funding_and_dilution": "The dated balance sheet reports $135.316 million cash and short-term investments and $70.785 million of 2029 Notes principal due June 2029. Model 20% share-count expansion and $10 million additional claims for estimated post-balance-date use and financing friction. The simplified model does not forecast note settlement or ATM issuance timing; ATM capacity is not committed funding. FCFF already reflects modeled operating burn.",
+    "competitive_and_duration": "U.S. approval is achieved, so no second approval discount is applied. Uptake remains uncertain given challenging diagnosis, competing treatment approaches and lack of product-specific comparative evidence in supplied retrospective studies. Serious infections in 36% (10/28) of treated trial patients and outsourced manufacturing constrain durability and pricing power.",
+    "terminal_basis": "Terminal value uses final 2035 FCFF, 1% growth and a 15% discount rate, including ongoing COGS, operating expense, capex and working capital. The product is treated as a finite niche franchise exposed to competition and price pressure; no pipeline or contingent zaltenibart value is included.",
+    "no_positive_cash_flow_reason": "Annual revenue reaches roughly $72\u201373 million, below modeled fixed expense of about $100\u2013125 million before COGS and reinvestment. FCFF remains negative through 2035 under these assumed patient, uptake, price and cost inputs. That does not prove equity is literally worth zero; the calculator\u2019s floor is an operating-valuation limitation."
+   },
+   "original_money_unit": "millions"
+  },
+  "Bull": {
+   "money_unit": "units",
+   "discount_rate": 0.13,
+   "terminal_growth": 0.015,
+   "tax_rate": 0,
+   "opening_working_capital": 1000000,
+   "share_count_multiplier": 1.1,
+   "net_claims_adjustment": 5000000,
+   "nonoperating_value": 0,
+   "cogs_ratio": [
+    0.3,
+    0.28,
+    0.26,
+    0.25,
+    0.24,
+    0.24,
+    0.25,
+    0.26,
+    0.27,
+    0.28
+   ],
+   "annual_fixed_opex": [
+    85000000,
+    110000000,
+    120000000,
+    120000000,
+    115000000,
+    110000000,
+    105000000,
+    100000000,
+    95000000,
+    95000000
+   ],
+   "annual_depreciation": [
+    1500000.0,
+    2000000,
+    2500000.0,
+    3000000,
+    3000000,
+    3000000,
+    3000000,
+    3000000,
+    3000000,
+    3000000
+   ],
+   "annual_capex": [
+    4000000,
+    5000000,
+    5000000,
+    5000000,
+    4000000,
+    4000000,
+    4000000,
+    4000000,
+    4000000,
+    4000000
+   ],
+   "working_capital_ratio": [
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06
+   ],
+   "drivers": [
+    {
+     "name": "YARTEMLEA U.S. TA-TMA",
+     "unit_type": "patients",
+     "population_stage": "upstream",
+     "unit_definition": "Annual U.S. allogeneic hematopoietic cell transplant recipients at risk of developing TA-TMA before incidence, diagnosis/eligibility, annual treatment uptake and regulatory factor; one served patient represents one assumed treatment course in that year.",
+     "price_unit": "units",
+     "annual_market_units": [
+      22000,
+      22000,
+      22000,
+      22000,
+      22000,
+      22000,
+      22000,
+      22000,
+      22000,
+      22000
+     ],
+     "incidence": [
+      0.06,
+      0.06,
+      0.06,
+      0.06,
+      0.06,
+      0.06,
+      0.06,
+      0.06,
+      0.06,
+      0.06
+     ],
+     "eligible_share": [
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.65,
+      0.65
+     ],
+     "penetration": [
+      0.12,
+      0.22,
+      0.32,
+      0.42,
+      0.5,
+      0.56,
+      0.6,
+      0.62,
+      0.62,
+      0.6
+     ],
+     "net_revenue_per_unit": [
+      350000,
+      350000,
+      350000,
+      350000,
+      350000,
+      350000,
+      350000,
+      350000,
+      350000,
+      350000
+     ],
+     "approval_probability": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "economic_share": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "original_price_unit": "units"
+    },
+    {
+     "name": "YARTEMLEA EU TA-TMA",
+     "unit_type": "patients",
+     "population_stage": "upstream",
+     "unit_definition": "Annual EU allogeneic hematopoietic cell transplant recipients at risk of TA-TMA before incidence, diagnosis/eligibility, annual treatment uptake and EMA approval factor; one served patient represents one assumed treatment course in that year.",
+     "price_unit": "units",
+     "annual_market_units": [
+      40000,
+      40000,
+      40000,
+      40000,
+      40000,
+      40000,
+      40000,
+      40000,
+      40000,
+      40000
+     ],
+     "incidence": [
+      0.06,
+      0.06,
+      0.06,
+      0.06,
+      0.06,
+      0.06,
+      0.06,
+      0.06,
+      0.06,
+      0.06
+     ],
+     "eligible_share": [
+      0.6,
+      0.6,
+      0.6,
+      0.6,
+      0.6,
+      0.6,
+      0.6,
+      0.6,
+      0.6,
+      0.6
+     ],
+     "penetration": [
+      0,
+      0,
+      0.05,
+      0.12,
+      0.2,
+      0.28,
+      0.34,
+      0.38,
+      0.4,
+      0.4
+     ],
+     "net_revenue_per_unit": [
+      180000,
+      180000,
+      180000,
+      180000,
+      180000,
+      180000,
+      180000,
+      180000,
+      180000,
+      180000
+     ],
+     "approval_probability": [
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8
+     ],
+     "economic_share": [
+      0.85,
+      0.85,
+      0.85,
+      0.85,
+      0.85,
+      0.85,
+      0.85,
+      0.85,
+      0.85,
+      0.85
+     ],
+     "original_price_unit": "units"
+    }
+   ],
+   "forward_path": {
+    "mechanism": "Favorable real-world experience, improved diagnosis, broad center uptake and reimbursement make YARTEMLEA a recurring specialist product. EU approval is probability-weighted and contributes only after the assumed launch period. No contingent zaltenibart proceeds or early pipeline value is included.",
+    "adoption_and_scale": "U.S. uptake rises from 12% to 62% of the assumed eligible incident pool and eases to 60% by 2035 as saturation and competition temper growth. EU uptake follows an assumed 80% approval probability and lower pricing. This optimistic path is not company guidance and is not validated by the 30 ordering accounts alone.",
+    "margin_and_reinvestment": "Scale and focus produce mature COGS of 24\u201328%. Fixed cost peaks during field-force buildout and then declines as lower-priority development is limited. Capex and working capital remain explicit; incremental sales are not treated as costless FCFF.",
+    "funding_and_dilution": "Assume reported March 2026 liquidity supports the early transition, 10% share-count expansion and $5 million additional claims. The $70.785 million 2029 Notes principal remains material; this favorable dilution case fails if adoption is delayed. ATM capacity is not treated as committed funding.",
+    "competitive_and_duration": "U.S. approval is achieved. Commercial success still depends on access, safe use and repeat utilization; infection risk, diagnostic uncertainty, alternative treatments, payer pricing and outsourced manufacturing remain. Uptake moderates late in the horizon and no monopoly is assumed.",
+    "terminal_basis": "Terminal value uses 2035 FCFF with 1.5% growth and a 13% discount rate after maintenance capex and working capital. It represents mature but competition-exposed economics, not a temporary peak. Pipeline and contingent zaltenibart value are excluded.",
+    "no_positive_cash_flow_reason": ""
+   },
+   "original_money_unit": "millions"
+  }
+ },
+ "failure_case": {
+  "money_unit": "units",
+  "discount_rate": 0.2,
+  "terminal_growth": 0,
+  "tax_rate": 0,
+  "opening_working_capital": 1000000,
+  "share_count_multiplier": 1.55,
+  "net_claims_adjustment": 25000000,
+  "nonoperating_value": 0,
+  "cogs_ratio": [
+   0.45,
+   0.48,
+   0.5,
+   0.52,
+   0.55,
+   0.58,
+   0.6,
+   0.62,
+   0.65,
+   0.65
+  ],
+  "annual_fixed_opex": [
+   100000000,
+   125000000,
+   130000000,
+   115000000,
+   100000000,
+   90000000,
+   80000000,
+   75000000,
+   70000000,
+   70000000
+  ],
+  "annual_depreciation": [
+   1500000.0,
+   2000000,
+   2000000,
+   2000000,
+   2000000,
+   2000000,
+   2000000,
+   2000000,
+   2000000,
+   2000000
+  ],
+  "annual_capex": [
+   3000000,
+   3000000,
+   2000000,
+   2000000,
+   2000000,
+   2000000,
+   2000000,
+   2000000,
+   2000000,
+   2000000
+  ],
+  "working_capital_ratio": [
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1,
+   0.1
+  ],
+  "drivers": [
+   {
+    "name": "YARTEMLEA U.S. TA-TMA",
+    "unit_type": "patients",
+    "population_stage": "upstream",
+    "unit_definition": "Annual U.S. allogeneic hematopoietic cell transplant recipients at risk of developing TA-TMA before incidence, diagnosis/eligibility, annual treatment uptake and regulatory factor; one served patient represents one assumed treatment course in that year.",
+    "price_unit": "units",
+    "annual_market_units": [
+     22000,
+     22000,
+     22000,
+     22000,
+     22000,
+     22000,
+     22000,
+     22000,
+     22000,
+     22000
+    ],
+    "incidence": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "eligible_share": [
+     0.45,
+     0.45,
+     0.45,
+     0.45,
+     0.45,
+     0.45,
+     0.45,
+     0.45,
+     0.45,
+     0.45
+    ],
+    "penetration": [
+     0.03,
+     0.04,
+     0.04,
+     0.035,
+     0.03,
+     0.025,
+     0.02,
+     0.02,
+     0.02,
+     0.02
+    ],
+    "net_revenue_per_unit": [
+     250000,
+     250000,
+     250000,
+     250000,
+     250000,
+     250000,
+     250000,
+     250000,
+     250000,
+     250000
+    ],
+    "approval_probability": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "economic_share": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "original_price_unit": "units"
+   },
+   {
+    "name": "YARTEMLEA EU TA-TMA",
+    "unit_type": "patients",
+    "population_stage": "upstream",
+    "unit_definition": "Annual EU allogeneic hematopoietic cell transplant recipients at risk of TA-TMA before incidence, diagnosis/eligibility, annual treatment uptake and EMA approval factor; one served patient represents one assumed treatment course in that year.",
+    "price_unit": "units",
+    "annual_market_units": [
+     40000,
+     40000,
+     40000,
+     40000,
+     40000,
+     40000,
+     40000,
+     40000,
+     40000,
+     40000
+    ],
+    "incidence": [
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "eligible_share": [
+     0.4,
+     0.4,
+     0.4,
+     0.4,
+     0.4,
+     0.4,
+     0.4,
+     0.4,
+     0.4,
+     0.4
+    ],
+    "penetration": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "net_revenue_per_unit": [
+     100000,
+     100000,
+     100000,
+     100000,
+     100000,
+     100000,
+     100000,
+     100000,
+     100000,
+     100000
+    ],
+    "approval_probability": [
+     0.15,
+     0.15,
+     0.15,
+     0.15,
+     0.15,
+     0.15,
+     0.15,
+     0.15,
+     0.15,
+     0.15
+    ],
+    "economic_share": [
+     0.65,
+     0.65,
+     0.65,
+     0.65,
+     0.65,
+     0.65,
+     0.65,
+     0.65,
+     0.65,
+     0.65
+    ],
+    "original_price_unit": "units"
+   }
+  ],
+  "forward_path": {
+   "mechanism": "U.S. approval remains in force, but initial ordering fails to turn into durable patient starts and repeat courses. EU sales, retained pipeline revenue and zaltenibart contingent proceeds are excluded. The continuing business retains modest U.S. sales but undertakes staged cost reductions while facing financing and maturity risks; this is not liquidation.",
+   "adoption_and_scale": "U.S. penetration peaks at 4% in 2027 and declines to 2% by 2032\u201335; EU uptake is zero. The 30 ordering accounts and Q1 wholesaler sales are treated as weak evidence of recurring end-patient demand.",
+   "margin_and_reinvestment": "Post-approval manufacturing costs replace minimal-basis launch inventory, increasing COGS to 65%. Expense reductions are staged from 2028 onward, but residual corporate and development costs remain material. Capex is restrained and working capital remains positive.",
+   "funding_and_dilution": "March 31, 2026 cash and short-term investments were $135.316 million; $70.785 million of 2029 Notes principal is due June 2029. Assume 55% share expansion and $25 million additional claims for financing friction and estimated post-balance-date use. The $150 million ATM is capacity, not committed funding; modeled FCFF already includes operating burn.",
+   "competitive_and_duration": "The approved U.S. label is not probability-discounted. Diagnostic uncertainty, safety considerations, alternative treatments and lack of product-specific comparative evidence inhibit uptake. Future zaltenibart proceeds are excluded because they depend on Novo Nordisk\u2019s decisions and outcomes.",
+   "terminal_basis": "No positive terminal cash flow is assumed; terminal growth is zero and terminal value is floored at zero for negative final FCFF. OMIDRIA asset and obligation are excluded consistently rather than mechanically netted; related U.S. royalties flow through escrow to DRI.",
+   "no_positive_cash_flow_reason": "Annual revenue remains approximately $2\u20135 million against fixed expenses, normalized COGS and reinvestment. Even after retrenchment, the modeled continuing product business cannot cover its expense base, so FCFF remains negative through 2035. This is an economic failure case, not automatic liquidation."
+  },
+  "original_money_unit": "millions"
+ },
+ "failure_assumptions": [
+  {
+   "parameter": "Failure-case U.S. adoption and EU uptake",
+   "paths": [
+    "drivers/0/penetration",
+    "drivers/1/penetration"
+   ],
+   "units": "fraction of eligible incident patients receiving one annual course",
+   "rationale": "Assumes initial wholesaler shipments and ordering accounts do not produce durable end-patient treatment demand; EU uptake is zero.",
+   "source_note_ids": [],
+   "uncertainty": "High; patient starts, reorders, channel inventory, payer coverage and treatment duration are undisclosed.",
+   "falsifier": "Multiple quarters of repeat orders tied to verified patient treatment and broader payer/formulary access."
+  },
+  {
+   "parameter": "Failure-case patient population and incidence",
+   "paths": [
+    "drivers/0/annual_market_units",
+    "drivers/0/incidence",
+    "drivers/1/annual_market_units",
+    "drivers/1/incidence"
+   ],
+   "units": "annual transplant-recipient patients and incidence fraction",
+   "rationale": "Uses analyst proxies of 22,000 U.S. and 40,000 EU recipients and 5% incidence; cited incidence evidence is retrospective rather than a representative forecast.",
+   "source_note_ids": [],
+   "uncertainty": "Very high; national incidence and geography-specific recipient counts are not established by supplied evidence.",
+   "falsifier": "Representative registry evidence materially changes the annual population or incidence."
+  },
+  {
+   "parameter": "Failure-case diagnosis eligibility and course price",
+   "paths": [
+    "drivers/0/eligible_share",
+    "drivers/0/net_revenue_per_unit",
+    "drivers/1/eligible_share",
+    "drivers/1/net_revenue_per_unit"
+   ],
+   "units": "USD currency units; other components retain their declared units",
+   "rationale": "Assumes 45% U.S. practical eligibility and $250,000 U.S. net course revenue; EU eligibility and price are lower. These are estimates, not reported realized prices.",
+   "source_note_ids": [],
+   "uncertainty": "Very high; diagnosis, treatment duration, payer deductions and realized net pricing are unknown.",
+   "falsifier": "Verified claims and payer data establish materially different eligible volume or net course revenue.",
+   "original_register_units": "eligibility fraction and USD per annual treatment course"
+  },
+  {
+   "parameter": "Failure-case EU regulatory and retained economics",
+   "paths": [
+    "drivers/1/approval_probability",
+    "drivers/1/economic_share"
+   ],
+   "units": "fractions",
+   "rationale": "The EMA application remained under review at cutoff; the scenario assigns a low approval probability and lower retained economics and assumes no uptake.",
+   "source_note_ids": [],
+   "uncertainty": "Very high; outcome, partner terms and launch economics are unknown.",
+   "falsifier": "EMA authorization and funded commercialization terms with disclosed retained economics."
+  },
+  {
+   "parameter": "Failure-case normalized COGS",
+   "paths": [
+    "cogs_ratio"
+   ],
+   "units": "fraction of revenue",
+   "rationale": "COGS rises to 65% as post-approval inventory costs replace minimal-basis launch inventory; the filing cautions that initial gross margin may not represent future periods.",
+   "source_note_ids": [],
+   "uncertainty": "High; normalized manufacturing, distribution and product royalty costs are undisclosed.",
+   "falsifier": "Several quarters of post-approval product COGS materially differ from this assumption."
+  },
+  {
+   "parameter": "Failure-case operating cost reductions and depreciation",
+   "paths": [
+    "annual_fixed_opex",
+    "annual_depreciation"
+   ],
+   "units": "USD currency units",
+   "rationale": "Assumes high launch-period costs followed by staged cuts while retaining corporate operations and limited R&D; this is an analyst schedule, not issuer guidance.",
+   "source_note_ids": [],
+   "uncertainty": "High; no detailed long-term budget, staffing plan or restructuring schedule is supplied.",
+   "falsifier": "Reported SG&A, R&D, staffing or restructuring materially diverges from this path.",
+   "original_register_units": "USD millions annual run-rate"
+  },
+  {
+   "parameter": "Failure-case capex and working capital",
+   "paths": [
+    "annual_capex",
+    "working_capital_ratio",
+    "opening_working_capital"
+   ],
+   "units": "USD currency units; other components retain their declared units",
+   "rationale": "Assumes restrained outsourced-manufacturing capex and positive inventory/receivables working capital without a supplied forward forecast.",
+   "source_note_ids": [],
+   "uncertainty": "High; inventory policy, supplier commitments, receivable timing and future capex are uncertain.",
+   "falsifier": "Subsequent reported investment and working-capital balances materially diverge.",
+   "original_register_units": "USD millions for capex and opening working capital; working capital as fraction of annual sales"
+  },
+  {
+   "parameter": "Failure-case discounting, claims and dilution",
+   "paths": [
+    "discount_rate",
+    "terminal_growth",
+    "net_claims_adjustment",
+    "share_count_multiplier",
+    "nonoperating_value"
+   ],
+   "units": "USD currency units; other components retain their declared units",
+   "rationale": "Uses 20% discount rate, zero terminal growth, 55% share-count expansion and $25 million incremental claims for financing friction and estimated post-balance-date use. No value is assigned to contingent milestones or the encumbered OMIDRIA asset; FCFF burn is not deducted again.",
+   "source_note_ids": [],
+   "uncertainty": "Very high; cash use, note settlement, financing availability and issuance price are unknown.",
+   "falsifier": "Non-dilutive funding, positive operating cash flow, or note settlement without substantial equity issuance.",
+   "original_register_units": "annual discount and growth fractions; USD millions; share-count multiple"
+  },
+  {
+   "parameter": "Failure-case cash tax assumption",
+   "paths": [
+    "tax_rate"
+   ],
+   "units": "fraction of positive EBIT",
+   "rationale": "Sets cash taxes to zero as a simplification given disclosed NOL carryforwards and a full valuation allowance; NOL limitations could make this optimistic.",
+   "source_note_ids": [],
+   "uncertainty": "Medium-high; future NOL availability and limitations are not modeled.",
+   "falsifier": "Material cash taxes despite modeled taxable income or evidence that NOLs are unavailable."
+  }
+ ],
+ "failure_basis": "Explicit no-improvement continuing-business counterfactual: U.S. approval remains effective, but uptake fades, EU and retained pipeline revenue are absent, and zaltenibart contingent payments are excluded. Cash and modest U.S. product sales remain relevant, but operating deficits, the June 2029 Notes maturity and likely financing dilution create severe permanent-loss risk. The $4.2 million Q1 repurchase amid operating cash use is a capital-allocation concern; the authorization is not assumed to be shareholder-friendly realization. OMIDRIA asset and obligation are excluded consistently rather than mechanically netted because the asset is forecast-dependent and U.S. royalties flow through escrow to DRI.",
+ "return_assumptions": {
+  "exit_year": 2028,
+  "cases": {
+   "Bear": {
+    "money_unit": "units",
+    "dividend_unit": "units",
+    "metric": "revenue",
+    "exit_multiple": 2,
+    "exit_net_claims": 85000000,
+    "exit_nonoperating_value": 0,
+    "exit_share_multiplier": 1.25,
+    "dividends_per_share": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "basis": "Illustrative 2028 revenue-multiple exit for a cash-consuming single-product biotech; $85 million claims approximate note principal and financing claims, with dilution for refinancing risk. Not a scheduled cash-flow forecast.",
+    "uncertainty": "Very high; simplified exit bridge omits a full cash and debt schedule."
+   },
+   "Base": {
+    "money_unit": "units",
+    "dividend_unit": "units",
+    "metric": "revenue",
+    "exit_multiple": 3,
+    "exit_net_claims": 70000000,
+    "exit_nonoperating_value": 0,
+    "exit_share_multiplier": 1.15,
+    "dividends_per_share": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "basis": "Illustrative 3x 2028 revenue multiple for an approved niche biologic with unproven repeat demand; claims approximate remaining notes and financing, with dilution for awards and potential funding.",
+    "uncertainty": "High; multiple, claims and dilution are not supported by a fully integrated financing schedule. No dividends are assumed."
+   },
+   "Bull": {
+    "money_unit": "units",
+    "dividend_unit": "units",
+    "metric": "revenue",
+    "exit_multiple": 5,
+    "exit_net_claims": 55000000,
+    "exit_nonoperating_value": 0,
+    "exit_share_multiplier": 1.05,
+    "dividends_per_share": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "basis": "Illustrative higher 2028 revenue multiple assumes visible adoption and EU progress, lower claims from improved cash generation and modest dilution; it does not imply perpetual monopoly.",
+    "uncertainty": "High; depends on uptake, EU approval, price and funding access; note settlement could increase claims or dilution."
+   },
+   "No improvement": {
+    "money_unit": "units",
+    "dividend_unit": "units",
+    "metric": "revenue",
+    "exit_multiple": 1,
+    "exit_net_claims": 110000000,
+    "exit_nonoperating_value": 0,
+    "exit_share_multiplier": 1.4,
+    "dividends_per_share": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "basis": "Illustrative distressed 1x 2028 revenue multiple with elevated claims and dilution under weak uptake and financing pressure; continuing-business exit, not liquidation recovery.",
+    "uncertainty": "Very high; cash, royalties, note settlement and restructuring are not fully scheduled."
+   }
+  }
+ },
+ "assumptions": [
+  {
+   "parameter": "Transplant population, incidence, eligibility and treatment-course revenue",
+   "paths": [
+    "drivers/0/annual_market_units",
+    "drivers/0/incidence",
+    "drivers/0/eligible_share",
+    "drivers/0/net_revenue_per_unit",
+    "drivers/1/annual_market_units",
+    "drivers/1/incidence",
+    "drivers/1/eligible_share",
+    "drivers/1/net_revenue_per_unit"
+   ],
+   "units": "USD currency units; other components retain their declared units",
+   "rationale": "Patient starts, treatment duration, national incidence and realized net course price are unavailable. The model separates recipient population, incidence, eligibility, penetration and price; all forward funnel values are analyst assumptions. Available incidence cohorts are retrospective rather than national forecasts.",
+   "source_note_ids": [],
+   "uncertainty": "Very high; patient-level utilization, diagnosis, price and duration are undisclosed.",
+   "falsifier": "Representative national registry and patient-level commercial evidence materially differ from the funnel assumptions.",
+   "original_register_units": "annual transplant-recipient patients, fractions and USD per annual treatment course"
+  },
+  {
+   "parameter": "U.S. adoption path",
+   "paths": [
+    "drivers/0/penetration"
+   ],
+   "units": "fraction of eligible incident U.S. patients receiving one course annually",
+   "rationale": "The reported 30 ordering accounts and Q1 wholesaler sales indicate initial access, not durable treatment demand. Scenario adoption paths are analyst assumptions and are not extrapolated directly from Q1 sales.",
+   "source_note_ids": [],
+   "uncertainty": "Very high; reorders, patient starts, channel inventory and payer coverage are unknown.",
+   "falsifier": "Quarterly patient-linked orders and access data consistently diverge from the modeled paths."
+  },
+  {
+   "parameter": "Achieved U.S. approval",
+   "paths": [
+    "drivers/0/approval_probability"
+   ],
+   "units": "fraction",
+   "rationale": "YARTEMLEA received FDA approval for TA-TMA on December 23, 2025; approval probability is 1 for the authorized indication. Commercial execution is reflected in uptake, pricing and cost assumptions.",
+   "source_note_ids": [],
+   "uncertainty": "Low for achieved authorization; post-marketing, safety, supply and commercial durability remain uncertain.",
+   "falsifier": "Withdrawal, suspension or material label restriction."
+  },
+  {
+   "parameter": "EU approval probability, uptake, pricing and retained economics",
+   "paths": [
+    "drivers/1/approval_probability",
+    "drivers/1/penetration",
+    "drivers/1/net_revenue_per_unit",
+    "drivers/1/economic_share"
+   ],
+   "units": "USD currency units; other components retain their declared units",
+   "rationale": "The EMA application remained under review at cutoff and no ex-U.S. launch terms were supplied. Approval is probability-weighted; EU price and retained economics are assumed lower than U.S. economics.",
+   "source_note_ids": [],
+   "uncertainty": "Very high; regulatory outcome, launch timing, reimbursement, price and partnership economics are unknown.",
+   "falsifier": "EMA decision or disclosed commercial agreement establishes materially different economics.",
+   "original_register_units": "fractions and USD per annual treatment course"
+  },
+  {
+   "parameter": "Normalized product COGS",
+   "paths": [
+    "cogs_ratio"
+   ],
+   "units": "fraction of revenue",
+   "rationale": "The filing says pre-approval manufacturing was expensed as R&D and launch inventory had minimal cost basis; initial gross margin is not a sustainable anchor. Scenario paths normalize costs and allow possible scale efficiencies.",
+   "source_note_ids": [],
+   "uncertainty": "High; normalized manufacturing, distribution and product royalty costs are undisclosed.",
+   "falsifier": "Several quarters of normalized post-approval COGS materially diverge from scenario paths."
+  },
+  {
+   "parameter": "Fixed commercialization, corporate and retained R&D expense",
+   "paths": [
+    "annual_fixed_opex"
+   ],
+   "units": "USD currency units",
+   "rationale": "Q1 2026 continuing operations reported an operating loss and launch-related SG&A expansion. Forward fixed expense rises during launch buildout and then moderates; it is not assumed to scale proportionally with revenue.",
+   "source_note_ids": [],
+   "uncertainty": "High; no detailed long-term launch, R&D or restructuring budget is supplied.",
+   "falsifier": "Reported SG&A, R&D, staffing and commercial costs materially diverge from modeled schedules.",
+   "original_register_units": "USD millions annual run-rate, including depreciation"
+  },
+  {
+   "parameter": "Depreciation, capex and working-capital needs",
+   "paths": [
+    "annual_depreciation",
+    "annual_capex",
+    "working_capital_ratio",
+    "opening_working_capital"
+   ],
+   "units": "USD currency units; other components retain their declared units",
+   "rationale": "Forward capital and working-capital requirements are not disclosed. Modest capex reflects outsourced manufacturing; positive working capital reflects inventory and receivables. D&A is calibrated near reported FY2025 depreciation and amortization of $0.964 million and increases modestly with scale.",
+   "source_note_ids": [],
+   "uncertainty": "High; inventory, supplier commitments, receivable timing and commercial capex are uncertain.",
+   "falsifier": "Subsequent reported capital investment and working-capital balances materially diverge.",
+   "original_register_units": "USD millions for depreciation, capex and opening working capital; working capital as fraction of annual sales"
+  },
+  {
+   "parameter": "Discount rate and terminal growth",
+   "paths": [
+    "discount_rate",
+    "terminal_growth"
+   ],
+   "units": "annual fractions",
+   "rationale": "Discount-rate cases reflect single-product launch, clinical, regulatory, access, manufacturing and financing risks. Low terminal growth reflects niche-product competition, pricing pressure and finite product life.",
+   "source_note_ids": [],
+   "uncertainty": "High; reliable long-term forecasts and a market-implied required return are unavailable.",
+   "falsifier": "Evidence of durable diversified cash generation or materially shorter product life and stronger competition."
+  },
+  {
+   "parameter": "Tax and NOL simplification",
+   "paths": [
+    "tax_rate"
+   ],
+   "units": "fraction of positive EBIT",
+   "rationale": "Cash tax is set to zero as a simplifying assumption given disclosed NOL carryforwards and a full valuation allowance; NOL limitations could make this optimistic.",
+   "source_note_ids": [],
+   "uncertainty": "Medium-high; NOL utilization and limitations are not modeled.",
+   "falsifier": "Material cash taxes despite modeled taxable income or evidence NOLs are unavailable."
+  },
+  {
+   "parameter": "Incremental net claims and nonoperating value",
+   "paths": [
+    "net_claims_adjustment",
+    "nonoperating_value"
+   ],
+   "units": "USD currency units",
+   "rationale": "The dated bridge already includes $135.316 million cash and short-term investments less $70.785 million 2029 Notes principal. Additional claims represent estimated post-balance-date use and financing friction, not a second deduction for forecast FCFF burn. The OMIDRIA asset is not unrestricted cash and is not mechanically offset against its royalty obligation; contingent zaltenibart and pipeline value are excluded.",
+   "source_note_ids": [],
+   "uncertainty": "High; subsequent cash use and royalty cash flows available to Omeros are uncertain.",
+   "falsifier": "Subsequent balance sheet or contractual disclosures establish materially different unrestricted liquidity, debt or net claims.",
+   "original_register_units": "USD millions"
+  },
+  {
+   "parameter": "Share dilution and financing",
+   "paths": [
+    "share_count_multiplier"
+   ],
+   "units": "multiple of 71,996,171 reported shares",
+   "rationale": "Scenario multipliers estimate financing, awards and possible note conversion. The filing describes an ATM facility, options, reserved shares and convertible notes; ATM capacity is not committed capital. Notes are convertible at the stated rate with cash, stock or mixed settlement at company election.",
+   "source_note_ids": [],
+   "uncertainty": "High; issuance price, note settlement and financing timing are unknown.",
+   "falsifier": "Actual ATM use, share count or note settlement materially diverges from scenario assumptions."
+  },
+  {
+   "parameter": "Zaltenibart and retained pipeline value",
+   "paths": [
+    "nonoperating_value"
+   ],
+   "units": "USD currency units",
+   "rationale": "No contingent milestone or royalty value is included. The $240 million upfront payment was received in 2025; future payments depend on Novo Nordisk development, approval and commercialization. Retained early-stage programs lack supported commercial cash-flow evidence.",
+   "source_note_ids": [],
+   "uncertainty": "High; future milestone timing, probabilities and retained-program economics are undisclosed.",
+   "falsifier": "An achieved milestone, approval or binding commercial agreement provides measurable cash-flow evidence.",
+   "original_register_units": "USD millions"
+  },
+  {
+   "parameter": "Illustrative exit multiples, claims and dividends",
+   "paths": [
+    "discount_rate"
+   ],
+   "units": "Return-assumption fields: revenue multiple, USD millions of exit claims, share-count multiple and per-share dividends",
+   "rationale": "The 2028 exit horizon is approximately 2\u20133 years after cutoff. Revenue multiples are selected because EBIT/FCFF may be negative; scenario claims and dilution are illustrative and not integrated with a complete financing schedule. Dividends are zero, consistent with the company\u2019s stated expectation not to pay them in the foreseeable future.",
+   "source_note_ids": [],
+   "uncertainty": "Very high; exit valuation, funding, debt settlement and claims are not fully scheduled.",
+   "falsifier": "A binding transaction, durable positive cash flow, dividend policy or disclosed note-settlement terms materially changes the exit bridge."
+  }
+ ],
+ "model_basis": "Ten annual run-rate periods cover the 2026 stub through 2035, using separate U.S. and EU upstream transplant-recipient funnels. Each driver applies incidence, diagnosis/eligibility, penetration, annual net treatment-course revenue, approval probability and retained economics. Reported facts at cutoff include Q1 2026 U.S. net product sales of $9.893 million to wholesalers, 30 unique ordering accounts by March 31, $135.316 million cash and short-term investments, $70.785 million 2029 Notes principal, $14.506 million Q1 operating cash use, and a $17.421 million operating loss. Q1 GAAP earnings included a $73.146 million noncash note-derivative gain and are not used as recurring earnings. Q1 wholesaler sales do not establish patient starts or repeat demand. Launch gross margin is normalized because pre-approval manufacturing costs were expensed as R&D and initial saleable inventory had minimal cost basis. Negative FCFF does not establish zero equity value: it is an operating valuation input, while the dated net-cash bridge, claims, and dilution assumptions remain separate and the calculator may floor negative equity outputs. OMIDRIA asset and obligation are excluded consistently rather than mechanically netted; related U.S. royalties pass through escrow to DRI. Zaltenibart contingent payments and early pipeline assets are excluded. NOLs are simplified as zero cash tax. The supplied evidence does not establish a cheap-with-realization thesis or provide a complete cash roll-forward through the 2029 note maturity."
+}

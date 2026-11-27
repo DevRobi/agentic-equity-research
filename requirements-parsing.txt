@@ -1,0 +1,2 @@
+# Isolated local parser environment; install with Python 3.12.
+docling==2.141.0

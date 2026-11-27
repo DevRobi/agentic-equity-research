@@ -1,0 +1,9 @@
+streamlit>=1.50,<2
+openpyxl>=3.1,<4
+yfinance>=1.7,<2
+trafilatura>=2.3,<3
+googlenewsdecoder==1.0.0
+selectolax>=0.4.12,<1
+beautifulsoup4>=4.12,<5
+exa-py>=2.27,<3
+anthropic>=2.14,<3

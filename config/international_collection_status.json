@@ -1,0 +1,711 @@
+[
+  {
+    "ticker": "6479.T",
+    "collected_at": "2026-10-21T19:35:09.429019+00:00",
+    "documents": 6,
+    "results": [
+      {
+        "url": "https://www.minebeamitsumi.com/english/corp/investors/disclosure/earning/2027/__icsFiles/afieldfile/2026/08/05/e2027_q1_tanshin_en.pdf",
+        "document_id": "b7f38ca9666c96e666f2fbe4128228e741b91af0057e0f89206525c9edbc90bc",
+        "status": "extraction_failed",
+        "chunks": 0,
+        "warnings": "cryptography>=3.1 is required for AES algorithm",
+        "linked_documents": []
+      },
+      {
+        "url": "https://www.minebeamitsumi.com/english/corp/investors/disclosure/financial/p2027/__icsFiles/afieldfile/2026/08/05/e2027_q1_presentation_en.pdf",
+        "document_id": "4a043a006c70a9e98ba669474ebb49b07d5fa1913ccd126ae87f561c22baaad5",
+        "status": "extraction_failed",
+        "chunks": 0,
+        "warnings": "cryptography>=3.1 is required for AES algorithm",
+        "linked_documents": []
+      },
+      {
+        "url": "https://www.minebeamitsumi.com/english/corp/investors/disclosure/financial/p2027/__icsFiles/afieldfile/2026/08/14/e2027_q1_hosoku_en.pdf",
+        "document_id": "4e2b87ba86a7605def64b92627ef3119967ac21153d7a85ba93f141c2535aa52",
+        "status": "extraction_failed",
+        "chunks": 0,
+        "warnings": "cryptography>=3.1 is required for AES algorithm",
+        "linked_documents": []
+      },
+      {
+        "url": "https://www.minebeamitsumi.com/english/corp/investors/disclosure/financial/p2026/__icsFiles/afieldfile/2026/05/28/e2026_slide_en.pdf",
+        "document_id": "c63211b231b265d7929e1c1d1877b527ba06058919b7f90b5b1cbe1bc69fb745",
+        "status": "extraction_failed",
+        "chunks": 0,
+        "warnings": "cryptography>=3.1 is required for AES algorithm",
+        "linked_documents": []
+      },
+      {
+        "url": "https://www.minebeamitsumi.com/english/corp/investors/disclosure/financial/p2026/__icsFiles/afieldfile/2026/05/28/e2026_presentation_en.pdf",
+        "document_id": "571275469b7fbc87d4b9727a2bc224dd0d2b46aca6e37f6243cc37281ba20503",
+        "status": "extraction_failed",
+        "chunks": 0,
+        "warnings": "cryptography>=3.1 is required for AES algorithm",
+        "linked_documents": []
+      },
+      {
+        "url": "https://www.minebeamitsumi.com/english/corp/investors/disclosure/financial/p2026/__icsFiles/afieldfile/2026/08/14/e2026_hosoku_en.pdf",
+        "document_id": "aaee6c1c20d1d778bcf6648d7037ba6e244d92c6e08de26c1b7d6eec341ed363",
+        "status": "extraction_failed",
+        "chunks": 0,
+        "warnings": "cryptography>=3.1 is required for AES algorithm",
+        "linked_documents": []
+      },
+      {
+        "url": "https://www.minebeamitsumi.com/english/corp/investors/",
+        "status": "exchange_coverage",
+        "available": 72,
+        "selected": 3
+      },
+      {
+        "url": "https://www.minebeamitsumi.com/english/corp/investors/disclosure/financial/p2026/",
+        "status": "exchange_coverage",
+        "available": 88,
+        "selected": 3
+      },
+      {
+        "status": "exchange_window",
+        "days": 7,
+        "selected": 0,
+        "max_pages_per_day": 5,
+        "note": "Zero matches means none found in this bounded window; not proof of no disclosures."
+      },
+      {
+        "status": "coverage_gap",
+        "url": "https://www.minebeamitsumi.com/english/corp/investors/",
+        "note": "TDnet recent window plus official IR reports, presentations and transcripts; EDINET requires a separate API key."
+      }
+    ]
+  },
+  {
+    "ticker": "TVA-B.TO",
+    "collected_at": "2026-10-21T19:04:05.272332+00:00",
+    "documents": 3,
+    "results": [
+      {
+        "url": "https://www.groupetva.ca/fichier/379/telecharger",
+        "document_id": "0463c092e07c25a56dda91da88b667ad41a6eb26688ddce708b49dc7385b5a8f",
+        "status": "already_registered"
+      },
+      {
+        "url": "https://www.groupetva.ca/fichier/377/telecharger",
+        "document_id": "36814ecbcd1b8522b61e6a41f77ef96d7e3c16afecdada911d2b6ea032a02d59",
+        "status": "already_registered"
+      },
+      {
+        "url": "https://www.groupetva.ca/fichier/380/telecharger",
+        "document_id": "dfc1d50dbc542c6371f068e378cf8cd52f1fcc627eca2f8d1080de4c956f3bc8",
+        "status": "ready",
+        "chunks": 19,
+        "warnings": "",
+        "linked_documents": []
+      },
+      {
+        "url": "https://www.groupetva.ca/rechercher?p=0&recherche=2026",
+        "status": "exchange_coverage",
+        "available": 332,
+        "selected": 3
+      },
+      {
+        "url": "https://www.sedarplus.ca/csa-party/records/document.html?id=746df487fef828fd0e664ea57a60a60247f731d2e5759dec7159c66f7411a722",
+        "status": "failed",
+        "error": "Sources must use public HTTPS URLs without embedded credentials"
+      },
+      {
+        "status": "coverage_gap",
+        "url": "https://www.sedarplus.ca/",
+        "note": "Interactive SEDAR search; refresh via official TVA reports."
+      }
+    ]
+  },
+  {
+    "ticker": "DG.PA",
+    "collected_at": "2026-10-21T19:06:07.711301+00:00",
+    "documents": 2,
+    "results": [
+      {
+        "url": "https://www.vinci.com/sites/default/files/medias/communiques/file/2026-07/CP%20VINCI%20H1%202026%20EN.pdf",
+        "document_id": "7f9a301d50f7b36c9c05dbc81ad15ba074d1534ddae54e43ea45ac6496871f77",
+        "status": "already_registered"
+      },
+      {
+        "url": "https://www.vinci.com/publi/vinci/vinci-half-year-financial-report-2026.pdf",
+        "document_id": "d0400d7c09c511546e1905b4491b0d973528d51cfc4e34d23665d25e1bac5490",
+        "status": "ready_with_warnings",
+        "chunks": 80,
+        "warnings": "Page 2 has little/no text; image/table/OCR review required; Page 81 has little/no text; image/table/OCR review required",
+        "linked_documents": []
+      },
+      {
+        "url": "https://live.euronext.com/en/node/12917306",
+        "status": "failed",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "url": "https://live.euronext.com/en/node/12917305",
+        "status": "failed",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "url": "https://live.euronext.com/en/node/12917162",
+        "status": "failed",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "url": "https://live.euronext.com/en/listview/company-press-release/002963",
+        "status": "exchange_coverage",
+        "available": 50,
+        "selected": 3
+      },
+      {
+        "url": "https://www.vinci.com/sites/default/files/medias/document/file/2026/07/2026-vinci-h1-presentation.pdf",
+        "status": "failed",
+        "error": "IncompleteRead(1114112 bytes read)"
+      },
+      {
+        "url": "https://www.vinci.com/en/finance/investors/history-results",
+        "status": "exchange_coverage",
+        "available": 194,
+        "selected": 3
+      }
+    ]
+  },
+  {
+    "ticker": "DOV.MI",
+    "collected_at": "2026-10-21T19:06:11.788955+00:00",
+    "documents": 3,
+    "results": [
+      {
+        "url": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261019_190811.pdf",
+        "document_id": "d56db1c3535c0d2a2b7231e8721693a91eb047713164295cbc00fdb134927075",
+        "status": "extraction_failed",
+        "chunks": 0,
+        "warnings": "Encrypted PDF requires manual review",
+        "linked_documents": []
+      },
+      {
+        "url": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261019_190810.pdf",
+        "document_id": "d4ae9095d10ff250b3794cd4773598922a209c5eabd2bd8e4d5fb26d8906c6dd",
+        "status": "extraction_failed",
+        "chunks": 0,
+        "warnings": "Encrypted PDF requires manual review",
+        "linked_documents": []
+      },
+      {
+        "url": "https://www.emarketstorage.it/sites/default/files/comunicati/2026-10/20261008_190303.pdf",
+        "document_id": "c1755776ad16e21c361358c7f35bfc292fc99572c9abaad636b6f6684a7d34f9",
+        "status": "extraction_failed",
+        "chunks": 0,
+        "warnings": "Encrypted PDF requires manual review",
+        "linked_documents": []
+      },
+      {
+        "url": "https://www.emarketstorage.it/it/comunicati-finanziari?azienda=1589",
+        "status": "exchange_coverage",
+        "available": 24,
+        "selected": 3
+      }
+    ]
+  },
+  {
+    "ticker": "AENA.MC",
+    "collected_at": "2026-10-21T19:04:47.119665+00:00",
+    "documents": 1,
+    "results": [
+      {
+        "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=slG1ASn4YPD866WiuQnTk0vGON43wHHcXbrRTjRnO%2bCze5HLI2BThe6mgBjw3Gx%2f",
+        "document_id": "5bee80bc106ad976eb5cbab91d5a939eb71516dbc9b19477ca911b24edf26ec0",
+        "status": "ready_with_warnings",
+        "chunks": 47,
+        "warnings": "HTML extraction may lose visual/table structure; verify material numbers against the original",
+        "linked_documents": []
+      },
+      {
+        "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=IjSeODpxkpsQsTA0SEXrUUvGON43wHHcXbrRTjRnO%2bCze5HLI2BThe6mgBjw3Gx%2f",
+        "status": "failed",
+        "error": "Response exceeds 25MB limit; use manual document intake"
+      },
+      {
+        "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=N4ZH7fn6E6UGbBOn6JWlCSGw2QTM6ULZ9HZIRl%2fTkPmze5HLI2BThe6mgBjw3Gx%2f",
+        "status": "failed",
+        "error": "ESEF ZIP package unsupported; use issuer PDF fallback"
+      },
+      {
+        "url": "https://www.cnmv.es/portal/consultas/ifa/listadoifa?id=0&lang=es&nif=A86212420",
+        "status": "exchange_coverage",
+        "available": 18,
+        "selected": 3
+      },
+      {
+        "status": "coverage_gap",
+        "url": "https://www.cnmv.es/portal/consultas/ifa/listadoifa?id=0&lang=es&nif=A86212420",
+        "note": "ESEF ZIP packages require separate extraction; PDF reports supported."
+      }
+    ]
+  },
+  {
+    "ticker": "7409.T",
+    "collected_at": "2026-10-21T19:04:49.345450+00:00",
+    "documents": 1,
+    "results": [
+      {
+        "url": "https://www2.jpx.co.jp/disc/74090/140120260513529809.pdf",
+        "document_id": "78ef9a5b0640871df3bf4fbb39ff1fb319da94724a94d858c1b5f38d0f652b81",
+        "status": "already_registered"
+      },
+      {
+        "status": "exchange_window",
+        "days": 7,
+        "selected": 0,
+        "max_pages_per_day": 5,
+        "note": "Zero matches means none found in this bounded window; not proof of no disclosures."
+      },
+      {
+        "status": "coverage_gap",
+        "url": "https://www.release.tdnet.info/inbs/I_main_00.html",
+        "note": "TDnet: last seven days, at most five pages/day. EDINET API requires a separate key."
+      }
+    ]
+  },
+  {
+    "ticker": "6268.T",
+    "collected_at": "2026-10-21T19:05:00.088875+00:00",
+    "documents": 3,
+    "results": [
+      {
+        "url": "https://www.nabtesco.com/cms/wp-content/uploads/Revision-of-Summary_of_Consolidated_Financial_Statements_for_FY2026_Q2_2_en.pdf",
+        "document_id": "544721bd1da0f18d3f564eb2fd23e239b64fc82868f20fd07dba0ca9659fecdb",
+        "status": "already_registered"
+      },
+      {
+        "url": "https://www.nabtesco.com/cms/wp-content/uploads/Revision-of-Summary_of_Consolidated_Financial_Statements_for_FY2026_Q2_e.pdf",
+        "document_id": "12ad995c64c125cbe78f7507ae24956a8cfcbfe285c6661eb0a33700f62baebf",
+        "status": "already_registered"
+      },
+      {
+        "url": "https://www.nabtesco.com/cms/wp-content/uploads/Results_Briefing_Material_for_FY2026_Q2e_script.pdf",
+        "document_id": "cbedcfbb63dbb6e0f53c9f3840178e081071aed464c1165dbf392d557aa719ed",
+        "status": "ready_with_warnings",
+        "chunks": 34,
+        "warnings": "Page 24 has little/no text; image/table/OCR review required",
+        "linked_documents": []
+      },
+      {
+        "status": "exchange_window",
+        "days": 7,
+        "selected": 0,
+        "max_pages_per_day": 5,
+        "note": "Zero matches means none found in this bounded window; not proof of no disclosures."
+      },
+      {
+        "url": "https://www.nabtesco.com/en/about/ir/library/settlement/",
+        "status": "exchange_coverage",
+        "available": 23,
+        "selected": 3
+      },
+      {
+        "status": "coverage_gap",
+        "url": "https://www.release.tdnet.info/inbs/I_main_00.html",
+        "note": "TDnet: last seven days, at most five pages/day. EDINET API requires a separate key."
+      }
+    ]
+  },
+  {
+    "ticker": "BYMA.BA",
+    "collected_at": "2026-10-21T19:05:01.103780+00:00",
+    "documents": 3,
+    "results": [
+      {
+        "url": "https://cdn.prod.website-files.com/6697a441a50c6b926e1972e0/6762c3abca2867f52a39a927_COMUNICADO-BYMA-INICIO-DE-COTIZACION-23-DE-MAYO.pdf",
+        "document_id": "28e6f36ba933b049b8304060a579479368707d57dc5d9c4fa6e86b6bb0a7a499",
+        "status": "ready",
+        "chunks": 2,
+        "warnings": "",
+        "linked_documents": []
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6697a441a50c6b926e1972e0/6a760253e46cc01b3b2f51dd_BYMA-Comunicado_de_Prensa-2T26.pdf",
+        "document_id": "a99c208d50d23d0d57f2d32f7551fde4cdbf483284da588d9985b0833bf543cb",
+        "status": "ready",
+        "chunks": 8,
+        "warnings": "",
+        "linked_documents": []
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/6697a441a50c6b926e1972e0/6a7c9660ad40aa85f9eab836_Presentacion_de_resultados_BYMA-2T26.pdf",
+        "document_id": "22a21faebb51d115c1e575abde7d5e37085a267604bfdac449035f70651fef42",
+        "status": "already_registered"
+      },
+      {
+        "url": "https://www.byma.com.ar/relacion-con-inversores/informacion-financiera",
+        "status": "exchange_coverage",
+        "available": 51,
+        "selected": 3
+      },
+      {
+        "status": "coverage_gap",
+        "url": "https://www.cnv.gov.ar/SitioWeb/Empresas/Empresa/30715471953",
+        "note": "CNV interactive issuer portal; automated reports use the issuer financial-report mirror."
+      }
+    ]
+  },
+  {
+    "ticker": "XTB.WA",
+    "collected_at": "2026-10-21T19:05:25.803566+00:00",
+    "documents": 6,
+    "results": [
+      {
+        "url": "https://ir.xtb.com/wp-content/uploads/2026/09/RB-22-2026-Zawiadomienie-o-zmianie-udzialu-w-glosach-XTB-S.A.-ENG-all.pdf",
+        "document_id": "bf489e36dbe085b2e2d83cff72dde5f8e92fb07a7d301cd88b1a4413b7a8b8ca",
+        "status": "ready",
+        "chunks": 7,
+        "warnings": "",
+        "linked_documents": []
+      },
+      {
+        "url": "https://ir.xtb.com/wp-content/uploads/2026/09/RB-21-2026-Powiadomienie-o-transakcjach-na-akcjach-XTB-S.A.-ENG-all.pdf",
+        "document_id": "f5c5587b364417477905096d38ae6ed04aebb4c86eeff7d6ac705af625447bb1",
+        "status": "ready",
+        "chunks": 2,
+        "warnings": "",
+        "linked_documents": []
+      },
+      {
+        "url": "https://ir.xtb.com/wp-content/uploads/2026/09/XTB-RB-20-2026-Zakonczenie-procesu-sprzedazy-przez-XX-ZW-czesci-akcji-ENG.pdf",
+        "document_id": "571d0bdb96ad1522589c3869cb733bb4100776ffce47a992fd9623299056534a",
+        "status": "ready",
+        "chunks": 2,
+        "warnings": "",
+        "linked_documents": []
+      },
+      {
+        "url": "https://ir.xtb.com/wp-content/uploads/2026/08/XTB-Report-H1-2025-ENG.pdf",
+        "document_id": "6577e26f36248241b7b8a89d765710143e4e44bbbd630fceb1a0733b3fe87de7",
+        "status": "ready_with_warnings",
+        "chunks": 216,
+        "warnings": "Page 3 has little/no text; image/table/OCR review required; Page 213 has little/no text; image/table/OCR review required",
+        "linked_documents": []
+      },
+      {
+        "url": "https://ir.xtb.com/wp-content/uploads/2026/05/XTB-SA-Raport-1Q2026-ENG.pdf",
+        "document_id": "cec1fb8c076627fbd37a9777cd4ef6ab3a11d472969f7426195fd1eb6c6b3fa2",
+        "status": "ready_with_warnings",
+        "chunks": 117,
+        "warnings": "Page 5 has little/no text; image/table/OCR review required",
+        "linked_documents": []
+      },
+      {
+        "url": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf",
+        "document_id": "2077ff13a0814e8140d2802c496f5e064305752546fc73ecb74e867a7c7adcfd",
+        "status": "already_registered"
+      },
+      {
+        "url": "https://ir.xtb.com/en/reports/current-reports/",
+        "status": "exchange_coverage",
+        "available": 373,
+        "selected": 3
+      },
+      {
+        "url": "https://ir.xtb.com/en/reports/financial-reports/",
+        "status": "exchange_coverage",
+        "available": 111,
+        "selected": 3
+      },
+      {
+        "status": "coverage_gap",
+        "url": "https://ir.xtb.com/en/reports/current-reports/",
+        "note": "Official issuer mirror of regulatory disclosures, not a direct GPW API."
+      }
+    ]
+  },
+  {
+    "ticker": "AIR.PA",
+    "collected_at": "2026-10-21T19:05:28.330971+00:00",
+    "documents": 3,
+    "results": [
+      {
+        "url": "https://mediaassets.airbus.com/pm_38_922_922539-iajb3g20ra.pdf?fileName=airbus-half-year-hy-2026-press-release.pdf",
+        "document_id": "8d60d5946132f5098403e8a4ba7a1c4674e9c3d9b21b9f57f7a22d94a1494cd0",
+        "status": "already_registered"
+      },
+      {
+        "url": "https://mediaassets.airbus.com/pm_38_922_922566-1pblo88udf.pdf?fileName=airbus-hy-2026-presentation.pdf",
+        "document_id": "ae618225fd2b8f535ce28cae4eb5fc089c682a72a0ab0ffb03b4921602f413f0",
+        "status": "already_registered"
+      },
+      {
+        "url": "https://mediaassets.airbus.com/pm_38_922_922515-962uvvlfu8.pdf?fileName=hy-2026-financial-statements.pdf",
+        "document_id": "00a5fe371678dcc1f17a11a73735a97da056eb1c40bbbeb3afcc877d0ab01be7",
+        "status": "ready",
+        "chunks": 25,
+        "warnings": "",
+        "linked_documents": []
+      },
+      {
+        "url": "https://www.airbus.com/en/investors/financial-results",
+        "status": "exchange_coverage",
+        "available": 294,
+        "selected": 3
+      },
+      {
+        "status": "coverage_gap",
+        "url": "https://live.euronext.com/en/product/equities/NL0000235190-XPAR/company-information",
+        "note": "Exchange page is dynamic; collection uses Airbus official financial reports."
+      }
+    ]
+  },
+  {
+    "ticker": "KUO.SI",
+    "collected_at": "2026-10-21T19:05:50.701390+00:00",
+    "documents": 7,
+    "results": [
+      {
+        "url": "https://internationalcementgroup.com/group-announcements/",
+        "document_id": "4f3d1a1cb0271d67d2253441c849e16a591f2051f630738b41659817a1ef5283",
+        "status": "ready_with_warnings",
+        "chunks": 1,
+        "warnings": "HTML extraction may lose visual/table structure; verify material numbers against the original",
+        "linked_documents": []
+      },
+      {
+        "url": "https://internationalcementgroup.com/press-releases/",
+        "document_id": "d3e706fe9747f17e0a00add02b8f608a52643d274a02530dac8c7960b7952cf0",
+        "status": "ready_with_warnings",
+        "chunks": 1,
+        "warnings": "HTML extraction may lose visual/table structure; verify material numbers against the original",
+        "linked_documents": [
+          "https://internationalcementgroup.com/wp-content/uploads/2026/08/1H2026-Results-Announcement.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2026/08/1H2026-Results-Announcement.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2026/08/1H2026-ICG-Results-Press-Release.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2026/08/1H2026-ICG-Results-Press-Release.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2026/03/FY2025-ICG-Results-Press-Release.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2026/03/FY2025-ICG-Results-Press-Release.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2025/08/1H2025-ICG-Results-Press-Release_12-Aug-2025.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2025/08/1H2025-ICG-Results-Press-Release_12-Aug-2025.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2025/04/Press-release-International-Cement-Group-Welcomes-Kazakhstan-Prime-Minister-to-Korcem-Cement-Plant.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2025/04/Press-release-International-Cement-Group-Welcomes-Kazakhstan-Prime-Minister-to-Korcem-Cement-Plant.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2025/03/ICG-FY2024-Results-Press-Release-28-Feb-2025.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2025/03/ICG-FY2024-Results-Press-Release-28-Feb-2025.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/11/Press-release-ICG-Expands-Capacity-with-Opening-of-Largest-Cement-Plant-in-Kazakhstan.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/11/Press-release-ICG-Expands-Capacity-with-Opening-of-Largest-Cement-Plant-in-Kazakhstan.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/09/ICG-wins-corporate-governance-award-at-SIAS-Investors-Choice-Awards-2024-18-Sep-2024.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/09/ICG-wins-corporate-governance-award-at-SIAS-Investors-Choice-Awards-2024-18-Sep-2024.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/08/ICG-1H2024-Results_Press-Release_13-Aug-2024.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/08/ICG-1H2024-Results_Press-Release_13-Aug-2024.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/04/ICG-1H2023-Results_Press-Release_14-Aug-2023.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/04/ICG-1H2023-Results_Press-Release_14-Aug-2023.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/03/2H-2022-PR.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/03/2H-2022-PR.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/03/ICG-1H2022-Results_Press-Release.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/03/ICG-1H2022-Results_Press-Release.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/03/ICG-FY2021-Results-Press-Release_24-February-2022.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/03/ICG-FY2021-Results-Press-Release_24-February-2022.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/03/1H2021-Results-Press-Release.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/03/1H2021-Results-Press-Release.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/03/ICG-FY2020-Results-Press-Release.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/03/ICG-FY2020-Results-Press-Release.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/04/ICG-1H2020-Results-Press-Release.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/04/ICG-1H2020-Results-Press-Release.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/04/ICG-4Q2019-Results-Media-Release.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/04/ICG-4Q2019-Results-Media-Release.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/04/Press-Release-290319.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/04/Press-Release-290319.pdf"
+        ]
+      },
+      {
+        "url": "https://internationalcementgroup.com/wp-content/uploads/2026/08/1H2026-Results-Announcement.pdf",
+        "document_id": "1c6b062e91e01296a7da132070b5b48956cd372076401a72baff5a81aba0e816",
+        "status": "already_registered"
+      },
+      {
+        "url": "https://internationalcementgroup.com/wp-content/uploads/2026/08/1H2026-ICG-Results-Press-Release.pdf",
+        "document_id": "e1fc87ba51497cccee13531c448dc97984841121394ccebb07755c0d9a8ab095",
+        "status": "ready",
+        "chunks": 3,
+        "warnings": "",
+        "linked_documents": []
+      },
+      {
+        "url": "https://internationalcementgroup.com/annual-reports/",
+        "document_id": "042962fe2adf6d663607a07793f37d0c3393e5e45c3084a4c091b28378a5763b",
+        "status": "ready_with_warnings",
+        "chunks": 1,
+        "warnings": "HTML extraction may lose visual/table structure; verify material numbers against the original",
+        "linked_documents": [
+          "https://internationalcementgroup.com/wp-content/uploads/2026/04/ICG-Annual-Report-2025.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2025/04/ICG-Annual-Report-2024.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2025/04/ICG-Annual-Report-2024.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/04/ICG-Annual-Report-2023.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/04/ICG-Annual-Report-2023.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/04/05.4.2023-2.1-Attachment_ICG-Annual-Report-FY2022.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/04/05.4.2023-2.1-Attachment_ICG-Annual-Report-FY2022.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/04/ICG-Annual-Report-2021.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/04/ICG-Annual-Report-2021.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/04/ICG-Annual-Report-2020.pdf",
+          "https://internationalcementgroup.com/wp-content/uploads/2024/04/ICG-Annual-Report-2020.pdf"
+        ]
+      },
+      {
+        "url": "https://links.sgx.com/1.0.0/corporate-announcements/G8KJK4XLK765MBB7/876682_2H2025%20and%20FY2025%20Results%20Announcement_27%20Feb%202026.pdf",
+        "document_id": "1abf06152ec24c15bf5796724d07d3e934ac1581632f453adebef9f7804bc7d8",
+        "status": "ready",
+        "chunks": 40,
+        "warnings": "",
+        "linked_documents": []
+      },
+      {
+        "url": "https://links.sgx.com/1.0.0/corporate-announcements/G8KJK4XLK765MBB7/876683_FY2025%20ICG%20Results%20Press%20Release.pdf",
+        "document_id": "5aef37bf81bd8a62fb0acddf34b4d25adfa1ca1959f2ae446bb21e811b4394c7",
+        "status": "ready",
+        "chunks": 3,
+        "warnings": "",
+        "linked_documents": []
+      },
+      {
+        "url": "https://internationalcementgroup.com/annual-reports/",
+        "status": "failed",
+        "error": "[Errno 54] Connection reset by peer"
+      },
+      {
+        "url": "https://internationalcementgroup.com/categories-investors/announcements/",
+        "status": "exchange_coverage",
+        "available": 16,
+        "selected": 3
+      },
+      {
+        "url": "https://links.sgx.com/1.0.0/corporate-announcements/G8KJK4XLK765MBB7/",
+        "status": "exchange_coverage",
+        "available": 2,
+        "selected": 2
+      },
+      {
+        "status": "coverage_gap",
+        "url": "https://links.sgx.com/1.0.0/corporate-information/2871",
+        "note": "Issuer announcement index discovers SGX attachments; not a complete SGX archive."
+      }
+    ]
+  },
+  {
+    "ticker": "3006.TW",
+    "collected_at": "2026-10-21T19:05:59.032101+00:00",
+    "documents": 4,
+    "results": [
+      {
+        "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+        "document_id": "a45621d072f53f564345dca697d8f05118a2b6f12d848cef35eea56a6391fb1a",
+        "status": "ready",
+        "chunks": 1,
+        "warnings": "",
+        "linked_documents": []
+      },
+      {
+        "url": "https://www.esmt.com.tw/upload/2026_09_15/26_202609151358568cfkqgDRF0.pdf",
+        "document_id": "6937beba6b56bd74776c7e4d0da2999140b86dcb701c9b2cad07f4c6be198608",
+        "status": "already_registered"
+      },
+      {
+        "url": "https://www.esmt.com.tw/en/press-room",
+        "document_id": "cdd82a24c517d98d5844e4830fc7873ba041418404bc6a269c7e6fe239896aa4",
+        "status": "ready_with_warnings",
+        "chunks": 1,
+        "warnings": "HTML extraction may lose visual/table structure; verify material numbers against the original",
+        "linked_documents": []
+      },
+      {
+        "url": "https://www.esmt.com.tw/en/investor",
+        "document_id": "ae230b53e57c371ddef9bf7781a3260a74504ebfea0ce98b11234c43f2a6337b",
+        "status": "ready_with_warnings",
+        "chunks": 1,
+        "warnings": "HTML extraction may lose visual/table structure; verify material numbers against the original",
+        "linked_documents": []
+      },
+      {
+        "url": "https://www.esmt.com.tw/en/investor/financial",
+        "status": "exchange_coverage",
+        "available": 18,
+        "selected": 3
+      },
+      {
+        "status": "coverage_gap",
+        "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+        "note": "TWSE monthly revenue is structured evidence, not a full filing. Financial PDFs come from official issuer IR."
+      }
+    ]
+  },
+  {
+    "ticker": "ENH.OL",
+    "collected_at": "2026-10-21T19:06:19.177742+00:00",
+    "documents": 5,
+    "results": [
+      {
+        "url": "https://www.energyholdings.cy/files/energydrilling.pdf",
+        "document_id": "f7d4eed63b043d02ca749b295af00e5c29cf30a5ab84928bc652e3a3fb0b7592",
+        "status": "already_registered"
+      },
+      {
+        "url": "https://www.energyholdings.cy/investors/",
+        "document_id": "5f2bf760f70d878a1238dd192f1f49a0c9b21baeb7a22831ddec912736300051",
+        "status": "ready_with_warnings",
+        "chunks": 1,
+        "warnings": "HTML extraction may lose visual/table structure; verify material numbers against the original",
+        "linked_documents": [
+          "https://www.energyholdings.cy/files/Reports/sed-energy-holdings-plc-q2-2026-report-1.pdf",
+          "https://www.energyholdings.cy/files/Reports/sed-energy-holdings-plc-q2-2026-presentation.pdf",
+          "https://www.energyholdings.cy/files/presentations/2026/energy_holdings_company-presentation-september-2026.pdf"
+        ]
+      },
+      {
+        "url": "https://www.energyholdings.cy/files/Reports/sed-energy-holdings-plc-q2-2026-report-1.pdf",
+        "document_id": "90b82b4d970da9a658a553ec626067cef9f77a2c3432b8aa28a286d7464c839e",
+        "status": "extraction_failed",
+        "chunks": 0,
+        "warnings": "cryptography>=3.1 is required for AES algorithm",
+        "linked_documents": []
+      },
+      {
+        "url": "https://www.energyholdings.cy/files/Reports/sed-energy-holdings-plc-q2-2026-presentation.pdf",
+        "document_id": "0c87b0a4205201dded6e6975f0b60f6a4925fdbee2a22759d3ebf0f9cfd5ce93",
+        "status": "extraction_failed",
+        "chunks": 0,
+        "warnings": "cryptography>=3.1 is required for AES algorithm",
+        "linked_documents": []
+      },
+      {
+        "url": "https://www.energyholdings.cy/investors/share-informaton/",
+        "document_id": "6d84d5364385367f636fb2fde8e23d2fa7b743c1f898b05a60082fa4f7cec00e",
+        "status": "ready_with_warnings",
+        "chunks": 1,
+        "warnings": "HTML extraction may lose visual/table structure; verify material numbers against the original",
+        "linked_documents": []
+      },
+      {
+        "url": "https://live.euronext.com/en/node/12912673",
+        "status": "failed",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "url": "https://live.euronext.com/en/node/12911887",
+        "status": "failed",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "url": "https://live.euronext.com/en/node/12910876",
+        "status": "failed",
+        "error": "HTTP Error 503: Service Unavailable"
+      },
+      {
+        "url": "https://live.euronext.com/en/listview/company-press-release/124848",
+        "status": "exchange_coverage",
+        "available": 50,
+        "selected": 3
+      },
+      {
+        "url": "https://www.energyholdings.cy/investors/financial-reports/",
+        "status": "exchange_coverage",
+        "available": 10,
+        "selected": 3
+      }
+    ]
+  }
+]

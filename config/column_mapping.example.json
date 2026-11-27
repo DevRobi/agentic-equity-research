@@ -1,0 +1,8 @@
+{
+  "issuer_id": "Company ID",
+  "name": "Company Name",
+  "ticker": "Ticker",
+  "exchange": "Exchange",
+  "country": "Country",
+  "industry": "Industry"
+}

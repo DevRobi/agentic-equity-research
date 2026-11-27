@@ -1,0 +1,2 @@
+# Optional: digital-PDF text extraction. Core CSV/HTML/text workflow is stdlib-only.
+pypdf>=6.1,<7

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Agentic Valuation: live snapshot</title>
+  <link rel="icon" href="data:,">
+  <meta name="description" content="The Agentic Valuation Streamlit app running in your browser (stlite / Pyodide) on a frozen data snapshot. No server, no model calls.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/browser@{{STLITE_VERSION}}/build/stlite.css">
+  <style>
+    html, body { margin: 0; background: #fbfaf7; color: #1d1c1a; font-family: Inter, system-ui, sans-serif; }
+    #boot { max-width: 640px; margin: 18vh auto 0; padding: 0 16px; line-height: 1.5; }
+    #boot h1 { font-family: "Source Serif 4", Georgia, serif; font-size: 1.6rem; margin: 0 0 .4rem; }
+    #boot p { margin: .3rem 0; color: #55524c; }
+  </style>
+</head>
+<body>
+  <div id="boot">
+    <h1>Agentic Valuation: live snapshot</h1>
+    <p>Starting Python in your browser. The first visit downloads about 30 MB (Pyodide, Streamlit, pandas) and takes 20–60 seconds; later visits are cached.</p>
+    <p>This is the real app code running on frozen data: no server and no model calls.</p>
+    <noscript><p>This page needs JavaScript.</p></noscript>
+  </div>
+  <div id="root"></div>
+  <script type="module">
+    import { mount } from "https://cdn.jsdelivr.net/npm/@stlite/browser@{{STLITE_VERSION}}/build/stlite.js";
+    // app.zip (code + snapshot) is resolved against this page, so the folder can live under any path.
+    const archive = new URL("app.zip?v={{APP_VERSION}}", document.baseURI).href;
+    mount({
+      entrypoint: "streamlit_app.py",
+      requirements: [],
+      archives: [{ url: archive, format: "zip" }],
+      streamlitConfig: { "client.toolbarMode": "viewer", "client.showErrorDetails": "full" },
+    }, document.getElementById("root"));
+    const boot = document.getElementById("boot");
+    new MutationObserver((_, observer) => {
+      if (document.querySelector("[data-testid='stApp']")) { boot.remove(); observer.disconnect(); }
+    }).observe(document.getElementById("root"), { childList: true, subtree: true });
+  </script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+[server]
+fileWatcherType = "none"
+runOnSave = false
+
+# Calm, light research-notebook theme. Scenario colours in charts are fixed per case
+# (Bear orange, Base blue, Bull green, No improvement grey) in sid_research/memo_report.py.
+[theme]
+base = "light"
+primaryColor = "#2a78d6"
+backgroundColor = "#fbfaf7"
+secondaryBackgroundColor = "#f2f0ea"
+textColor = "#1d1c1a"
+linkColor = "#1c5cab"
+borderColor = "#e3e0d8"
+showWidgetBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Source Serif 4':https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&display=swap"
+baseFontSize = 15
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+greenColor = "#0ca30c"
+redColor = "#d03b3b"
+blueColor = "#2a78d6"

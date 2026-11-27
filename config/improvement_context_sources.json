@@ -1,0 +1,535 @@
+[
+  {
+    "ticker": "AAOI",
+    "kind": "sec",
+    "url": "820318",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: COHERENT CORP. (COHR). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:50.518732+00:00",
+      "issuer_name": "COHERENT CORP."
+    }
+  },
+  {
+    "ticker": "PDD",
+    "kind": "sec",
+    "url": "1549802",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: JD.com, Inc. (JD). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:50.893369+00:00",
+      "issuer_name": "JD.com, Inc."
+    }
+  },
+  {
+    "ticker": "PESI",
+    "kind": "sec",
+    "url": "1486957",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: BWX Technologies, Inc. (BWXT). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:50.503480+00:00",
+      "issuer_name": "BWX Technologies, Inc."
+    }
+  },
+  {
+    "ticker": "TVA-B.TO",
+    "kind": "sec",
+    "url": "1142417",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: NEXSTAR MEDIA GROUP, INC. (NXST). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:51.371901+00:00",
+      "issuer_name": "NEXSTAR MEDIA GROUP, INC."
+    }
+  },
+  {
+    "ticker": "SKIN",
+    "kind": "sec",
+    "url": "1742692",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: InMode Ltd. (INMD). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:53.437857+00:00",
+      "issuer_name": "InMode Ltd."
+    }
+  },
+  {
+    "ticker": "ACNT",
+    "kind": "sec",
+    "url": "1054905",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: INNOSPEC INC. (IOSP). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:52.437815+00:00",
+      "issuer_name": "INNOSPEC INC."
+    }
+  },
+  {
+    "ticker": "AMRZ",
+    "kind": "sec",
+    "url": "1396009",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: Vulcan Materials CO (VMC). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:51.801091+00:00",
+      "issuer_name": "Vulcan Materials CO"
+    }
+  },
+  {
+    "ticker": "CCLD",
+    "kind": "sec",
+    "url": "1636422",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: Health Catalyst, Inc. (HCAT). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:53.210790+00:00",
+      "issuer_name": "Health Catalyst, Inc."
+    }
+  },
+  {
+    "ticker": "MRAI",
+    "kind": "sec",
+    "url": "1156039",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: Elevance Health, Inc. (ELV). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:52.578621+00:00",
+      "issuer_name": "Elevance Health, Inc."
+    }
+  },
+  {
+    "ticker": "IVFH",
+    "kind": "sec",
+    "url": "1517175",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: Chefs' Warehouse, Inc. (CHEF). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:53.837035+00:00",
+      "issuer_name": "Chefs' Warehouse, Inc."
+    }
+  },
+  {
+    "ticker": "DG.PA",
+    "kind": "sec",
+    "url": "1468522",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: Ferrovial N.V. (FER). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:54.267951+00:00",
+      "issuer_name": "Ferrovial N.V."
+    }
+  },
+  {
+    "ticker": "UAN",
+    "kind": "sec",
+    "url": "1324404",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: CF Industries Holdings, Inc. (CF). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:56.223133+00:00",
+      "issuer_name": "CF Industries Holdings, Inc."
+    }
+  },
+  {
+    "ticker": "DOV.MI",
+    "kind": "sec",
+    "url": "1084961",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: ENCORE CAPITAL GROUP INC (ECPG). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:55.289837+00:00",
+      "issuer_name": "ENCORE CAPITAL GROUP INC"
+    }
+  },
+  {
+    "ticker": "AENA.MC",
+    "kind": "sec",
+    "url": "1468522",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: Ferrovial N.V. (FER). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:54.364242+00:00",
+      "issuer_name": "Ferrovial N.V."
+    }
+  },
+  {
+    "ticker": "FLR",
+    "kind": "sec",
+    "url": "52988",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: JACOBS SOLUTIONS INC. (J). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:57.266587+00:00",
+      "issuer_name": "JACOBS SOLUTIONS INC."
+    }
+  },
+  {
+    "ticker": "BYMA.BA",
+    "kind": "sec",
+    "url": "1156375",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: CME GROUP INC. (CME). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:55.616330+00:00",
+      "issuer_name": "CME GROUP INC."
+    }
+  },
+  {
+    "ticker": "CSGP",
+    "kind": "sec",
+    "url": "1617640",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: ZILLOW GROUP, INC. (Z). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:57.496774+00:00",
+      "issuer_name": "ZILLOW GROUP, INC."
+    }
+  },
+  {
+    "ticker": "SNAP",
+    "kind": "sec",
+    "url": "1326801",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: Meta Platforms, Inc. (META). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:56.371926+00:00",
+      "issuer_name": "Meta Platforms, Inc."
+    }
+  },
+  {
+    "ticker": "6268.T",
+    "kind": "sec",
+    "url": "1024478",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: ROCKWELL AUTOMATION, INC (ROK). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:56.508679+00:00",
+      "issuer_name": "ROCKWELL AUTOMATION, INC"
+    }
+  },
+  {
+    "ticker": "VPG",
+    "kind": "sec",
+    "url": "103730",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: VISHAY INTERTECHNOLOGY INC (VSH). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:59.608403+00:00",
+      "issuer_name": "VISHAY INTERTECHNOLOGY INC"
+    }
+  },
+  {
+    "ticker": "XTB.WA",
+    "kind": "sec",
+    "url": "1381197",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: Interactive Brokers Group, Inc. (IBKR). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:32:00.075165+00:00",
+      "issuer_name": "Interactive Brokers Group, Inc."
+    }
+  },
+  {
+    "ticker": "AIR.PA",
+    "kind": "sec",
+    "url": "12927",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: BOEING CO (BA). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:58.542352+00:00",
+      "issuer_name": "BOEING CO"
+    }
+  },
+  {
+    "ticker": "KUO.SI",
+    "kind": "sec",
+    "url": "1396009",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: Vulcan Materials CO (VMC). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:58.676860+00:00",
+      "issuer_name": "Vulcan Materials CO"
+    }
+  },
+  {
+    "ticker": "KLNG",
+    "kind": "sec",
+    "url": "1681459",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: TechnipFMC plc (FTI). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:59.775597+00:00",
+      "issuer_name": "TechnipFMC plc"
+    }
+  },
+  {
+    "ticker": "ARKO",
+    "kind": "sec",
+    "url": "726958",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: CASEYS GENERAL STORES INC (CASY). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:32:00.121426+00:00",
+      "issuer_name": "CASEYS GENERAL STORES INC"
+    }
+  },
+  {
+    "ticker": "3006.TW",
+    "kind": "sec",
+    "url": "723125",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: MICRON TECHNOLOGY INC (MU). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:31:59.902282+00:00",
+      "issuer_name": "MICRON TECHNOLOGY INC"
+    }
+  },
+  {
+    "ticker": "ENH.OL",
+    "kind": "sec",
+    "url": "1451505",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Industry comparison candidate: Transocean Ltd. (RIG). SEC identity mapped from directory. This is an analyst-selected context source, not a verified direct competitor, customer or supplier. Business model/geographic differences must be assessed before comparison.",
+    "validation": {
+      "check": "SEC identity retrieved",
+      "checked_at": "2026-10-21T18:32:00.505149+00:00",
+      "issuer_name": "Transocean Ltd."
+    }
+  },
+  {
+    "ticker": "7409.T",
+    "kind": "index",
+    "url": "https://www.safran-group.com/finance/publications-results?items_per_page=All&type%5B0%5D=publication",
+    "relation": "industry",
+    "perspective": "primary / official",
+    "notes": "Safran aerospace engine supply-chain context; validate specific commercial exposures from filings.",
+    "validation": {
+      "check": "fetch failed",
+      "checked_at": "2026-10-21T18:32:00.227654+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  },
+  {
+    "ticker": "PESI",
+    "kind": "index",
+    "url": "https://www.energy.gov/em/listings/hanford-news",
+    "relation": "regulator",
+    "perspective": "primary / official",
+    "notes": "DOE Hanford project progress and procurement context.",
+    "validation": {
+      "check": "retrieved",
+      "checked_at": "2026-10-21T18:32:00.312218+00:00",
+      "extracted_characters": 2442
+    }
+  },
+  {
+    "ticker": "TVA-B.TO",
+    "kind": "index",
+    "url": "https://crtc.gc.ca/eng/dno.htm",
+    "relation": "regulator",
+    "perspective": "primary / official",
+    "notes": "Canadian broadcasting decisions; select TVA-relevant items.",
+    "validation": {
+      "check": "fetch failed",
+      "checked_at": "2026-10-21T18:32:00.363474+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  },
+  {
+    "ticker": "PDD",
+    "kind": "index",
+    "url": "https://digital-strategy.ec.europa.eu/en/policies/list-designated-vlops-and-vloses",
+    "relation": "regulator",
+    "perspective": "primary / official",
+    "notes": "EU DSA supervision including Temu; distinguish proposals, findings and final decisions.",
+    "validation": {
+      "check": "fetch failed",
+      "checked_at": "2026-10-21T18:32:00.587678+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  },
+  {
+    "ticker": "SNAP",
+    "kind": "index",
+    "url": "https://digital-strategy.ec.europa.eu/en/policies/list-designated-vlops-and-vloses",
+    "relation": "regulator",
+    "perspective": "primary / official",
+    "notes": "EU DSA supervision; select company-relevant items.",
+    "validation": {
+      "check": "fetch failed",
+      "checked_at": "2026-10-21T18:32:00.611331+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  },
+  {
+    "ticker": "CCLD",
+    "kind": "index",
+    "url": "https://www.cms.gov/about-cms/contact/newsroom",
+    "relation": "regulator",
+    "perspective": "primary / official",
+    "notes": "Healthcare reimbursement and operating rules; relevance requires evidence.",
+    "validation": {
+      "check": "retrieved",
+      "checked_at": "2026-10-21T18:32:00.811438+00:00",
+      "extracted_characters": 3543
+    }
+  },
+  {
+    "ticker": "MRAI",
+    "kind": "index",
+    "url": "https://www.cms.gov/about-cms/contact/newsroom",
+    "relation": "regulator",
+    "perspective": "primary / official",
+    "notes": "Healthcare reimbursement and operating rules; relevance requires evidence.",
+    "validation": {
+      "check": "retrieved",
+      "checked_at": "2026-10-21T18:32:00.854681+00:00",
+      "extracted_characters": 3543
+    }
+  },
+  {
+    "ticker": "7409.T",
+    "kind": "document",
+    "url": "https://www2.jpx.co.jp/disc/74090/140120260513529809.pdf",
+    "notes": "Official JPX AeroEdge quarterly results; Japanese.",
+    "relation": "company",
+    "perspective": "primary / official",
+    "validation": {
+      "check": "retrieved",
+      "checked_at": "2026-10-21T18:32:03.114797+00:00",
+      "extracted_characters": 10080
+    }
+  },
+  {
+    "ticker": "7409.T",
+    "kind": "index",
+    "url": "https://disclosure.catr.jp/companies/f613e/2214/disclosures",
+    "notes": "Third-party disclosure index; use linked original disclosures, verify identity.",
+    "relation": "company",
+    "perspective": "disclosure mirror",
+    "validation": {
+      "check": "retrieved",
+      "checked_at": "2026-10-21T18:32:01.927471+00:00",
+      "extracted_characters": 1021
+    }
+  },
+  {
+    "ticker": "SKIN",
+    "kind": "index",
+    "url": "https://www.skinhealthsystems.com/",
+    "notes": "Current official SkinHealth Systems IR site; same SEC issuer.",
+    "relation": "company",
+    "perspective": "primary / official",
+    "validation": {
+      "check": "fetch failed",
+      "checked_at": "2026-10-21T18:32:01.062413+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  },
+  {
+    "ticker": "SNAP",
+    "kind": "index",
+    "url": "https://investor.snap.com/overview/default.aspx?enableDeviceSpecificMedia=ndmk4&lang=en-US",
+    "notes": "Official Snap IR index with results, prepared remarks and transcripts.",
+    "relation": "company",
+    "perspective": "primary / official",
+    "validation": {
+      "check": "retrieved",
+      "checked_at": "2026-10-21T18:32:01.208031+00:00",
+      "extracted_characters": 2188
+    }
+  },
+  {
+    "ticker": "IVFH",
+    "kind": "index",
+    "url": "https://www.greystonecapitalfund.com/letters",
+    "relation": "company",
+    "perspective": "long thesis",
+    "notes": "Fund-published investor letters. Author has discussed an IVFH investment; position and date must be checked in each letter. Other portfolio holdings are not IVFH evidence.",
+    "validation": {
+      "check": "retrieved",
+      "checked_at": "2026-10-21T18:36:11.000193+00:00",
+      "extracted_characters": 1260
+    }
+  },
+  {
+    "ticker": "CSGP",
+    "kind": "research",
+    "url": "https://assets.thirdpoint.com/f/160155/x/9bcf34e846/third-point-q1-2025-investor-letter.pdf?cv=1746067217784&secureweb=bplus64",
+    "relation": "company",
+    "perspective": "long thesis / activist",
+    "notes": "Third Point Q1 2025 investor letter discusses CoStar. Historical, interested-party advocacy, not independent corroboration. Other portfolio holdings are not CoStar evidence.",
+    "validation": {
+      "check": "retrieved",
+      "checked_at": "2026-10-21T18:36:11.712262+00:00",
+      "extracted_characters": 33600
+    }
+  },
+  {
+    "ticker": "CSGP",
+    "kind": "document",
+    "url": "https://www.costargroup.com/press-room/2026/costar-group-reiterates-strategic-initiatives-prioritize-profitable-growth-and",
+    "relation": "company",
+    "perspective": "management",
+    "notes": "Company response to Third Point activism; assess alongside the investor argument, neither is independent corroboration.",
+    "validation": {
+      "check": "fetch failed",
+      "checked_at": "2026-10-21T18:36:11.824359+00:00",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  }
+]

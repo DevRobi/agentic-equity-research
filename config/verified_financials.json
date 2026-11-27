@@ -1,0 +1,17 @@
+{
+  "1211.HK": {
+    "ocf": 59135544000,
+    "capex": 156807853000,
+    "fcf": -97672309000,
+    "financial_currency": "CNY",
+    "fy_end": "2025-12-31",
+    "financial_source": "HKEX annual report \u2014 reviewed extraction",
+    "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0327/2026032702644.pdf",
+    "filing_date": "2026-03-27",
+    "accounting_basis": "PRC accounting standards",
+    "capex_components": {
+      "Cash paid for fixed assets, intangible assets and other long-term assets": 156807853000
+    },
+    "financial_note": "Verified FY2025 report pages 148\u2013149, amounts reported in RMB thousands and converted to units. Manually reviewed snapshot; later annual filings require an update."
+  }
+}

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+config/sources.json
+*.sqlite3*
+research_report.html
+
+.venv/
+.local-data/
+
+.cache/
+.venv-docling/
+
+# Claude Code research working folders (gathered filings, draft memos)
+/research/

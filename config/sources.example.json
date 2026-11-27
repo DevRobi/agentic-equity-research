@@ -1,0 +1,36 @@
+{
+  "description": "Copy to sources.json. All examples are disabled. issuer_id must match your Capital IQ export. Register a separate entry for each relevant competitor/customer source and map it to the researched issuer.",
+  "sources": [
+    {
+      "id": "replace-with-company-sec",
+      "issuer_id": "REPLACE_WITH_CAPITAL_IQ_COMPANY_ID",
+      "enabled": false,
+      "kind": "sec",
+      "cik": "REPLACE_WITH_VERIFIED_CIK",
+      "relation": "company",
+      "llm_allowed": false,
+      "backfill_since": "2024-01-01",
+      "max_history_files": 100
+    },
+    {
+      "id": "replace-with-company-ir-feed",
+      "issuer_id": "REPLACE_WITH_CAPITAL_IQ_COMPANY_ID",
+      "enabled": false,
+      "kind": "rss",
+      "url": "https://REPLACE-WITH-VERIFIED-FEED",
+      "relation": "company",
+      "content_scope": "snippet",
+      "llm_allowed": false
+    },
+    {
+      "id": "replace-with-competitor-ir-feed",
+      "issuer_id": "REPLACE_WITH_RESEARCHED_COMPANY_ID",
+      "enabled": false,
+      "kind": "rss",
+      "url": "https://REPLACE-WITH-VERIFIED-COMPETITOR-FEED",
+      "relation": "competitor: REPLACE_WITH_COMPETITOR_NAME",
+      "content_scope": "snippet",
+      "llm_allowed": false
+    }
+  ]
+}

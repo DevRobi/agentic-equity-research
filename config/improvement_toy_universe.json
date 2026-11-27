@@ -1,0 +1,4110 @@
+[
+  {
+    "ticker": "AAOI",
+    "name": "Applied Optoelectronics",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": 1158114,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://investors.ao-inc.com/",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "fetch failed",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "kind": "index",
+        "url": "https://appliedoptoelectronics.gcs-web.com/news-events/events-and-presentations",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "fetch failed",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22Applied%20Optoelectronics%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:25:10.996369+00:00",
+        "items": 100
+      }
+    ]
+  },
+  {
+    "ticker": "PDD",
+    "name": "PDD Holdings",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": 1737806,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://investor.pddholdings.com/",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "fetch failed",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "kind": "index",
+        "url": "https://investor.pddholdings.com/news-releases/",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "fetch failed",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "kind": "index",
+        "url": "https://pinduoduo.gcs-web.com/financial-information/quarterly-results",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "fetch failed",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "kind": "index",
+        "url": "https://investor.pddholdings.com/investor-events/",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "fetch failed",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22PDD%20Holdings%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:25:11.070090+00:00",
+        "items": 51
+      }
+    ]
+  },
+  {
+    "ticker": "PESI",
+    "name": "Perma-Fix Environmental Services",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": 891532,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://ir.perma-fix.com/financial-results",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:42.258269+00:00",
+        "extracted_characters": 13391
+      },
+      {
+        "kind": "rss",
+        "url": "https://ir.perma-fix.com/rss",
+        "notes": "Feed linked by official issuer page; no automatic inference of independent corroboration.",
+        "check": "feed parsed",
+        "items": 20,
+        "checked_at": "2026-10-21T18:25:13.717230+00:00"
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_4cc2b750befbd0787e42b434559d78ac/pesi/news/2026-08-12_Perma_Fix_Reports_Second_Quarter_2026_Results_4912.pdf",
+        "notes": "Document link discovered on official IR index https://ir.perma-fix.com/financial-results. Not yet downloaded; date unknown until verified.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:14.056627+00:00",
+        "extracted_characters": 24521
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.perma-fix.com/press-releases",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:42.492994+00:00",
+        "extracted_characters": 2024
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.perma-fix.com/",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:42.737323+00:00",
+        "extracted_characters": 2701
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22Perma-Fix%20Environmental%20Services%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:25:16.103529+00:00",
+        "items": 77
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_4c441cfa6ee97796f386787e42fcfedd/pesi/news/2026-08-12_Perma_Fix_Reports_Second_Quarter_2026_Results_4912.pdf",
+        "notes": "PDF: Perma-Fix Reports Second Quarter 2026 Results, Award of Hanford Master IDIQ Subcontract and Commencement of DFLAW Waste Receipts PDF | Linked by https://ir.perma-fix.com/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:16.236988+00:00",
+        "extracted_characters": 24521
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_4c441cfa6ee97796f386787e42fcfedd/pesi/news/2026-05-06_Perma_Fix_Reports_First_Quarter_2026_Results_and_4905.pdf",
+        "notes": "PDF: Perma-Fix Reports First Quarter 2026 Results and Strategic Outlook PDF | Linked by https://ir.perma-fix.com/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:16.915910+00:00",
+        "extracted_characters": 16326
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_4c441cfa6ee97796f386787e42fcfedd/pesi/db/36/899/annual_report/Perma-Fix+2025+Annual+Report.pdf",
+        "notes": "Annual Report | Linked by https://ir.perma-fix.com/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:21.171137+00:00",
+        "extracted_characters": 470618
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_4c441cfa6ee97796f386787e42fcfedd/pesi/news/2026-03-24_Perma_Fix_Reports_2025_Results_as_Expanded_4900.pdf",
+        "notes": "PDF: Perma-Fix Reports 2025 Results as Expanded Capacity and Growing Backlog Support Hanford Cleanup Mission PDF | Linked by https://ir.perma-fix.com/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:29.912026+00:00",
+        "extracted_characters": 20945
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_4c441cfa6ee97796f386787e42fcfedd/pesi/news/2025-11-10_Perma_Fix_Reports_Financial_Results_and_Provides_4896.pdf",
+        "notes": "PDF: Perma-Fix Reports Financial Results and Provides Business Update for the Third Quarter of 2025 PDF | Linked by https://ir.perma-fix.com/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:31.249295+00:00",
+        "extracted_characters": 17043
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_4c441cfa6ee97796f386787e42fcfedd/pesi/news/2025-08-07_Perma_Fix_Reports_Financial_Results_and_Provides_4893.pdf",
+        "notes": "PDF: Perma-Fix Reports Financial Results and Provides Business Update for the Second Quarter of 2025 PDF | Linked by https://ir.perma-fix.com/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:32.438978+00:00",
+        "extracted_characters": 16117
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_4c441cfa6ee97796f386787e42fcfedd/pesi/news/2025-05-08_Perma_Fix_Reports_Q1_2025_Results_and_Highlights_4890.pdf",
+        "notes": "PDF: Perma-Fix Reports Q1 2025 Results and Highlights Momentum in Hanford and PFAS Programs PDF | Linked by https://ir.perma-fix.com/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:33.095291+00:00",
+        "extracted_characters": 15538
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_4c441cfa6ee97796f386787e42fcfedd/pesi/db/36/880/annual_report/2024+Annual+Report+FINAL.pdf",
+        "notes": "Annual Report | Linked by https://ir.perma-fix.com/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:39.576489+00:00",
+        "extracted_characters": 465752
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_4c441cfa6ee97796f386787e42fcfedd/pesi/news/2025-03-13_Perma_Fix_Reports_Financial_Results_and_Provides_4887.pdf",
+        "notes": "PDF: Perma-Fix Reports Financial Results and Provides Business Update for Full Year and Fourth Quarter of 2024 PDF | Linked by https://ir.perma-fix.com/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:46.587587+00:00",
+        "extracted_characters": 19946
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_4c441cfa6ee97796f386787e42fcfedd/pesi/news/2024-11-13_Perma_Fix_Reports_Financial_Results_and_Provides_4881.pdf",
+        "notes": "PDF: Perma-Fix Reports Financial Results and Provides Business Update for the Third Quarter of 2024 PDF | Linked by https://ir.perma-fix.com/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:47.338157+00:00",
+        "extracted_characters": 16933
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_4c441cfa6ee97796f386787e42fcfedd/pesi/news/2024-08-08_Perma_Fix_Reports_Financial_Results_and_Provides_4877.pdf",
+        "notes": "PDF: Perma-Fix Reports Financial Results and Provides Business Update for the Second Quarter of 2024 PDF | Linked by https://ir.perma-fix.com/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:48.491302+00:00",
+        "extracted_characters": 16335
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_4c441cfa6ee97796f386787e42fcfedd/pesi/news/2024-05-09_Perma_Fix_Reports_Financial_Results_and_Provides_4871.pdf",
+        "notes": "PDF: Perma-Fix Reports Financial Results and Provides Business Update for the First Quarter of 2024 PDF | Linked by https://ir.perma-fix.com/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:49.284559+00:00",
+        "extracted_characters": 15173
+      },
+      {
+        "kind": "rss",
+        "url": "https://ir.perma-fix.com/news/rss",
+        "notes": "https://ir.perma-fix.com/news/rss | Linked by https://ir.perma-fix.com/press-releases",
+        "auto_discovered": true,
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:25:49.873495+00:00",
+        "items": 20
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.perma-fix.com",
+        "notes": "Investor Relations | Linked by https://ir.perma-fix.com/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:43.003168+00:00",
+        "extracted_characters": 2701
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.perma-fix.com/news-events",
+        "notes": "Overview | Linked by https://ir.perma-fix.com/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:43.634903+00:00",
+        "extracted_characters": 2026
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.perma-fix.com/company-news",
+        "notes": "Company News | Linked by https://ir.perma-fix.com/financial-results",
+        "auto_discovered": true,
+        "check": "fetch failed",
+        "error": "Sources must use public HTTPS URLs without embedded credentials"
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.perma-fix.com/investor-conferences",
+        "notes": "Investor Conferences | Linked by https://ir.perma-fix.com/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:44.005617+00:00",
+        "extracted_characters": 922
+      }
+    ]
+  },
+  {
+    "ticker": "TVA-B.TO",
+    "name": "TVA Group",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": null,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://www.groupetva.ca/rechercher?p=0&recherche=2026",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:19.240853+00:00",
+        "extracted_characters": 13995
+      },
+      {
+        "kind": "index",
+        "url": "https://www.groupetva.ca/",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:19.491017+00:00",
+        "extracted_characters": 734
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22Groupe%20TVA%22%20OR%20%22TVA%20Group%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:25:16.740322+00:00",
+        "items": 79
+      },
+      {
+        "kind": "index",
+        "url": "https://www.groupetva.ca/finances/resultats-publications",
+        "notes": "R\u00e9sultats et publications | Linked by https://www.groupetva.ca/rechercher?p=0&recherche=2026",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:19.724889+00:00",
+        "extracted_characters": 12385
+      },
+      {
+        "kind": "index",
+        "url": "https://www.groupetva.ca/presse/communiques",
+        "notes": "Communiqu\u00e9s de presse | Linked by https://www.groupetva.ca/rechercher?p=0&recherche=2026",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:20.629572+00:00",
+        "extracted_characters": 3627
+      },
+      {
+        "kind": "index",
+        "url": "https://www.groupetva.ca/presse/communiques/bilan-hiver-2025-record-d-ecoute-pour-groupe-tva",
+        "notes": "En savoir plus | Linked by https://www.groupetva.ca/rechercher?p=0&recherche=2026",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:21.049262+00:00",
+        "extracted_characters": 303
+      },
+      {
+        "kind": "index",
+        "url": "https://www.groupetva.ca/presse/communiques/forfait-incroyable-pour-les-amateurs-de-series-tva-sports-direct-et-illico-le-combo-gagnant",
+        "notes": "En savoir plus | Linked by https://www.groupetva.ca/rechercher?p=0&recherche=2026",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:21.278436+00:00",
+        "extracted_characters": 5117
+      },
+      {
+        "kind": "document",
+        "url": "https://www.groupetva.ca/fichier/379/telecharger",
+        "notes": "Version fran\u00e7aise | Linked by https://www.groupetva.ca/rechercher?p=0&recherche=2026",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:21.731410+00:00",
+        "extracted_characters": 38558
+      },
+      {
+        "kind": "document",
+        "url": "https://www.groupetva.ca/fichier/377/telecharger",
+        "notes": "English version | Linked by https://www.groupetva.ca/rechercher?p=0&recherche=2026",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:22.527063+00:00",
+        "extracted_characters": 33733
+      },
+      {
+        "kind": "document",
+        "url": "https://www.groupetva.ca/fichier/380/telecharger",
+        "notes": "Version fran\u00e7aise | Linked by https://www.groupetva.ca/rechercher?p=0&recherche=2026",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:22.964396+00:00",
+        "extracted_characters": 58736
+      },
+      {
+        "kind": "document",
+        "url": "https://www.groupetva.ca/fichier/378/telecharger",
+        "notes": "English version | Linked by https://www.groupetva.ca/rechercher?p=0&recherche=2026",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:23.542355+00:00",
+        "extracted_characters": 50449
+      },
+      {
+        "kind": "document",
+        "url": "https://www.groupetva.ca/fichier/98/telecharger",
+        "notes": "Version fran\u00e7aise | Linked by https://www.groupetva.ca/rechercher?p=0&recherche=2026",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:24.319526+00:00",
+        "extracted_characters": 35856
+      },
+      {
+        "kind": "document",
+        "url": "https://www.groupetva.ca/fichier/96/telecharger",
+        "notes": "English version | Linked by https://www.groupetva.ca/rechercher?p=0&recherche=2026",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:25.556409+00:00",
+        "extracted_characters": 32372
+      },
+      {
+        "kind": "document",
+        "url": "https://www.groupetva.ca/fichier/99/telecharger",
+        "notes": "Version fran\u00e7aise | Linked by https://www.groupetva.ca/rechercher?p=0&recherche=2026",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:26.176681+00:00",
+        "extracted_characters": 41073
+      },
+      {
+        "kind": "document",
+        "url": "https://www.groupetva.ca/fichier/97/telecharger",
+        "notes": "English version | Linked by https://www.groupetva.ca/rechercher?p=0&recherche=2026",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:26.608559+00:00",
+        "extracted_characters": 35753
+      },
+      {
+        "kind": "document",
+        "url": "https://www.groupetva.ca/fichier/90/telecharger",
+        "notes": "Version fran\u00e7aise | Linked by https://www.groupetva.ca/rechercher?p=0&recherche=2026",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:27.256801+00:00",
+        "extracted_characters": 144393
+      },
+      {
+        "kind": "document",
+        "url": "https://www.groupetva.ca/fichier/91/telecharger",
+        "notes": "English version | Linked by https://www.groupetva.ca/rechercher?p=0&recherche=2026",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:29.802899+00:00",
+        "extracted_characters": 128914
+      },
+      {
+        "kind": "document",
+        "url": "https://www.groupetva.ca/fichier/94/telecharger",
+        "notes": "Version fran\u00e7aise | Linked by https://www.groupetva.ca/rechercher?p=0&recherche=2026",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:32.913737+00:00",
+        "extracted_characters": 190931
+      },
+      {
+        "kind": "document",
+        "url": "https://www.groupetva.ca/fichier/95/telecharger",
+        "notes": "English version | Linked by https://www.groupetva.ca/rechercher?p=0&recherche=2026",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:36.167095+00:00",
+        "extracted_characters": 170976
+      }
+    ]
+  },
+  {
+    "ticker": "SKIN",
+    "name": "The Beauty Health Company",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": 1818093,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://investors.beautyhealth.com/",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "fetch failed",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "kind": "index",
+        "url": "https://www.skinhealthsystems.com/news-events/events/",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "fetch failed",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22BeautyHealth%22%20OR%20%22SkinHealth%20Systems%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:25:12.237739+00:00",
+        "items": 100
+      }
+    ]
+  },
+  {
+    "ticker": "ACNT",
+    "name": "Ascent Industries",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": 95953,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://ir.ascentco.com/",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:41.909443+00:00",
+        "extracted_characters": 2392
+      },
+      {
+        "kind": "rss",
+        "url": "https://ir.ascentco.com/news-events/press-releases/rss",
+        "notes": "Feed linked by official issuer page; no automatic inference of independent corroboration.",
+        "check": "feed parsed",
+        "items": 10,
+        "checked_at": "2026-10-21T18:25:12.425907+00:00"
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_9028d2872601554cfb886eaa771cd0b8/ascentco/db/2552/24172/pdf/ACNT_Investor+Presentation+August+2026.pdf",
+        "notes": "Document link discovered on official IR index https://ir.ascentco.com/. Not yet downloaded; date unknown until verified.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:12.950784+00:00",
+        "extracted_characters": 26870
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_9028d2872601554cfb886eaa771cd0b8/ascentco/news/2026-08-04_Ascent_Industries_Reports_Second_Quarter_2026_280.pdf",
+        "notes": "Document link discovered on official IR index https://ir.ascentco.com/. Not yet downloaded; date unknown until verified.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:13.849274+00:00",
+        "extracted_characters": 20182
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.ascentco.com/company-information/presentations",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:42.024060+00:00",
+        "extracted_characters": 738
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.ascentco.com/news-events/press-releases",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:42.184165+00:00",
+        "extracted_characters": 1633
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22Ascent%20Industries%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:25:15.765529+00:00",
+        "items": 54
+      },
+      {
+        "kind": "fred",
+        "url": "INDPRO",
+        "relation": "macro",
+        "perspective": "official economic data",
+        "notes": "US industrial production; broad demand context.",
+        "check": "fetch failed",
+        "checked_at": "2026-10-21T18:30:42.958073+00:00",
+        "error": "Not an economic CSV"
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_9028d2872601554cfb886eaa771cd0b8/ascentco/db/2552/24168/pdf/IR_Planet+MicroCap+Las+Vegas+2026_Final.pdf",
+        "notes": "ACNT - Investor Presentation June 2026 | Linked by https://ir.ascentco.com/company-information/presentations",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:17.483489+00:00",
+        "extracted_characters": 24096
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_9028d2872601554cfb886eaa771cd0b8/ascentco/db/2552/24157/pdf/ACNT+Investor+Presentation+-+March+2026.pdf",
+        "notes": "ACNT Investor Presentation - March 2026 | Linked by https://ir.ascentco.com/company-information/presentations",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:20.993063+00:00",
+        "extracted_characters": 19315
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_9028d2872601554cfb886eaa771cd0b8/ascentco/db/2552/24150/pdf/ACNT+IR_iAccess+Alpha+Virtual+Best+Ideas+Winter+Investment+Conference+2025_Final.pdf",
+        "notes": "ACNT Investor Presentation - December 2025 | Linked by https://ir.ascentco.com/company-information/presentations",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:25.153821+00:00",
+        "extracted_characters": 17984
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_9028d2872601554cfb886eaa771cd0b8/ascentco/db/2552/24147/pdf/ACNT+IR_16th+Annual+MIDWEST+IDEAS+Conference.pdf",
+        "notes": "ACNT Investor Presentation - September 2025 | Linked by https://ir.ascentco.com/company-information/presentations",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:29.695033+00:00",
+        "extracted_characters": 18738
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_9028d2872601554cfb886eaa771cd0b8/ascentco/db/2552/24138/pdf/ACNT+-+Planet+Microcap+Presentation+4-22-25.pdf",
+        "notes": "ACNT Investor Presentation \u2013 April 2025 | Linked by https://ir.ascentco.com/company-information/presentations",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:31.306969+00:00",
+        "extracted_characters": 15956
+      },
+      {
+        "kind": "rss",
+        "url": "https://ir.ascentco.com/company-information/presentations/rss",
+        "notes": "rss_feed RSS | Linked by https://ir.ascentco.com/company-information/presentations",
+        "auto_discovered": true,
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:25:32.465576+00:00",
+        "items": 9
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_9028d2872601554cfb886eaa771cd0b8/ascentco/news/2026-05-06_Ascent_Industries_Co_Completes_Acquisition_of_278.pdf",
+        "notes": "PDF: Ascent Industries Co. Completes Acquisition of Midwest Graphic Sales Download as PDF | Linked by https://ir.ascentco.com/news-events/press-releases/detail/278/ascent-industries-co-completes-acquisition-of-midwest",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:32.710734+00:00",
+        "extracted_characters": 4213
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.ascentco.com/news-events/",
+        "notes": "News & Events | Linked by https://ir.ascentco.com/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:42.443958+00:00",
+        "extracted_characters": 852
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.ascentco.com",
+        "notes": "Investor Info | Linked by https://ir.ascentco.com/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:42.592492+00:00",
+        "extracted_characters": 2392
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.ascentco.com/news-events/press-releases/detail/278/ascent-industries-co-completes-acquisition-of-midwest",
+        "notes": "View Press Release | Linked by https://ir.ascentco.com/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:42.707483+00:00",
+        "extracted_characters": 4472
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.ascentco.com/news-events",
+        "notes": "Overview | Linked by https://ir.ascentco.com/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:42.843297+00:00",
+        "extracted_characters": 852
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.ascentco.com/sec-filings/all-sec-filings/content/0000095953-26-000109/0000095953-26-000109.pdf",
+        "notes": "10-Q PDF | Linked by https://ir.ascentco.com/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:43.436591+00:00",
+        "extracted_characters": 111581
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.ascentco.com/sec-filings/all-sec-filings/content/0000095953-26-000040/0000095953-26-000040.pdf",
+        "notes": "View 10-K | Linked by https://ir.ascentco.com/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:46.439162+00:00",
+        "extracted_characters": 252718
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_9028d2872601554cfb886eaa771cd0b8/ascentco/db/2552/24161/pdf/Acquisition+of+Midwest+Graphics+%26+Sigma+Coatings+-+Supplement+Slides.pdf",
+        "notes": "Acquisition of Midwest Graphics & Sigma Coatings - Supplement Slides | Linked by https://ir.ascentco.com/company-information/presentations",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:52.277506+00:00",
+        "extracted_characters": 2213
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_9028d2872601554cfb886eaa771cd0b8/ascentco/db/2552/24129/pdf/PR+Supplement+Draft_FINAL.pdf",
+        "notes": "Sale of Bristol Metals \u2013 Supplement Slides | Linked by https://ir.ascentco.com/company-information/presentations",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:53.052818+00:00",
+        "extracted_characters": 934
+      }
+    ]
+  },
+  {
+    "ticker": "AMRZ",
+    "name": "Amrize",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": 2035989,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://investors.amrize.com/financial-info/quarterly-results",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:42.024406+00:00",
+        "extracted_characters": 941
+      },
+      {
+        "kind": "rss",
+        "url": "https://investors.amrize.com/news/rss",
+        "notes": "Feed linked by official issuer page; no automatic inference of independent corroboration.",
+        "check": "feed parsed",
+        "items": 10,
+        "checked_at": "2026-10-21T18:25:13.663278+00:00"
+      },
+      {
+        "kind": "rss",
+        "url": "https://investors.amrize.com/rss-news-feed",
+        "notes": "Feed linked by official issuer page; no automatic inference of independent corroboration.",
+        "check": "feed parsed",
+        "items": 10,
+        "checked_at": "2026-10-21T18:25:13.903144+00:00"
+      },
+      {
+        "kind": "document",
+        "url": "https://investors.amrize.com/_assets/_4b0f38241574c0546a7b068a0190ffb8/amrize/news/2026-08-06_Amrize_Reports_Second_Quarter_2026_136.pdf",
+        "notes": "Document link discovered on official IR index https://investors.amrize.com/financial-info/quarterly-results. Not yet downloaded; date unknown until verified.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:14.065130+00:00",
+        "extracted_characters": 45738
+      },
+      {
+        "kind": "document",
+        "url": "https://investors.amrize.com/_assets/_4b0f38241574c0546a7b068a0190ffb8/amrize/db/938/9652/webcast_transcript/Amrize+Q2+2026+Earnings+Conference+Call+Transcript+%281%29.pdf",
+        "notes": "Document link discovered on official IR index https://investors.amrize.com/financial-info/quarterly-results. Not yet downloaded; date unknown until verified.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:15.462132+00:00",
+        "extracted_characters": 68836
+      },
+      {
+        "kind": "index",
+        "url": "https://investors.amrize.com/events/past",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:42.211246+00:00",
+        "extracted_characters": 661
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22Amrize%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:25:16.762243+00:00",
+        "items": 100
+      },
+      {
+        "kind": "fred",
+        "url": "HOUST",
+        "relation": "macro",
+        "perspective": "official economic data",
+        "notes": "US housing starts; construction demand context.",
+        "check": "fetch failed",
+        "checked_at": "2026-10-21T18:30:42.976604+00:00",
+        "error": "Not an economic CSV"
+      },
+      {
+        "kind": "transcript",
+        "url": "https://investors.amrize.com/_assets/_4b0f38241574c0546a7b068a0190ffb8/amrize/db/938/9652/webcast_transcript/Amrize+Q2+2026+Earnings+Conference+Call+Transcript+%281%29.pdf",
+        "notes": "Transcript | Linked by https://investors.amrize.com/financial-info/quarterly-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:17.045341+00:00",
+        "extracted_characters": 68836
+      },
+      {
+        "kind": "document",
+        "url": "https://investors.amrize.com/_assets/_4b0f38241574c0546a7b068a0190ffb8/amrize/db/938/9652/presentation/Amrize+Q2+2026+Earnings+Presentation.pdf",
+        "notes": "Presentation PDF | Linked by https://investors.amrize.com/financial-info/quarterly-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:18.511131+00:00",
+        "extracted_characters": 31863
+      },
+      {
+        "kind": "document",
+        "url": "https://investors.amrize.com/sec-filings/content/0002035989-26-000067/0002035989-26-000067.pdf",
+        "notes": "PDF | Linked by https://investors.amrize.com/financial-info/quarterly-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:19.257187+00:00",
+        "extracted_characters": 175518
+      },
+      {
+        "kind": "document",
+        "url": "https://investors.amrize.com/_assets/_4b0f38241574c0546a7b068a0190ffb8/amrize/db/939/9655/file/Revision+of+Prior+Period+Financial+Statements.pdf",
+        "notes": "Revision of Prior Period Financial Statements PDF | Linked by https://investors.amrize.com/financial-info/quarterly-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:21.886014+00:00",
+        "extracted_characters": 21606
+      },
+      {
+        "kind": "document",
+        "url": "https://investors.amrize.com/_assets/_4b0f38241574c0546a7b068a0190ffb8/amrize/db/938/9610/earnings_release/Amrize+Q1+2026+Press+Release.pdf",
+        "notes": "PDF | Linked by https://investors.amrize.com/financial-info/quarterly-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:22.671284+00:00",
+        "extracted_characters": 34325
+      },
+      {
+        "kind": "transcript",
+        "url": "https://investors.amrize.com/_assets/_4b0f38241574c0546a7b068a0190ffb8/amrize/db/938/9610/webcast_transcript/Amrize+Q1+2026+Earnings+Call+Transcript.pdf",
+        "notes": "Transcript | Linked by https://investors.amrize.com/financial-info/quarterly-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:23.623669+00:00",
+        "extracted_characters": 59561
+      },
+      {
+        "kind": "document",
+        "url": "https://investors.amrize.com/_assets/_4b0f38241574c0546a7b068a0190ffb8/amrize/db/938/9610/presentation/Amrize+Q1+2026+Earnings+Presentation.pdf",
+        "notes": "Presentation PDF | Linked by https://investors.amrize.com/financial-info/quarterly-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:25.632825+00:00",
+        "extracted_characters": 22973
+      },
+      {
+        "kind": "document",
+        "url": "https://investors.amrize.com/sec-filings/content/0002035989-26-000057/0002035989-26-000057.pdf",
+        "notes": "PDF | Linked by https://investors.amrize.com/financial-info/quarterly-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:26.918140+00:00",
+        "extracted_characters": 133545
+      },
+      {
+        "kind": "document",
+        "url": "https://investors.amrize.com/_assets/_4b0f38241574c0546a7b068a0190ffb8/amrize/db/938/9565/earnings_release/Amrize+Q4+and+FY+2025+Press+Release_Final.pdf",
+        "notes": "PDF | Linked by https://investors.amrize.com/financial-info/quarterly-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:29.823900+00:00",
+        "extracted_characters": 38875
+      },
+      {
+        "kind": "transcript",
+        "url": "https://investors.amrize.com/_assets/_4b0f38241574c0546a7b068a0190ffb8/amrize/db/938/9565/webcast_transcript/Amrize+Q4+and+FY+2025+Earnings+Call+Transcript.pdf",
+        "notes": "Transcript | Linked by https://investors.amrize.com/financial-info/quarterly-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:31.010851+00:00",
+        "extracted_characters": 62878
+      },
+      {
+        "kind": "document",
+        "url": "https://investors.amrize.com/_assets/_4b0f38241574c0546a7b068a0190ffb8/amrize/db/938/9565/presentation/Amrize+Q4+and+FY+2025+Earnings+Presentation_Final.pdf",
+        "notes": "Presentation PDF | Linked by https://investors.amrize.com/financial-info/quarterly-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:32.855527+00:00",
+        "extracted_characters": 30984
+      },
+      {
+        "kind": "document",
+        "url": "https://investors.amrize.com/sec-filings/content/0002035989-26-000017/0002035989-26-000017.pdf",
+        "notes": "PDF | Linked by https://investors.amrize.com/financial-info/quarterly-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:33.812360+00:00",
+        "extracted_characters": 505654
+      },
+      {
+        "kind": "index",
+        "url": "https://investors.amrize.com/",
+        "notes": "Investors | Linked by https://investors.amrize.com/financial-info/quarterly-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:42.388630+00:00",
+        "extracted_characters": 1532
+      },
+      {
+        "kind": "index",
+        "url": "https://investors.amrize.com/news",
+        "notes": "News | Linked by https://investors.amrize.com/financial-info/quarterly-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:42.536671+00:00",
+        "extracted_characters": 897
+      },
+      {
+        "kind": "index",
+        "url": "https://investors.amrize.com/financial-info",
+        "notes": "Financial Info | Linked by https://investors.amrize.com/financial-info/quarterly-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:42.751708+00:00",
+        "extracted_characters": 941
+      },
+      {
+        "kind": "index",
+        "url": "https://investors.amrize.com/financial-info/annual-reports",
+        "notes": "Annual Reports | Linked by https://investors.amrize.com/financial-info/quarterly-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:42.894471+00:00",
+        "extracted_characters": 390
+      },
+      {
+        "kind": "rss",
+        "url": "https://investors.amrize.com/financial-info/annual-reports/rss",
+        "notes": "rss_feed Filing RSS | Linked by https://investors.amrize.com/financial-info/annual-reports",
+        "auto_discovered": true,
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:30:43.080035+00:00",
+        "items": 2
+      }
+    ]
+  },
+  {
+    "ticker": "CCLD",
+    "name": "CareCloud",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": 1582982,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://ir.carecloud.com/",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:44.624091+00:00",
+        "extracted_characters": 1413
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.carecloud.com/wp-content/uploads/2026/08/CareCloud_Q2_2026_Earnings_Presentation.pdf",
+        "notes": "Document link discovered on official IR index https://ir.carecloud.com/. Not yet downloaded; date unknown until verified.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:33.101343+00:00",
+        "extracted_characters": 19737
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.carecloud.com/wp-content/uploads/2025/04/CareCloud-Q4-2024-Investor-Presentation-4.2.2025.pdf",
+        "notes": "Document link discovered on official IR index https://ir.carecloud.com/. Not yet downloaded; date unknown until verified.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:34.958176+00:00",
+        "extracted_characters": 15845
+      },
+      {
+        "kind": "index",
+        "url": "https://carecloud.com/press-releases/",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:45.020875+00:00",
+        "extracted_characters": 1519
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.carecloud.com/financial-info/",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:46.294350+00:00",
+        "extracted_characters": 1103
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22CareCloud%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:25:36.326659+00:00",
+        "items": 100
+      },
+      {
+        "kind": "rss",
+        "url": "https://ir.carecloud.com/feed/",
+        "notes": "https://ir.carecloud.com/feed/ | Linked by https://ir.carecloud.com/",
+        "auto_discovered": true,
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:25:36.705309+00:00",
+        "items": 0
+      },
+      {
+        "kind": "rss",
+        "url": "https://ir.carecloud.com/comments/feed/",
+        "notes": "https://ir.carecloud.com/comments/feed/ | Linked by https://ir.carecloud.com/",
+        "auto_discovered": true,
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:25:37.087778+00:00",
+        "items": 0
+      },
+      {
+        "kind": "rss",
+        "url": "https://carecloud.com/feed/",
+        "notes": "https://carecloud.com/feed/ | Linked by https://carecloud.com/press-releases/",
+        "auto_discovered": true,
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:25:37.334270+00:00",
+        "items": 0
+      },
+      {
+        "kind": "rss",
+        "url": "https://carecloud.com/comments/feed/",
+        "notes": "https://carecloud.com/comments/feed/ | Linked by https://carecloud.com/press-releases/",
+        "auto_discovered": true,
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:25:37.550677+00:00",
+        "items": 0
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.carecloud.com/wp-content/uploads/2026/08/CareCloud-Q22026-ER.pdf",
+        "notes": "Earnings Release | Linked by https://ir.carecloud.com/financial-info/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:38.362795+00:00",
+        "extracted_characters": 33521
+      },
+      {
+        "kind": "transcript",
+        "url": "https://ir.carecloud.com/wp-content/uploads/2026/09/final-080626-CareCloud-Q2-2026-results-13761329-v2.pdf",
+        "notes": "Transcript | Linked by https://ir.carecloud.com/financial-info/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:40.129033+00:00",
+        "extracted_characters": 42569
+      },
+      {
+        "kind": "transcript",
+        "url": "https://ir.carecloud.com/wp-content/uploads/2025/05/final-050625-CareCloud-Inc.-Q1-2025-Earnings-Call-13753440-SS.pdf",
+        "notes": "Transcript | Linked by https://ir.carecloud.com/financial-info/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:41.358572+00:00",
+        "extracted_characters": 45247
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.carecloud.com/wp-content/uploads/2025/05/CareCloud-Q1-2025-Earnings-Presentation-DraftV10.pdf",
+        "notes": "PDF | Linked by https://ir.carecloud.com/financial-info/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:43.285110+00:00",
+        "extracted_characters": 12942
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.carecloud.com/wp-content/uploads/2025/11/Earnings-Release-Q3-2025.pdf",
+        "notes": "Earnings Release | Linked by https://ir.carecloud.com/financial-info/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:44.513617+00:00",
+        "extracted_characters": 27671
+      },
+      {
+        "kind": "transcript",
+        "url": "https://ir.carecloud.com/wp-content/uploads/2025/12/final-110625-CareCloud-Inc-Q3-2025-Results-Call-13756158-S.pdf",
+        "notes": "Transcript | Linked by https://ir.carecloud.com/financial-info/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:45.589734+00:00",
+        "extracted_characters": 38959
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.carecloud.com/wp-content/uploads/2025/11/CareCloud-Q3-2025-Earnings-Presentation-v1105-v6-1.pdf",
+        "notes": "PDF | Linked by https://ir.carecloud.com/financial-info/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:47.063484+00:00",
+        "extracted_characters": 13530
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.carecloud.com/wp-content/uploads/2026/05/CareCloud-Q12026-Earnings-Release.pdf",
+        "notes": "PDF | Linked by https://ir.carecloud.com/financial-info/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:48.215537+00:00",
+        "extracted_characters": 31923
+      },
+      {
+        "kind": "transcript",
+        "url": "https://ir.carecloud.com/wp-content/uploads/2026/06/Final-050726-CareCloud-Inc-Q1-2026-Results-16667.pdf",
+        "notes": "Transcript | Linked by https://ir.carecloud.com/financial-info/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:49.545071+00:00",
+        "extracted_characters": 48221
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.carecloud.com/wp-content/uploads/2026/05/CareCloud_Q1_2026_Earnings-Presentation.pdf",
+        "notes": "PDF | Linked by https://ir.carecloud.com/financial-info/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:50.797531+00:00",
+        "extracted_characters": 15544
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.carecloud.com/wp-content/uploads/2026/03/Form10-K.pdf",
+        "notes": "Annual Report | Linked by https://ir.carecloud.com/annual-meeting-of-shareholders/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:53.043314+00:00",
+        "extracted_characters": 473545
+      },
+      {
+        "kind": "transcript",
+        "url": "https://ir.carecloud.com/wp-content/uploads/2026/08/Final-050726-CareCloud-Inc-Q1-2026-Results-16667-1.pdf",
+        "notes": "Transcript | Linked by https://ir.carecloud.com/financial-results/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:03.097953+00:00",
+        "extracted_characters": 48221
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.carecloud.com/press-releases/",
+        "notes": "Newsroom | Linked by https://ir.carecloud.com/",
+        "auto_discovered": true,
+        "check": "thin page / coverage gap",
+        "checked_at": "2026-10-21T18:30:48.146017+00:00",
+        "extracted_characters": 256
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.carecloud.com/news-events/press-releases",
+        "notes": "Newsroom | Linked by https://ir.carecloud.com/",
+        "auto_discovered": true,
+        "check": "thin page / coverage gap",
+        "checked_at": "2026-10-21T18:30:50.409846+00:00",
+        "extracted_characters": 256
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.carecloud.com/annual-meeting-of-shareholders/",
+        "notes": "View Event | Linked by https://ir.carecloud.com/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:51.915486+00:00",
+        "extracted_characters": 483
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.carecloud.com/financial-results/",
+        "notes": "View All Presentations | Linked by https://ir.carecloud.com/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:53.443552+00:00",
+        "extracted_characters": 6994
+      }
+    ]
+  },
+  {
+    "ticker": "MRAI",
+    "name": "Marpai",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": 1844392,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://ir.marpaihealth.com/",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:44.457121+00:00",
+        "extracted_characters": 5445
+      },
+      {
+        "kind": "rss",
+        "url": "https://ir.marpaihealth.com/press-releases?pagetemplate=rss",
+        "notes": "Feed linked by official issuer page; no automatic inference of independent corroboration.",
+        "check": "feed parsed",
+        "items": 5,
+        "checked_at": "2026-10-21T18:25:39.411188+00:00"
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.marpaihealth.com/image/Marpai_Domestic_Subsequent_8-2025.pdf",
+        "notes": "Document link discovered on official IR index https://ir.marpaihealth.com/. Not yet downloaded; date unknown until verified.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:40.017419+00:00",
+        "extracted_characters": 449
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.marpaihealth.com/presentations",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:44.878873+00:00",
+        "extracted_characters": 1927
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.marpaihealth.com/press-releases?l=25",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:45.369526+00:00",
+        "extracted_characters": 4041
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22Marpai%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:25:40.842560+00:00",
+        "items": 42
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.marpaihealth.com/image/morganhealthsmb2026report.pdf",
+        "notes": "Morgan Health: Small Business Health Insurance 2026 Report | Linked by https://ir.marpaihealth.com/presentations",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:41.894950+00:00",
+        "extracted_characters": 9280
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.marpaihealth.com/image/Marpai+Spring+2025+Investor+Presentation+-+Planet+MicroCap+Las+Vegas.pdf",
+        "notes": "Marpai Spring 2025 Investor Presentation \u2013 Planet MicroCap Las Vegas | Linked by https://ir.marpaihealth.com/presentations",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:42.989196+00:00",
+        "extracted_characters": 11543
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.marpaihealth.com/image/20250317+-+Atrium+-+MRAI+-+Spotlight.pdf",
+        "notes": "MS Microcaps Spring 2025 Investor Conference: Marpai Spotlight Report | Linked by https://ir.marpaihealth.com/presentations",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:44.092843+00:00",
+        "extracted_characters": 10298
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.marpaihealth.com/image/Maxim+2024+HCIT+Marpai+Investor+Deck+-+January+2024+-+pdf+format.pdf",
+        "notes": "Marpai Investor Presentation - 2024 Maxim HCIT Conference | Linked by https://ir.marpaihealth.com/presentations",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:45.164635+00:00",
+        "extracted_characters": 7981
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.marpaihealth.com/download/Marpai+Investor+Deck+-+November+2023-Webcast.pdf",
+        "notes": "Investor Webcast Presentation | Linked by https://ir.marpaihealth.com/presentations",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:46.342280+00:00",
+        "extracted_characters": 9908
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.marpaihealth.com/press-releases",
+        "notes": "All News View all news releases | Linked by https://ir.marpaihealth.com/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:45.748325+00:00",
+        "extracted_characters": 2712
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.marpaihealth.com/alerts",
+        "notes": "Investor Alerts | Linked by https://ir.marpaihealth.com/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:45.901791+00:00",
+        "extracted_characters": 753
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.marpaihealth.com/sec-filings?cat=1",
+        "notes": "Anual Reports | Linked by https://ir.marpaihealth.com/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:46.063654+00:00",
+        "extracted_characters": 1674
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.marpaihealth.com/quarterly-results",
+        "notes": "View All Results View all Quarterly Results | Linked by https://ir.marpaihealth.com/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:46.230260+00:00",
+        "extracted_characters": 1021
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.marpaihealth.com/image/BS_HCLS_Sector_Brief_Payer_Services_Q3_2025_FINAL.pdf",
+        "notes": "Harris Williams Sector Brief: Payer Services Q3 2025 | Linked by https://ir.marpaihealth.com/presentations",
+        "auto_discovered": true,
+        "check": "fetch failed",
+        "checked_at": "2026-10-21T18:30:47.918757+00:00",
+        "error": "cryptography>=3.1 is required for AES algorithm"
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.marpaihealth.com/image/HPC+-+Employee+Benefits++Third+Party+Administrators+-+Market+Insights+-+Winter+2026.pdf",
+        "notes": "Hyde Park Capital: Employee Benefits Third Party Administrators \u2013 Market Insights \u2013 Winter 2026 | Linked by https://ir.marpaihealth.com/presentations",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:49.077433+00:00",
+        "extracted_characters": 19114
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.marpaihealth.com/image/HPC-Employee-Benefits-Third-Party-Administrators-Market-Insights-Fall-2024.pdf",
+        "notes": "Hyde Park Capital: Employee Benefits & Third Party Administrators Market Insights Fall 2024 | Linked by https://ir.marpaihealth.com/presentations",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:50.907240+00:00",
+        "extracted_characters": 15870
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.marpaihealth.com/image/Houlihan+Lokey_Employer-Sponsored+Healthcare_Market+Update+%28Q4+%2724%29.pdf",
+        "notes": "Houlihan Lokey: Employer-Sponsored Healthcare Fall 2024 Update | Linked by https://ir.marpaihealth.com/presentations",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:52.494156+00:00",
+        "extracted_characters": 45017
+      }
+    ]
+  },
+  {
+    "ticker": "IVFH",
+    "name": "Innovative Food Holdings",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": 312257,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://investors.ivfh.com/",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "fetch failed",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "kind": "index",
+        "url": "https://investors.ivfh.com/news-releases",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "fetch failed",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22Innovative%20Food%20Holdings%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:25:40.729143+00:00",
+        "items": 27
+      },
+      {
+        "kind": "fred",
+        "url": "RSAFS",
+        "relation": "macro",
+        "perspective": "official economic data",
+        "notes": "US retail and food services sales, millions USD; broad consumer context.",
+        "check": "fetch failed",
+        "checked_at": "2026-10-21T18:30:46.532395+00:00",
+        "error": "Not an economic CSV"
+      }
+    ]
+  },
+  {
+    "ticker": "DG.PA",
+    "name": "VINCI",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": null,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://www.vinci.com/en/finance/investors/history-results",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:47.438823+00:00",
+        "extracted_characters": 9016
+      },
+      {
+        "kind": "document",
+        "url": "https://www.vinci.com/sites/default/files/medias/communiques/file/2026-07/CP%20VINCI%20H1%202026%20EN.pdf",
+        "notes": "Document link discovered on official IR index https://www.vinci.com/en/finance/investors/history-results. Not yet downloaded; date unknown until verified.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:47.161924+00:00",
+        "extracted_characters": 56402
+      },
+      {
+        "kind": "document",
+        "url": "https://www.vinci.com/sites/default/files/medias/document/file/2026/07/2026-vinci-h1-presentation.pdf",
+        "notes": "Document link discovered on official IR index https://www.vinci.com/en/finance/investors/history-results. Not yet downloaded; date unknown until verified.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:50.230693+00:00",
+        "extracted_characters": 52353
+      },
+      {
+        "kind": "index",
+        "url": "https://www.vinci.com/en/newsroom",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:48.193427+00:00",
+        "extracted_characters": 1896
+      },
+      {
+        "kind": "index",
+        "url": "https://www.vinci.com/en/finance/investors",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:48.920671+00:00",
+        "extracted_characters": 731
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22VINCI%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:25:52.874157+00:00",
+        "items": 100
+      },
+      {
+        "kind": "document",
+        "url": "https://www.vinci.com/publi/vinci/vinci-half-year-financial-report-2026.pdf",
+        "notes": "Report | Linked by https://www.vinci.com/en/finance/investors/history-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:03.025734+00:00",
+        "extracted_characters": 243624
+      },
+      {
+        "kind": "document",
+        "url": "https://www.vinci.com/sites/default/files/medias/file/2026/07/2026-vinci_consolidated_interim_financial_statements.pdf",
+        "notes": "Financial statements | Linked by https://www.vinci.com/en/finance/investors/history-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:10.403822+00:00",
+        "extracted_characters": 9644
+      },
+      {
+        "kind": "document",
+        "url": "https://www.vinci.com/sites/default/files/medias/communiques/file/2026-04/first-quarter-2026-stable-revenue-increase-in-order-intake.pdf",
+        "notes": "Press release | Linked by https://www.vinci.com/en/finance/investors/history-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:11.845777+00:00",
+        "extracted_characters": 30775
+      },
+      {
+        "kind": "document",
+        "url": "https://www.vinci.com/sites/default/files/medias/document/file/2026/05/vinci-first-quarter-2026-highlights.pdf",
+        "notes": "Presentation (English) | Linked by https://www.vinci.com/en/finance/investors/history-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:15.736143+00:00",
+        "extracted_characters": 56962
+      },
+      {
+        "kind": "document",
+        "url": "https://www.vinci.com/sites/default/files/medias/communiques/file/2026-02/press-release-vinci-full-year-2025.pdf",
+        "notes": "Press release | Linked by https://www.vinci.com/en/finance/investors/history-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:21.705530+00:00",
+        "extracted_characters": 57522
+      },
+      {
+        "kind": "document",
+        "url": "https://www.vinci.com/sites/default/files/medias/document/file/2026/02/Presentation%20VINCI%20-%20FY%202025.pdf",
+        "notes": "Presentation (English) | Linked by https://www.vinci.com/en/finance/investors/history-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:26.355466+00:00",
+        "extracted_characters": 60622
+      },
+      {
+        "kind": "document",
+        "url": "https://www.vinci.com/publi/vinci/2025-vinci-consolidated-financial-statements.pdf",
+        "notes": "Financial statements | Linked by https://www.vinci.com/en/finance/investors/history-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:30.315625+00:00",
+        "extracted_characters": 8749
+      },
+      {
+        "kind": "document",
+        "url": "https://www.vinci.com/sites/default/files/medias/communiques/file/2025-10/vinci-quaterly-information-30092025-en.pdf",
+        "notes": "Press release | Linked by https://www.vinci.com/en/finance/investors/history-results",
+        "auto_discovered": true,
+        "check": "thin page / coverage gap",
+        "checked_at": "2026-10-21T18:30:53.217992+00:00",
+        "extracted_characters": 169
+      },
+      {
+        "kind": "document",
+        "url": "https://www.vinci.com/sites/default/files/medias/document/file/2025/10/presentation-vinci-first-nine-months-2025-highlights.pdf",
+        "notes": "Presentation (English) | Linked by https://www.vinci.com/en/finance/investors/history-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:34.820586+00:00",
+        "extracted_characters": 589
+      },
+      {
+        "kind": "document",
+        "url": "https://www.vinci.com/sites/default/files/medias/communiques/file/2025-07/vinci-2025-first-half-results.pdf",
+        "notes": "Press release | Linked by https://www.vinci.com/en/finance/investors/history-results",
+        "auto_discovered": true,
+        "check": "thin page / coverage gap",
+        "checked_at": "2026-10-21T18:30:54.626495+00:00",
+        "extracted_characters": 226
+      },
+      {
+        "kind": "document",
+        "url": "https://www.vinci.com/sites/default/files/medias/document/file/2025/07/2025-first-half-results-presentation_3.pdf",
+        "notes": "Presentation (English) | Linked by https://www.vinci.com/en/finance/investors/history-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:56.737239+00:00",
+        "extracted_characters": 575
+      },
+      {
+        "kind": "document",
+        "url": "https://www.vinci.com/publi/vinci/vinci-half-year-financial-report-at-30-june-2025.pdf",
+        "notes": "Report | Linked by https://www.vinci.com/en/finance/investors/history-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:49.999750+00:00",
+        "extracted_characters": 232000
+      },
+      {
+        "kind": "index",
+        "url": "https://www.vinci.com/en/newsroom?f%5B0%5D=newsroom_content_type%3Aactu",
+        "notes": "News update | Linked by https://www.vinci.com/en/finance/investors/history-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:49.830824+00:00",
+        "extracted_characters": 1536
+      },
+      {
+        "kind": "index",
+        "url": "https://www.vinci.com/en/newsroom/media-library",
+        "notes": "Media library | Linked by https://www.vinci.com/en/finance/investors/history-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:50.637929+00:00",
+        "extracted_characters": 1303
+      },
+      {
+        "kind": "index",
+        "url": "https://www.vinci.com/en/newsroom/dossiers",
+        "notes": "Dossiers | Linked by https://www.vinci.com/en/finance/investors/history-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:51.414393+00:00",
+        "extracted_characters": 2572
+      },
+      {
+        "kind": "index",
+        "url": "https://www.vinci.com/en/newsroom/press-releases/vinci-wins-contract-data-center-iberian-peninsula",
+        "notes": "Read the press release Read the press release | Linked by https://www.vinci.com/en/finance/investors/history-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:52.063914+00:00",
+        "extracted_characters": 2571
+      }
+    ]
+  },
+  {
+    "ticker": "UAN",
+    "name": "CVR Partners",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": 1425292,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://investors.cvrpartners.com/",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:53.599971+00:00",
+        "extracted_characters": 1300
+      },
+      {
+        "kind": "document",
+        "url": "https://s206.q4cdn.com/964924026/files/doc_financials/2026/q2/UAN-Q2-2026-Earnings-Release-NYSE.pdf",
+        "notes": "Document link discovered on official IR index https://investors.cvrpartners.com/. Not yet downloaded; date unknown until verified.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:25:50.855912+00:00",
+        "extracted_characters": 21312
+      },
+      {
+        "kind": "document",
+        "url": "https://s206.q4cdn.com/964924026/files/doc_financials/2026/q2/7097e201-f05f-458e-9dc1-c6f4fb15f727.pdf",
+        "notes": "Document link discovered on official IR index https://investors.cvrpartners.com/. Not yet downloaded; date unknown until verified.",
+        "check": "fetch failed",
+        "checked_at": "2026-10-21T18:30:58.360480+00:00",
+        "error": "Encrypted PDF requires manual review"
+      },
+      {
+        "kind": "index",
+        "url": "https://investors.cvrpartners.com/events-and-presentations/default.aspx",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "thin page / coverage gap",
+        "checked_at": "2026-10-21T18:30:53.792679+00:00",
+        "extracted_characters": 265
+      },
+      {
+        "kind": "index",
+        "url": "https://investors.cvrpartners.com/news/default.aspx",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "thin page / coverage gap",
+        "checked_at": "2026-10-21T18:30:54.013965+00:00",
+        "extracted_characters": 99
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22CVR%20Partners%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:25:52.624877+00:00",
+        "items": 100
+      },
+      {
+        "kind": "fred",
+        "url": "DHHNGSP",
+        "relation": "macro",
+        "perspective": "official economic data",
+        "notes": "Henry Hub natural gas, USD/MMBtu; input-cost context, not plant-specific realized gas cost.",
+        "check": "fetch failed",
+        "checked_at": "2026-10-21T18:30:58.468238+00:00",
+        "error": "Not an economic CSV"
+      },
+      {
+        "kind": "index",
+        "url": "https://investors.cvrpartners.com/financials/quarterly-results/default.aspx",
+        "notes": "Quarterly Results | Linked by https://investors.cvrpartners.com/",
+        "auto_discovered": true,
+        "check": "thin page / coverage gap",
+        "checked_at": "2026-10-21T18:30:54.218373+00:00",
+        "extracted_characters": 83
+      },
+      {
+        "kind": "index",
+        "url": "https://investors.cvrpartners.com/financials/annual-reports/default.aspx",
+        "notes": "Annual Reports | Linked by https://investors.cvrpartners.com/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:56.380013+00:00",
+        "extracted_characters": 1039
+      },
+      {
+        "kind": "index",
+        "url": "https://investors.cvrpartners.com/financials/sec-filings/default.aspx",
+        "notes": "SEC Filings opens in new window | Linked by https://investors.cvrpartners.com/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:57.095442+00:00",
+        "extracted_characters": 300
+      },
+      {
+        "kind": "index",
+        "url": "https://investors.cvrpartners.com/resources/investor-email-alerts/default.aspx",
+        "notes": "Investor Email Alerts | Linked by https://investors.cvrpartners.com/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:58.108999+00:00",
+        "extracted_characters": 1689
+      },
+      {
+        "kind": "document",
+        "url": "https://s206.q4cdn.com/964924026/files/doc_financials/2025/ar/2967e24c-fe4a-438d-be54-7a7126784483.pdf",
+        "notes": "2025 Annual Report on Form 10-K of 2025 Annual Report, PDF file, opens in new window 2025 Annual Report on Form 10-K of 2025 Annual Report, PDF file, (opens in new window) | Linked by https://investors.cvrpartners.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "fetch failed",
+        "checked_at": "2026-10-21T18:30:58.714669+00:00",
+        "error": "Encrypted PDF requires manual review"
+      },
+      {
+        "kind": "document",
+        "url": "https://s206.q4cdn.com/964924026/files/doc_financials/2024/ar/UAN-2024-Form-10-K.pdf",
+        "notes": "2024 Annual Report on Form 10-K of 2024 Annual Report, PDF file, opens in new window 2024 Annual Report on Form 10-K of 2024 Annual Report, PDF file, (opens in new window) | Linked by https://investors.cvrpartners.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:58.940759+00:00",
+        "extracted_characters": 536503
+      },
+      {
+        "kind": "document",
+        "url": "https://s206.q4cdn.com/964924026/files/doc_financials/2025/ar/2025-UAN-Special-Proxy-FINAL.pdf",
+        "notes": "2025 Proxy Statement of 2024 Annual Report, PDF file, opens in new window 2025 Proxy Statement of 2024 Annual Report, PDF file, (opens in new window) | Linked by https://investors.cvrpartners.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:08.579879+00:00",
+        "extracted_characters": 128335
+      },
+      {
+        "kind": "document",
+        "url": "https://s206.q4cdn.com/964924026/files/doc_financials/2024/ar/2025-UAN-Notice-Access-FINAL.pdf",
+        "notes": "2025 Notice & Access Card of 2024 Annual Report, PDF file, opens in new window 2025 Notice & Access Card of 2024 Annual Report, PDF file, (opens in new window) | Linked by https://investors.cvrpartners.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:10.015417+00:00",
+        "extracted_characters": 2264
+      },
+      {
+        "kind": "document",
+        "url": "https://s206.q4cdn.com/964924026/files/doc_financials/2023/ar/UAN-2023-Form-10-K.pdf",
+        "notes": "2023 Annual Report on Form 10-K of 2023 Annual Report, PDF file, opens in new window 2023 Annual Report on Form 10-K of 2023 Annual Report, PDF file, (opens in new window) | Linked by https://investors.cvrpartners.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:10.428018+00:00",
+        "extracted_characters": 425709
+      },
+      {
+        "kind": "document",
+        "url": "https://s206.q4cdn.com/964924026/files/doc_financials/2022/ar/UAN-2022-Annual-Report-on-Form-10-K.pdf",
+        "notes": "2022 Annual Report on Form 10-K of 2022 Annual Report, PDF file, opens in new window 2022 Annual Report on Form 10-K of 2022 Annual Report, PDF file, (opens in new window) | Linked by https://investors.cvrpartners.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:14.906924+00:00",
+        "extracted_characters": 437944
+      },
+      {
+        "kind": "document",
+        "url": "https://s206.q4cdn.com/964924026/files/doc_financials/2021/ar/0001425292-22-000009.pdf",
+        "notes": "2021 Annual Report on Form 10-K of 2021 Annual Report, PDF file, opens in new window 2021 Annual Report on Form 10-K of 2021 Annual Report, PDF file, (opens in new window) | Linked by https://investors.cvrpartners.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:24.698636+00:00",
+        "extracted_characters": 535881
+      },
+      {
+        "kind": "document",
+        "url": "https://s206.q4cdn.com/964924026/files/doc_financials/2020/ar/UAN-2020-Form-10-K-FINAL.pdf",
+        "notes": "2020 Annual Report on Form 10-K of 2020 Annual Report, PDF file, opens in new window 2020 Annual Report on Form 10-K of 2020 Annual Report, PDF file, (opens in new window) | Linked by https://investors.cvrpartners.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:37.487843+00:00",
+        "extracted_characters": 396611
+      },
+      {
+        "kind": "document",
+        "url": "https://s206.q4cdn.com/964924026/files/doc_financials/2019/ar/UAN-2019-Form-10-K-FINAL.pdf",
+        "notes": "2019 Annual Report on Form 10-K of 2019 Annual Report, PDF file, opens in new window 2019 Annual Report on Form 10-K of 2019 Annual Report, PDF file, (opens in new window) | Linked by https://investors.cvrpartners.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:42.968924+00:00",
+        "extracted_characters": 385290
+      }
+    ]
+  },
+  {
+    "ticker": "YB",
+    "name": "Yuanbao",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": 1995520,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://ir.yb-inc.com/",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "fetch failed",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.yb-inc.com/news-releases/news-release-details/yuanbao-inc-announces-second-quarter-2026-unaudited-financial",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "fetch failed",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22Yuanbao%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:25:51.509298+00:00",
+        "items": 100
+      }
+    ]
+  },
+  {
+    "ticker": "DOV.MI",
+    "name": "doValue",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": null,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://dovalue.it/en/investor-relations/financial-reports-and-presentations",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:53.906061+00:00",
+        "extracted_characters": 513
+      },
+      {
+        "kind": "index",
+        "url": "https://dovalue.it/en/investor-relations/results-and-publications",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:54.706652+00:00",
+        "extracted_characters": 8509
+      },
+      {
+        "kind": "index",
+        "url": "https://dovalue.it/en/investor-relations/corporate-presentations",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:55.478985+00:00",
+        "extracted_characters": 1064
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22doValue%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:25:57.496595+00:00",
+        "items": 51
+      },
+      {
+        "kind": "document",
+        "url": "https://dovalue.it/sites/default/files/2026-08/06_2026%20Half-Year%20Financial%20Report.pdf",
+        "notes": "Document | Linked by https://dovalue.it/en/investor-relations/results-and-publications",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:03.596562+00:00",
+        "extracted_characters": 312029
+      },
+      {
+        "kind": "document",
+        "url": "https://dovalue.it/sites/default/files/2026-08/doValue_H1%202026%20Results%20Presentation%20v5_2.pdf",
+        "notes": "Presentation | Linked by https://dovalue.it/en/investor-relations/results-and-publications",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:10.572971+00:00",
+        "extracted_characters": 34173
+      },
+      {
+        "kind": "document",
+        "url": "https://dovalue.it/sites/default/files/2026-08/doValue%20-%20PR%20-%20H1%202026%20%20results%20-%20ENG%20-%20vSent.pdf",
+        "notes": "Press release | Linked by https://dovalue.it/en/investor-relations/results-and-publications",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:12.393764+00:00",
+        "extracted_characters": 32768
+      },
+      {
+        "kind": "document",
+        "url": "https://dovalue.it/sites/default/files/2026-05/doValue_Q1%202026%20Results%20presentation_vSent_1.pdf",
+        "notes": "Presentation | Linked by https://dovalue.it/en/investor-relations/results-and-publications",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:15.105449+00:00",
+        "extracted_characters": 31808
+      },
+      {
+        "kind": "document",
+        "url": "https://dovalue.it/sites/default/files/2026-05/doValue%20-%20PR%20-%20Q1%202026%20%20results%20-%20ENG%20-%20vSent.pdf",
+        "notes": "Press release | Linked by https://dovalue.it/en/investor-relations/results-and-publications",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:17.692255+00:00",
+        "extracted_characters": 28538
+      },
+      {
+        "kind": "document",
+        "url": "https://dovalue.it/sites/default/files/2026-05/03_2026_Interim%20Financial%20Report.pdf",
+        "notes": "Document | Linked by https://dovalue.it/en/investor-relations/results-and-publications",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:21.263371+00:00",
+        "extracted_characters": 99660
+      },
+      {
+        "kind": "document",
+        "url": "https://dovalue.it/sites/default/files/2026-02/doValue_FY%202025%20Results%20presentation_vSent.pdf",
+        "notes": "Presentation | Linked by https://dovalue.it/en/investor-relations/results-and-publications",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:25.487421+00:00",
+        "extracted_characters": 36172
+      },
+      {
+        "kind": "document",
+        "url": "https://dovalue.it/sites/default/files/2026-02/doValue%20-%20PR%20-%20Prelim%20FY%2025%20results%20-%20ENG%20-%20vSent.pdf",
+        "notes": "Press release | Linked by https://dovalue.it/en/investor-relations/results-and-publications",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:27.197262+00:00",
+        "extracted_characters": 33503
+      },
+      {
+        "kind": "document",
+        "url": "https://dovalue.it/sites/default/files/2025-11/9m%202025_Interim%20Financial%20Report.pdf",
+        "notes": "Document | Linked by https://dovalue.it/en/investor-relations/results-and-publications",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:31.084996+00:00",
+        "extracted_characters": 123222
+      },
+      {
+        "kind": "document",
+        "url": "https://dovalue.it/sites/default/files/2025-11/doValue_9M%202025%20Results%20presentation_vSent__0.pdf",
+        "notes": "Presentation | Linked by https://dovalue.it/en/investor-relations/results-and-publications",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:33.734653+00:00",
+        "extracted_characters": 32262
+      },
+      {
+        "kind": "document",
+        "url": "https://dovalue.it/sites/default/files/2025-11/doValue%20-%20PR%20-%209M%2025%20results%20-%20ENG%20-%20vSent.pdf",
+        "notes": "Press release | Linked by https://dovalue.it/en/investor-relations/results-and-publications",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:35.238652+00:00",
+        "extracted_characters": 27925
+      },
+      {
+        "kind": "document",
+        "url": "https://dovalue.it/sites/default/files/2025-08/2025%20Half-Year%20Financial%20Report.pdf",
+        "notes": "Document | Linked by https://dovalue.it/en/investor-relations/results-and-publications",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:39.422216+00:00",
+        "extracted_characters": 278995
+      },
+      {
+        "kind": "index",
+        "url": "https://dovalue.it/it/investor-relations/documenti-finanziari-presentazioni",
+        "notes": "Italian | Linked by https://dovalue.it/en/investor-relations/financial-reports-and-presentations",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:56.023927+00:00",
+        "extracted_characters": 549
+      },
+      {
+        "kind": "index",
+        "url": "https://dovalue.it/en/investor-relations",
+        "notes": "Investor relations | Linked by https://dovalue.it/en/investor-relations/financial-reports-and-presentations",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:56.704243+00:00",
+        "extracted_characters": 1721
+      },
+      {
+        "kind": "index",
+        "url": "https://dovalue.it/en/investor-relations/results-and-releases/financial-press-releases",
+        "notes": "Financial press releases | Linked by https://dovalue.it/en/investor-relations/financial-reports-and-presentations",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:57.422976+00:00",
+        "extracted_characters": 392
+      },
+      {
+        "kind": "index",
+        "url": "https://dovalue.it/en/investor-relations/shareholder-centre",
+        "notes": "Shareholder centre | Linked by https://dovalue.it/en/investor-relations/financial-reports-and-presentations",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:58.179101+00:00",
+        "extracted_characters": 1073
+      }
+    ]
+  },
+  {
+    "ticker": "AENA.MC",
+    "name": "Aena",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": null,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://www.aena.es/en/shareholders-and-investors.html?other=2013",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:18.491789+00:00",
+        "extracted_characters": 3632
+      },
+      {
+        "kind": "index",
+        "url": "https://www.aena.es/en/shareholders-and-investors/financial-and-economical-information/financial-and-operational-publications.html",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:18.753616+00:00",
+        "extracted_characters": 1708
+      },
+      {
+        "kind": "index",
+        "url": "https://www.aena.es/es/estadisticas/inicio.html",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:19.011322+00:00",
+        "extracted_characters": 579
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22Aena%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:25:59.182306+00:00",
+        "items": 100
+      },
+      {
+        "kind": "index",
+        "url": "https://www.aena.es/en/shareholders-and-investors.html",
+        "notes": "Shareholders and investors | Linked by https://www.aena.es/en/shareholders-and-investors.html?other=2013",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:19.541951+00:00",
+        "extracted_characters": 3632
+      },
+      {
+        "kind": "index",
+        "url": "https://www.aena.es/en/shareholders-and-investors/aena-share/quotation.html",
+        "notes": "Quotation | Linked by https://www.aena.es/en/shareholders-and-investors.html?other=2013",
+        "auto_discovered": true,
+        "check": "thin page / coverage gap",
+        "checked_at": "2026-10-21T18:35:19.871982+00:00",
+        "extracted_characters": 274
+      },
+      {
+        "kind": "index",
+        "url": "https://www.aena.es/en/shareholders-and-investors/aena-share/share-capital.html",
+        "notes": "Share capital | Linked by https://www.aena.es/en/shareholders-and-investors.html?other=2013",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:20.211319+00:00",
+        "extracted_characters": 1189
+      },
+      {
+        "kind": "index",
+        "url": "https://www.aena.es/en/shareholders-and-investors/aena-share/holdings-and-treasury-stock.html",
+        "notes": "Significant holdings and own shares | Linked by https://www.aena.es/en/shareholders-and-investors.html?other=2013",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:20.583308+00:00",
+        "extracted_characters": 1042
+      },
+      {
+        "kind": "document",
+        "url": "https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576875308131&ssbinary=true",
+        "notes": "ORI: 21-10-2026 Conference call invitation on the 9M 2026 Results presentation | Linked by https://www.aena.es/en/shareholders-and-investors.html?other=2013",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:20.858243+00:00",
+        "extracted_characters": 911
+      },
+      {
+        "kind": "document",
+        "url": "https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576875131480&ssbinary=true",
+        "notes": "II: 07-10-2026 Rating Aena S.M.E., S.A. Fitch Ratings | Linked by https://www.aena.es/en/shareholders-and-investors.html?other=2013",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:21.328441+00:00",
+        "extracted_characters": 1204
+      },
+      {
+        "kind": "document",
+        "url": "https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576875131611&ssbinary=true",
+        "notes": "ORI: 21-09-2026 DORA III and conference call | Linked by https://www.aena.es/en/shareholders-and-investors.html?other=2013",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:21.632565+00:00",
+        "extracted_characters": 9202
+      },
+      {
+        "kind": "document",
+        "url": "https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576874984875&ssbinary=true",
+        "notes": "ORI: 15-09-2026 Approval by the Council of Ministers of the Third Airport Regulation Document (DORA) | Linked by https://www.aena.es/en/shareholders-and-investors.html?other=2013",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:22.364930+00:00",
+        "extracted_characters": 1128
+      },
+      {
+        "kind": "document",
+        "url": "https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576874954726&ssbinary=true",
+        "notes": "ORI: 08-09-2026 Processing of the bill on the co-management of airports of general interest in the Balearic Islands | Linked by https://www.aena.es/en/shareholders-and-investors.html?other=2013",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:22.702184+00:00",
+        "extracted_characters": 5742
+      },
+      {
+        "kind": "document",
+        "url": "https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576874658341&ssbinary=true",
+        "notes": "H1 2026 Results presentation | Linked by https://www.aena.es/en/shareholders-and-investors.html?other=2013",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:23.144868+00:00",
+        "extracted_characters": 57293
+      },
+      {
+        "kind": "document",
+        "url": "https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576874658222&ssbinary=true",
+        "notes": "Q1 2026 Results presentation and Management report | Linked by https://www.aena.es/en/shareholders-and-investors.html?other=2013",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:24.136146+00:00",
+        "extracted_characters": 162812
+      },
+      {
+        "kind": "document",
+        "url": "https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576873875427&ssbinary=true",
+        "notes": "2025 Results presentation | Linked by https://www.aena.es/en/shareholders-and-investors.html?other=2013",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:26.494044+00:00",
+        "extracted_characters": 60183
+      },
+      {
+        "kind": "document",
+        "url": "https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576874658268&ssbinary=true",
+        "notes": "H1 2026 Consolidated interim financial statements, management report and audit report | Linked by https://www.aena.es/en/shareholders-and-investors/financial-and-economical-information/financial-and-operational-publications.html",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:28.095130+00:00",
+        "extracted_characters": 318746
+      },
+      {
+        "kind": "document",
+        "url": "https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576874658504&ssbinary=true",
+        "notes": "H1 2026 Results presentation | Linked by https://www.aena.es/en/shareholders-and-investors/financial-and-economical-information/financial-and-operational-publications.html",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:33.860636+00:00",
+        "extracted_characters": 57293
+      },
+      {
+        "kind": "document",
+        "url": "https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576873875217&ssbinary=true",
+        "notes": "Q1 2026 Consolidated Interim Management Report | Linked by https://www.aena.es/en/shareholders-and-investors/financial-and-economical-information/financial-and-operational-publications.html",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:35.429931+00:00",
+        "extracted_characters": 114627
+      },
+      {
+        "kind": "document",
+        "url": "https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576873875235&ssbinary=true",
+        "notes": "Q1 2026 Results Presentation | Linked by https://www.aena.es/en/shareholders-and-investors/financial-and-economical-information/financial-and-operational-publications.html",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:35:37.675766+00:00",
+        "extracted_characters": 48185
+      }
+    ]
+  },
+  {
+    "ticker": "7409.T",
+    "name": "AeroEdge",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": null,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://aeroedge.co.jp/ir/",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "fetch failed",
+        "checked_at": "2026-10-21T05:09:50.161469+00:00",
+        "extracted_characters": 643,
+        "error": "HTTP Error 502: Bad Gateway"
+      },
+      {
+        "kind": "index",
+        "url": "https://aeroedge.co.jp/ir/individual/",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "fetch failed",
+        "error": "HTTP Error 502: Bad Gateway"
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22AeroEdge%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:26:01.363386+00:00",
+        "items": 15
+      },
+      {
+        "kind": "index",
+        "url": "https://aeroedge.co.jp/ir/library/",
+        "notes": "Official Japanese IR library/news, verified in browser; dynamic report links may require a specific connector.",
+        "check": "fetch failed",
+        "error": "HTTP Error 502: Bad Gateway"
+      },
+      {
+        "kind": "index",
+        "url": "https://aeroedge.co.jp/ir/news/",
+        "notes": "Official Japanese IR library/news, verified in browser; dynamic report links may require a specific connector.",
+        "check": "fetch failed",
+        "error": "HTTP Error 502: Bad Gateway"
+      }
+    ]
+  },
+  {
+    "ticker": "FLR",
+    "name": "Fluor",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": 1124198,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://investor.fluor.com/",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:58.612597+00:00",
+        "extracted_characters": 1584
+      },
+      {
+        "kind": "index",
+        "url": "https://investor.fluor.com/events-and-presentations/default.aspx",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:58.819654+00:00",
+        "extracted_characters": 1035
+      },
+      {
+        "kind": "index",
+        "url": "https://investor.fluor.com/news/default.aspx",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:59.078285+00:00",
+        "extracted_characters": 852
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22Fluor%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:26:08.344319+00:00",
+        "items": 100
+      },
+      {
+        "kind": "fred",
+        "url": "INDPRO",
+        "relation": "macro",
+        "perspective": "official economic data",
+        "notes": "US industrial production; broad capital-spending context.",
+        "check": "fetch failed",
+        "checked_at": "2026-10-21T18:31:02.151524+00:00",
+        "error": "Not an economic CSV"
+      },
+      {
+        "kind": "index",
+        "url": "https://investor.fluor.com/overview/default.aspx",
+        "notes": "Investors | Linked by https://investor.fluor.com/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:59.543150+00:00",
+        "extracted_characters": 1584
+      },
+      {
+        "kind": "index",
+        "url": "https://investor.fluor.com/news",
+        "notes": "News | Linked by https://investor.fluor.com/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:00.283700+00:00",
+        "extracted_characters": 852
+      },
+      {
+        "kind": "index",
+        "url": "https://investor.fluor.com/events-and-presentations",
+        "notes": "Events & Presentations | Linked by https://investor.fluor.com/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:01.115862+00:00",
+        "extracted_characters": 1035
+      },
+      {
+        "kind": "index",
+        "url": "https://investor.fluor.com/financials/quarterly-results",
+        "notes": "Quarterly Results | Linked by https://investor.fluor.com/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:01.923927+00:00",
+        "extracted_characters": 905
+      }
+    ]
+  },
+  {
+    "ticker": "BYMA.BA",
+    "name": "Bolsas y Mercados Argentinos",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": null,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://www.byma.com.ar/relacion-con-inversores/informacion-financiera",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:58.275275+00:00",
+        "extracted_characters": 4451
+      },
+      {
+        "kind": "index",
+        "url": "https://www.byma.com.ar/relacion-con-inversores/noticias-y-hechos-relevantes",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:58.435628+00:00",
+        "extracted_characters": 4076
+      },
+      {
+        "kind": "index",
+        "url": "https://www.byma.com.ar/en/investor-relations/informacion-financiera",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:58.635088+00:00",
+        "extracted_characters": 4205
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22Bolsas%20y%20Mercados%20Argentinos%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:26:10.464928+00:00",
+        "items": 16
+      },
+      {
+        "kind": "document",
+        "url": "https://cdn.prod.website-files.com/6697a441a50c6b926e1972e0/6a7c9660ad40aa85f9eab836_Presentacion_de_resultados_BYMA-2T26.pdf",
+        "notes": "Presentaci\u00f3n de Resultados 2T26 PDF | Linked by https://www.byma.com.ar/relacion-con-inversores/informacion-financiera",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:10.913979+00:00",
+        "extracted_characters": 13136
+      },
+      {
+        "kind": "document",
+        "url": "https://cdn.prod.website-files.com/6697a441a50c6b926e1972e0/6a7e1747d142b0fbdc16a818_BYMA_2T26_Transcripcion_Resultados_ES.pdf",
+        "notes": "Transcripci\u00f3n PDF | Linked by https://www.byma.com.ar/relacion-con-inversores/informacion-financiera",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:11.642413+00:00",
+        "extracted_characters": 21124
+      },
+      {
+        "kind": "document",
+        "url": "https://cdn.prod.website-files.com/6697a441a50c6b926e1972e0/69fd216f4f4b1578b9cbea23_BYMA_Comunicado_de_Prensa-Resultados-1T26.pdf",
+        "notes": "Comunicado de Prensa 1T26 PDF | Linked by https://www.byma.com.ar/relacion-con-inversores/informacion-financiera",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:12.132638+00:00",
+        "extracted_characters": 8919
+      },
+      {
+        "kind": "document",
+        "url": "https://cdn.prod.website-files.com/6697a441a50c6b926e1972e0/69fd21976f09093e80b36d7c_Presentaci%C3%B3n_de_resultados_BYMA-1T26.pdf",
+        "notes": "Presentaci\u00f3n de Resultados 1T26 PDF | Linked by https://www.byma.com.ar/relacion-con-inversores/informacion-financiera",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:12.810121+00:00",
+        "extracted_characters": 14025
+      },
+      {
+        "kind": "document",
+        "url": "https://cdn.prod.website-files.com/6697a441a50c6b926e1972e0/6a6ced18fd9bd0bce899009e_BYMA-MEMORIA_2025.pdf",
+        "notes": "Reporte Anual 2025 y Estados Contables al 31/12/2025 | Linked by https://www.byma.com.ar/relacion-con-inversores/informacion-financiera",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:13.420798+00:00",
+        "extracted_characters": 582858
+      },
+      {
+        "kind": "document",
+        "url": "https://cdn.prod.website-files.com/6697a441a50c6b926e1972e0/69baf5afbd9e1de1a1b84844_BYMA%20Comunicado%20de%20Prensa%20-%20Resultados%204T25.pdf",
+        "notes": "Comunicado de Prensa PDF | Linked by https://www.byma.com.ar/relacion-con-inversores/informacion-financiera",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:25.045848+00:00",
+        "extracted_characters": 8980
+      },
+      {
+        "kind": "document",
+        "url": "https://cdn.prod.website-files.com/6697a441a50c6b926e1972e0/69baf5b464dd307d715a6beb_Presentaci%C3%B3n%20de%20resultados%20BYMA%20-%204T25.pdf",
+        "notes": "Presentaci\u00f3n de Resultados PDF | Linked by https://www.byma.com.ar/relacion-con-inversores/informacion-financiera",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:25.304864+00:00",
+        "extracted_characters": 14054
+      },
+      {
+        "kind": "document",
+        "url": "https://cdn.prod.website-files.com/6697a441a50c6b926e1972e0/690d30c44573439ea0f3ee73_BYMA%20Comunicado%20de%20Prensa%20-%20Resultados%203T25.pdf",
+        "notes": "Comunicado de Prensa 3T25 PDF | Linked by https://www.byma.com.ar/relacion-con-inversores/informacion-financiera",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:26.039275+00:00",
+        "extracted_characters": 9707
+      },
+      {
+        "kind": "document",
+        "url": "https://cdn.prod.website-files.com/6697a441a50c6b926e1972e0/690d30dfc7c5e6ae65f52980_Presentaci%C3%B3n_de_resultados%20BYMA-3T25.pdf",
+        "notes": "Presentaci\u00f3n de Resultados 3T25 PDF | Linked by https://www.byma.com.ar/relacion-con-inversores/informacion-financiera",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:26.407284+00:00",
+        "extracted_characters": 14367
+      },
+      {
+        "kind": "document",
+        "url": "https://cdn.prod.website-files.com/6697a441a50c6b926e1972e0/6895093db320d05bfaa4d678_BYMA_Comunicado_de_Prensa-Resultados_2T25.pdf",
+        "notes": "Comunicado de Prensa 2T25 PDF | Linked by https://www.byma.com.ar/relacion-con-inversores/informacion-financiera",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:28.077927+00:00",
+        "extracted_characters": 8789
+      },
+      {
+        "kind": "document",
+        "url": "https://cdn.prod.website-files.com/6697a441a50c6b926e1972e0/68960e88750443e1ab9d9ff4_PresentaciOn_de_resultados_BYMA-2T25-VF.pdf",
+        "notes": "Presentaci\u00f3n de Resultados 2T25 PDF | Linked by https://www.byma.com.ar/relacion-con-inversores/informacion-financiera",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:29.267604+00:00",
+        "extracted_characters": 10901
+      },
+      {
+        "kind": "document",
+        "url": "https://cdn.prod.website-files.com/6697a441a50c6b926e1972e0/682234b2f4179ebd332966fc_BYMA-Comunicado_de_Prensa-Resultados-1T25.pdf",
+        "notes": "Comunicado de Prensa 1T25 PDF | Linked by https://www.byma.com.ar/relacion-con-inversores/informacion-financiera",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:29.889089+00:00",
+        "extracted_characters": 9769
+      },
+      {
+        "kind": "index",
+        "url": "https://www.byma.com.ar/newsroom/byma-presenta-reporte-ustentabilidad-2025-avances-que-impulsan-el-desarrollo-del-mercado-de-capitales",
+        "notes": "BYMA presenta su Reporte de Sustentabilidad 2025: avances que impulsan el desarrollo del Mercado de Capitales | Linked by https://www.byma.com.ar/relacion-con-inversores/informacion-financiera",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:58.788773+00:00",
+        "extracted_characters": 6261
+      },
+      {
+        "kind": "index",
+        "url": "https://www.byma.com.ar/sobre-byma/sustentabilidad",
+        "notes": "Reportes | Linked by https://www.byma.com.ar/relacion-con-inversores/informacion-financiera",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:58.973266+00:00",
+        "extracted_characters": 7176
+      },
+      {
+        "kind": "index",
+        "url": "https://www.byma.com.ar/explorar-mas/newsroom",
+        "notes": "BYMA Newsroom | Linked by https://www.byma.com.ar/relacion-con-inversores/informacion-financiera",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:59.729252+00:00",
+        "extracted_characters": 2787
+      },
+      {
+        "kind": "index",
+        "url": "https://www.byma.com.ar/newsroom/qu-es-byma",
+        "notes": "Novedades \u00bfQu\u00e9 es BYMA? Leer m\u00e1s | Linked by https://www.byma.com.ar/relacion-con-inversores/informacion-financiera",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:00.385676+00:00",
+        "extracted_characters": 4050
+      }
+    ]
+  },
+  {
+    "ticker": "CSGP",
+    "name": "CoStar Group",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": 1057352,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://investors.costargroup.com/financials-filings",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "fetch failed",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "kind": "index",
+        "url": "https://costargroup.gcs-web.com/events-presentations",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "fetch failed",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22CoStar%20Group%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:26:09.748160+00:00",
+        "items": 100
+      },
+      {
+        "kind": "fred",
+        "url": "HOUST",
+        "relation": "macro",
+        "perspective": "official economic data",
+        "notes": "US housing starts; context, not a proxy for company revenue.",
+        "check": "fetch failed",
+        "checked_at": "2026-10-21T18:30:58.468273+00:00",
+        "error": "Not an economic CSV"
+      }
+    ]
+  },
+  {
+    "ticker": "SNAP",
+    "name": "Snap",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": 1564408,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://investor.snap.com/overview/default.aspx?hotspot_redirect=1",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:58.694777+00:00",
+        "extracted_characters": 2188
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22Snap%20Inc%22%20OR%20%22Snapchat%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:26:12.604728+00:00",
+        "items": 102
+      },
+      {
+        "kind": "index",
+        "url": "https://investor.snap.com/",
+        "notes": "Investor Relations | Linked by https://investor.snap.com/overview/default.aspx?hotspot_redirect=1",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:58.923167+00:00",
+        "extracted_characters": 2188
+      },
+      {
+        "kind": "index",
+        "url": "https://investor.snap.com/events-and-presentations/default.aspx",
+        "notes": "Events & Presentations | Linked by https://investor.snap.com/overview/default.aspx?hotspot_redirect=1",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:59.264891+00:00",
+        "extracted_characters": 524
+      },
+      {
+        "kind": "index",
+        "url": "https://investor.snap.com/events-and-presentations/presentations/default.aspx",
+        "notes": "Presentations | Linked by https://investor.snap.com/overview/default.aspx?hotspot_redirect=1",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:30:59.666210+00:00",
+        "extracted_characters": 457
+      },
+      {
+        "kind": "index",
+        "url": "https://investor.snap.com/events-and-presentations/events/default.aspx",
+        "notes": "View All Events | Linked by https://investor.snap.com/overview/default.aspx?hotspot_redirect=1",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:00.147708+00:00",
+        "extracted_characters": 473
+      }
+    ]
+  },
+  {
+    "ticker": "6268.T",
+    "name": "Nabtesco",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": null,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://www.nabtesco.com/en/about/ir/library/settlement/",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:01.190757+00:00",
+        "extracted_characters": 2226
+      },
+      {
+        "kind": "document",
+        "url": "https://www.nabtesco.com/cms/wp-content/uploads/Revision-of-Summary_of_Consolidated_Financial_Statements_for_FY2026_Q2_2_en.pdf",
+        "notes": "Document link discovered on official IR index https://www.nabtesco.com/en/about/ir/library/settlement/. Not yet downloaded; date unknown until verified.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:23.240724+00:00",
+        "extracted_characters": 51230
+      },
+      {
+        "kind": "document",
+        "url": "https://www.nabtesco.com/cms/wp-content/uploads/Revision-of-Summary_of_Consolidated_Financial_Statements_for_FY2026_Q2_e.pdf",
+        "notes": "Document link discovered on official IR index https://www.nabtesco.com/en/about/ir/library/settlement/. Not yet downloaded; date unknown until verified.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:26.547049+00:00",
+        "extracted_characters": 57001
+      },
+      {
+        "kind": "index",
+        "url": "https://www.nabtesco.com/en/news/?cat=ir",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:02.523453+00:00",
+        "extracted_characters": 3451
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22Nabtesco%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:26:29.001242+00:00",
+        "items": 58
+      },
+      {
+        "kind": "document",
+        "url": "https://www.nabtesco.com/cms/wp-content/uploads/Results_Briefing_Material_for_FY2026_Q2e_script.pdf",
+        "notes": "FY2026/12 Q2 Results Briefing Web-conference Material with script (PDF 1MB) | Linked by https://www.nabtesco.com/en/about/ir/library/settlement/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:32.759601+00:00",
+        "extracted_characters": 38629
+      },
+      {
+        "kind": "document",
+        "url": "https://www.nabtesco.com/cms/wp-content/uploads/Results_Briefing_QA_for_FY2026_Q2_e.pdf",
+        "notes": "FY2026/12 Q2 Result Briefing Q&A (PDF 302KB) | Linked by https://www.nabtesco.com/en/about/ir/library/settlement/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:34.541368+00:00",
+        "extracted_characters": 6866
+      },
+      {
+        "kind": "document",
+        "url": "https://www.nabtesco.com/cms/wp-content/uploads/Results_Briefing_Material_for_FY2026_Q2e.pdf",
+        "notes": "FY2026/12 Q2 Results Briefing Web-conference Material (PDF 5MB) | Linked by https://www.nabtesco.com/en/about/ir/library/settlement/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:39.120720+00:00",
+        "extracted_characters": 25725
+      },
+      {
+        "kind": "document",
+        "url": "https://www.nabtesco.com/cms/wp-content/uploads/Referencial_data_for_sales_as_of_20260731_e.pdf",
+        "notes": "Referential data for FY2026/H1 consolidated result and revision of FY2026 full-year forecast by sub segments (PDF 340KB) | Linked by https://www.nabtesco.com/en/about/ir/library/settlement/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:41.970189+00:00",
+        "extracted_characters": 1395
+      },
+      {
+        "kind": "document",
+        "url": "https://www.nabtesco.com/cms/wp-content/uploads/Notice_of_Revision_of_Forecast_as_of_20260731_e.pdf",
+        "notes": "Notice of the Differences between FY2026 First Six-month of Financial Forecasts and its Financial Results and the Revision to FY2026 Financial Forecast (PDF 294KB) | Linked by https://www.nabtesco.com/en/about/ir/library/settlement/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:43.526824+00:00",
+        "extracted_characters": 7508
+      },
+      {
+        "kind": "document",
+        "url": "https://www.nabtesco.com/cms/wp-content/uploads/Summary_of_Consolidated_Financial_Statements_for_FY2026_Q2_e.pdf",
+        "notes": "Summary of Consolidated Financial Statements for FY2026/12 Q2 (IFRS) (PDF 657KB) | Linked by https://www.nabtesco.com/en/about/ir/library/settlement/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:45.900319+00:00",
+        "extracted_characters": 48268
+      },
+      {
+        "kind": "document",
+        "url": "https://www.nabtesco.com/cms/wp-content/uploads/Revision-of-Summary_of_Consolidated_Financial_Statements_for_FY2026_Q1_en.pdf",
+        "notes": "(Correction / Numerical Data Correction) Regarding a Partial Correction to \"Summary of Consolidated Financial Statements for the First Quarter of Fiscal Year Ending December 31, 2026 (IFRS)\" (PDF 560KB) | Linked by https://www.nabtesco.com/en/about/ir/library/settlement/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:49.203587+00:00",
+        "extracted_characters": 50965
+      },
+      {
+        "kind": "document",
+        "url": "https://www.nabtesco.com/cms/wp-content/uploads/Results_Briefing_QA_for_FY2026_Q1_e.pdf",
+        "notes": "FY2026/12 Q1 Result Briefing Q&A (PDF 146KB) | Linked by https://www.nabtesco.com/en/about/ir/library/settlement/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:51.512393+00:00",
+        "extracted_characters": 3354
+      },
+      {
+        "kind": "document",
+        "url": "https://www.nabtesco.com/cms/wp-content/uploads/Results_Briefing_Material_for_FY2026_Q1e.pdf",
+        "notes": "FY2026/12 Q1 Results Briefing Web-conference Material (PDF 4MB) | Linked by https://www.nabtesco.com/en/about/ir/library/settlement/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:57.638421+00:00",
+        "extracted_characters": 20077
+      },
+      {
+        "kind": "document",
+        "url": "https://www.nabtesco.com/cms/wp-content/uploads/Summary_of_Consolidated_Financial_Statements_for_FY2026_Q1_e.pdf",
+        "notes": "Summary of Consolidated Financial Statements for the FY2026/12 Q1 (IFRS) (PDF 724KB) | Linked by https://www.nabtesco.com/en/about/ir/library/settlement/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:00.050728+00:00",
+        "extracted_characters": 49395
+      },
+      {
+        "kind": "document",
+        "url": "https://www.nabtesco.com/cms/wp-content/uploads/Notice_of_Revision_of_Forecast_as_of_20260430_e.pdf",
+        "notes": "Notice of Revision of Financial Forecasts for the FY2026/12 H1 and for the FY2026/12 full-year (PDF 145KB) | Linked by https://www.nabtesco.com/en/about/ir/library/settlement/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:03.435638+00:00",
+        "extracted_characters": 2282
+      },
+      {
+        "kind": "document",
+        "url": "https://www.nabtesco.com/cms/wp-content/uploads/AmendedSemiannual-Report2026E.pdf",
+        "notes": "(Amended) Semiannual Report 2026 (PDF 622KB) | Linked by https://www.nabtesco.com/en/about/ir/library/settlement/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:05.145755+00:00",
+        "extracted_characters": 71213
+      },
+      {
+        "kind": "index",
+        "url": "https://www.nabtesco.com/en/about/ir/investors/",
+        "notes": "For Individual Investors | Linked by https://www.nabtesco.com/en/about/ir/library/settlement/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:03.581591+00:00",
+        "extracted_characters": 1101
+      },
+      {
+        "kind": "index",
+        "url": "https://www.nabtesco.com/en/about/ir/library/",
+        "notes": "IR Library | Linked by https://www.nabtesco.com/en/about/ir/library/settlement/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:04.595468+00:00",
+        "extracted_characters": 342
+      },
+      {
+        "kind": "index",
+        "url": "https://www.nabtesco.com/en/about/ir/finance/",
+        "notes": "Financial Information | Linked by https://www.nabtesco.com/en/about/ir/library/settlement/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:05.633174+00:00",
+        "extracted_characters": 440
+      },
+      {
+        "kind": "index",
+        "url": "https://www.nabtesco.com/en/news/",
+        "notes": "News | Linked by https://www.nabtesco.com/en/about/ir/library/settlement/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:06.952091+00:00",
+        "extracted_characters": 3451
+      }
+    ]
+  },
+  {
+    "ticker": "VPG",
+    "name": "Vishay Precision Group",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": 1487952,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://ir.vpgsensors.com/financials/annual-reports/default.aspx",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:01.071343+00:00",
+        "extracted_characters": 3089
+      },
+      {
+        "kind": "document",
+        "url": "https://s29.q4cdn.com/790247060/files/doc_financials/2025/ar/VISHAY-PRECISION-GROUP-INC-_Annual_Report_10K_2026.pdf",
+        "notes": "Document link discovered on official IR index https://ir.vpgsensors.com/financials/annual-reports/default.aspx. Not yet downloaded; date unknown until verified.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:36.157140+00:00",
+        "extracted_characters": 373513
+      },
+      {
+        "kind": "document",
+        "url": "https://s29.q4cdn.com/790247060/files/doc_financials/2025/ar/VISHAY-PRECISION-GROUP-INC-_NPS_2026_V2.pdf",
+        "notes": "Document link discovered on official IR index https://ir.vpgsensors.com/financials/annual-reports/default.aspx. Not yet downloaded; date unknown until verified.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:41.573111+00:00",
+        "extracted_characters": 166132
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.vpgsensors.com/events-and-presentations/default.aspx",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:01.568844+00:00",
+        "extracted_characters": 1673
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.vpgsensors.com/news/default.aspx",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:02.012076+00:00",
+        "extracted_characters": 1474
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22Vishay%20Precision%20Group%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:26:44.616877+00:00",
+        "items": 100
+      },
+      {
+        "kind": "fred",
+        "url": "INDPRO",
+        "relation": "macro",
+        "perspective": "official economic data",
+        "notes": "US industrial production; broad demand context.",
+        "check": "fetch failed",
+        "checked_at": "2026-10-21T18:31:03.987062+00:00",
+        "error": "Not an economic CSV"
+      },
+      {
+        "kind": "document",
+        "url": "https://s29.q4cdn.com/790247060/files/doc_financials/2024/ar/VISHAY-PRECISION-GROUP-INC-_10K_2025_V2_CWO-48231.pdf",
+        "notes": "2024 Annual Report of 2024 Annual Report, PDF file, opens in new window 2024 Annual Report of 2024 Annual Report, PDF file, (opens in new window) | Linked by https://ir.vpgsensors.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:45.233216+00:00",
+        "extracted_characters": 364308
+      },
+      {
+        "kind": "document",
+        "url": "https://s29.q4cdn.com/790247060/files/doc_financials/2024/ar/VISHAY-PRECISION-GROUP-INC-_NPS_2025_V2.pdf",
+        "notes": "2025 Proxy Statement of 2024 Annual Report, PDF file, opens in new window 2025 Proxy Statement of 2024 Annual Report, PDF file, (opens in new window) | Linked by https://ir.vpgsensors.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:50.796094+00:00",
+        "extracted_characters": 161713
+      },
+      {
+        "kind": "document",
+        "url": "https://s29.q4cdn.com/790247060/files/doc_financials/2023/ar/vishay-precision-group-inc_annual_report_2023.pdf",
+        "notes": "2023 Annual Report of 2023 Annual Report, PDF file, opens in new window 2023 Annual Report of 2023 Annual Report, PDF file, (opens in new window) | Linked by https://ir.vpgsensors.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:53.155510+00:00",
+        "extracted_characters": 351285
+      },
+      {
+        "kind": "document",
+        "url": "https://s29.q4cdn.com/790247060/files/doc_financials/2023/ar/vishay-precision-group-inc-_nps_2024_cwo-23070.pdf",
+        "notes": "2024 Proxy Statement of 2023 Annual Report, PDF file, opens in new window 2024 Proxy Statement of 2023 Annual Report, PDF file, (opens in new window) | Linked by https://ir.vpgsensors.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:56.871442+00:00",
+        "extracted_characters": 155807
+      },
+      {
+        "kind": "document",
+        "url": "https://s29.q4cdn.com/790247060/files/doc_financials/2022/ar/vishay-precision-group-inc-_annual_report_2022_pwo-19600-1.pdf",
+        "notes": "2022 Annual Report of 2022 Annual Report, PDF file, opens in new window 2022 Annual Report of 2022 Annual Report, PDF file, (opens in new window) | Linked by https://ir.vpgsensors.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:07.209326+00:00",
+        "extracted_characters": 351589
+      },
+      {
+        "kind": "document",
+        "url": "https://s29.q4cdn.com/790247060/files/doc_financials/2022/ar/vishay-precision-group-inc-_nps_2023_pwo-19600.pdf",
+        "notes": "2023 Proxy Statement of 2022 Annual Report, PDF file, opens in new window 2023 Proxy Statement of 2022 Annual Report, PDF file, (opens in new window) | Linked by https://ir.vpgsensors.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:15.365175+00:00",
+        "extracted_characters": 173508
+      },
+      {
+        "kind": "document",
+        "url": "https://s29.q4cdn.com/790247060/files/doc_financials/2021/ar/VISHAY-PRECISION-GROUP,-INC._10K_2022_F.pdf",
+        "notes": "2021 Annual Report of 2021 Annual Report, PDF file, opens in new window 2021 Annual Report of 2021 Annual Report, PDF file, (opens in new window) | Linked by https://ir.vpgsensors.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:20.216591+00:00",
+        "extracted_characters": 364648
+      },
+      {
+        "kind": "document",
+        "url": "https://s29.q4cdn.com/790247060/files/doc_financials/2021/ar/VISHAY-PRECISION-GROUP,-INC._NPS_2022_V2-proxy_statement.pdf",
+        "notes": "2022 Proxy Statement of 2021 Annual Report, PDF file, opens in new window 2022 Proxy Statement of 2021 Annual Report, PDF file, (opens in new window) | Linked by https://ir.vpgsensors.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:25.095722+00:00",
+        "extracted_characters": 244960
+      },
+      {
+        "kind": "document",
+        "url": "https://s29.q4cdn.com/790247060/files/doc_financials/2020/ar/2020_VPG_Annual_Report.pdf",
+        "notes": "2020 Annual Report of 2020 Annual Report, PDF file, opens in new window 2020 Annual Report of 2020 Annual Report, PDF file, (opens in new window) | Linked by https://ir.vpgsensors.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:29.791840+00:00",
+        "extracted_characters": 353332
+      },
+      {
+        "kind": "document",
+        "url": "https://s29.q4cdn.com/790247060/files/doc_financials/2020/ar/2021_VPG_Proxy_statement.pdf",
+        "notes": "2021 Proxy Statement of 2020 Annual Report, PDF file, opens in new window 2021 Proxy Statement of 2020 Annual Report, PDF file, (opens in new window) | Linked by https://ir.vpgsensors.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:35.019623+00:00",
+        "extracted_characters": 147421
+      },
+      {
+        "kind": "document",
+        "url": "https://s29.q4cdn.com/790247060/files/doc_financials/2019/ar/2019-annual-report.pdf",
+        "notes": "2019 Annual Report of 2019 Annual Report, PDF file, opens in new window 2019 Annual Report of 2019 Annual Report, PDF file, (opens in new window) | Linked by https://ir.vpgsensors.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:37.670860+00:00",
+        "extracted_characters": 362526
+      },
+      {
+        "kind": "document",
+        "url": "https://s29.q4cdn.com/790247060/files/doc_financials/2019/ar/2020-proxy-statement.pdf",
+        "notes": "2020 Proxy Statement of 2019 Annual Report, PDF file, opens in new window 2020 Proxy Statement of 2019 Annual Report, PDF file, (opens in new window) | Linked by https://ir.vpgsensors.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:45.301567+00:00",
+        "extracted_characters": 151516
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.vpgsensors.com/financials/quarterly-results/default.aspx",
+        "notes": "Quarterly Results | Linked by https://ir.vpgsensors.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:02.443470+00:00",
+        "extracted_characters": 1464
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.vpgsensors.com/financials/Other-Financial-Information/default.aspx",
+        "notes": "Other Financial Information | Linked by https://ir.vpgsensors.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:02.826739+00:00",
+        "extracted_characters": 1518
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.vpgsensors.com/financials/Insider-Filings/default.aspx",
+        "notes": "Insider Filings | Linked by https://ir.vpgsensors.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:03.253735+00:00",
+        "extracted_characters": 1552
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.vpgsensors.com/financials/sec-filings/default.aspx",
+        "notes": "SEC Filings | Linked by https://ir.vpgsensors.com/financials/annual-reports/default.aspx",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:03.695425+00:00",
+        "extracted_characters": 1775
+      }
+    ]
+  },
+  {
+    "ticker": "XTB.WA",
+    "name": "XTB",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": null,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://ir.xtb.com/en/",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:03.609428+00:00",
+        "extracted_characters": 6283
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Consolidated_Annual_Report_2025-ENG.pdf",
+        "notes": "Document link discovered on official IR index https://ir.xtb.com/en/. Not yet downloaded; date unknown until verified.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:26:58.833212+00:00",
+        "extracted_characters": 1164759
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.xtb.com/wp-content/uploads/2026/07/XTB_Company-presentation-2026-ENG-1-1.pdf",
+        "notes": "Document link discovered on official IR index https://ir.xtb.com/en/. Not yet downloaded; date unknown until verified.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:29.470519+00:00",
+        "extracted_characters": 1064
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22XTB%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:27:30.971234+00:00",
+        "items": 100
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.xtb.com/wp-content/uploads/2025/06/CR332017Informationonthepreliminaryfinancialandoperatingresultsforthe3Q2017ENGall.pdf",
+        "notes": "Download | Linked by https://ir.xtb.com/en/reports/current-reports/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:32.369954+00:00",
+        "extracted_characters": 14282
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.xtb.com/wp-content/uploads/2025/06/CURRENTREPORTNO102017.pdf",
+        "notes": "Download | Linked by https://ir.xtb.com/en/reports/current-reports/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:33.867642+00:00",
+        "extracted_characters": 1999
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.xtb.com/wp-content/uploads/2025/06/CURRENTREPORTNO92017.pdf",
+        "notes": "Download | Linked by https://ir.xtb.com/en/reports/current-reports/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:34.852479+00:00",
+        "extracted_characters": 2148
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.xtb.com/wp-content/uploads/2025/06/CURRENTREPORTNO72017.pdf",
+        "notes": "Download | Linked by https://ir.xtb.com/en/reports/current-reports/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:35.800325+00:00",
+        "extracted_characters": 3362
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.xtb.com/wp-content/uploads/2025/06/RB172016Informationonthepreliminaryfinancialandoperatingresultsforthe3Q2016.pdf",
+        "notes": "Download | Linked by https://ir.xtb.com/en/reports/current-reports/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:36.704253+00:00",
+        "extracted_characters": 6950
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.xtb.com/wp-content/uploads/2026/08/XTB-Report-H1-2025-ENG.pdf",
+        "notes": "Download | Linked by https://ir.xtb.com/en/reports/financial-reports/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:41.242006+00:00",
+        "extracted_characters": 532489
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.xtb.com/wp-content/uploads/2026/03/XTB_SA_Standalone_Annual_Report_2025-ENG.pdf",
+        "notes": "Download | Linked by https://ir.xtb.com/en/reports/financial-reports/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:28:05.143543+00:00",
+        "extracted_characters": 1154804
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.xtb.com/wp-content/uploads/2025/06/StandaloneAnnualReport2024.pdf",
+        "notes": "Download | Linked by https://ir.xtb.com/en/reports/financial-reports/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:28:38.308941+00:00",
+        "extracted_characters": 988069
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.xtb.com/wp-content/uploads/2025/06/ConsolidatedAnnualReport2024.pdf",
+        "notes": "Download | Linked by https://ir.xtb.com/en/reports/financial-reports/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:28:53.234955+00:00",
+        "extracted_characters": 997355
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.xtb.com/wp-content/uploads/2023/03/Standaloneannualreport2022ENGopinionPwC2.pdf",
+        "notes": "Download | Linked by https://ir.xtb.com/en/reports/financial-reports/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:29:07.332451+00:00",
+        "extracted_characters": 630934
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.xtb.com/wp-content/uploads/2025/06/Standaloneannualreport2021.pdf",
+        "notes": "Download | Linked by https://ir.xtb.com/en/reports/financial-reports/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:29:15.518423+00:00",
+        "extracted_characters": 601030
+      },
+      {
+        "kind": "document",
+        "url": "https://ir.xtb.com/wp-content/uploads/2025/06/ReportQI2020ENG1.pdf",
+        "notes": "Download | Linked by https://ir.xtb.com/en/reports/financial-reports/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:29:23.771446+00:00",
+        "extracted_characters": 247216
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.xtb.com/en/reports/current-reports/",
+        "notes": "Current reports | Linked by https://ir.xtb.com/en/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:06.165487+00:00",
+        "extracted_characters": 40325
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.xtb.com/en/reports/financial-reports/",
+        "notes": "Financial reports | Linked by https://ir.xtb.com/en/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:07.700674+00:00",
+        "extracted_characters": 4548
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.xtb.com/en/investor-center/news/",
+        "notes": "News | Linked by https://ir.xtb.com/en/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:08.442984+00:00",
+        "extracted_characters": 1161
+      },
+      {
+        "kind": "index",
+        "url": "https://ir.xtb.com/en/investor-center/financial-results/",
+        "notes": "Financial results | Linked by https://ir.xtb.com/en/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:09.569153+00:00",
+        "extracted_characters": 487
+      }
+    ]
+  },
+  {
+    "ticker": "AIR.PA",
+    "name": "Airbus",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": null,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://www.airbus.com/en/investors/financial-results",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:05.307925+00:00",
+        "extracted_characters": 18793
+      },
+      {
+        "kind": "document",
+        "url": "https://mediaassets.airbus.com/pm_38_922_922539-iajb3g20ra.pdf?fileName=airbus-half-year-hy-2026-press-release.pdf",
+        "notes": "Document link discovered on official IR index https://www.airbus.com/en/investors/financial-results. Not yet downloaded; date unknown until verified.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:00.521709+00:00",
+        "extracted_characters": 22564
+      },
+      {
+        "kind": "document",
+        "url": "https://mediaassets.airbus.com/pm_38_922_922566-1pblo88udf.pdf?fileName=airbus-hy-2026-presentation.pdf",
+        "notes": "Document link discovered on official IR index https://www.airbus.com/en/investors/financial-results. Not yet downloaded; date unknown until verified.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:05.121311+00:00",
+        "extracted_characters": 23623
+      },
+      {
+        "kind": "index",
+        "url": "https://www.airbus.com/en/products-services/commercial-aircraft/orders-and-deliveries",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:06.185228+00:00",
+        "extracted_characters": 3638
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22Airbus%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:27:07.379988+00:00",
+        "items": 100
+      },
+      {
+        "kind": "document",
+        "url": "https://mediaassets.airbus.com/pm_38_922_922515-962uvvlfu8.pdf?fileName=hy-2026-financial-statements.pdf",
+        "notes": "Download | Linked by https://www.airbus.com/en/investors/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:11.061901+00:00",
+        "extracted_characters": 66904
+      },
+      {
+        "kind": "transcript",
+        "url": "https://mediaassets.airbus.com/pm_38_922_922710-5th5724bxg.pdf?fileName=airbus-hy-2026-earnings-release-analyst-call-transcript.pdf",
+        "notes": "Download | Linked by https://www.airbus.com/en/investors/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:15.051252+00:00",
+        "extracted_characters": 72678
+      },
+      {
+        "kind": "document",
+        "url": "https://mediaassets.airbus.com/pm_38_900_900051-7tq155l0vm.pdf?fileName=airbus-first-quarter-q1-2026-press-release.pdf",
+        "notes": "Download | Linked by https://www.airbus.com/en/investors/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:19.627561+00:00",
+        "extracted_characters": 19586
+      },
+      {
+        "kind": "document",
+        "url": "https://mediaassets.airbus.com/pm_38_922_922734-yf3vk7it76.pdf?fileName=airbus-q1-2026-presentation.pdf",
+        "notes": "Download | Linked by https://www.airbus.com/en/investors/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:25.600022+00:00",
+        "extracted_characters": 23391
+      },
+      {
+        "kind": "document",
+        "url": "https://mediaassets.airbus.com/pm_38_899_899592-l5rfqagcuh.pdf?fileName=q1-2026-financial-statements.pdf",
+        "notes": "Download | Linked by https://www.airbus.com/en/investors/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:28.926795+00:00",
+        "extracted_characters": 66472
+      },
+      {
+        "kind": "transcript",
+        "url": "https://mediaassets.airbus.com/pm_38_922_922704-kkogrrdxp9.pdf?fileName=airbus-q1-2026-earnings-release-analyst-call-transcript.pdf",
+        "notes": "Download | Linked by https://www.airbus.com/en/investors/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:31.933117+00:00",
+        "extracted_characters": 60428
+      },
+      {
+        "kind": "document",
+        "url": "https://www.airbus.com/sites/g/files/jlcbta136/files/2026-02/press-release-airbus-fy2025-results_hm0612.pdf",
+        "notes": "Download | Linked by https://www.airbus.com/en/investors/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:34.706748+00:00",
+        "extracted_characters": 25694
+      },
+      {
+        "kind": "document",
+        "url": "https://www.airbus.com/sites/g/files/jlcbta136/files/2026-02/airbus_fy_2025_financial_statements_1.pdf",
+        "notes": "Download | Linked by https://www.airbus.com/en/investors/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:37.309773+00:00",
+        "extracted_characters": 465869
+      },
+      {
+        "kind": "document",
+        "url": "https://www.airbus.com/sites/g/files/jlcbta136/files/2025-10/en-press-release-airbus-9m2025-results.pdf",
+        "notes": "Download | Linked by https://www.airbus.com/en/investors/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:56.821423+00:00",
+        "extracted_characters": 24956
+      },
+      {
+        "kind": "document",
+        "url": "https://www.airbus.com/sites/g/files/jlcbta136/files/2025-10/airbus_9m_2025_presentation.pdf",
+        "notes": "Download | Linked by https://www.airbus.com/en/investors/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:57.722034+00:00",
+        "extracted_characters": 25809
+      },
+      {
+        "kind": "document",
+        "url": "https://www.airbus.com/sites/g/files/jlcbta136/files/2025-10/9m_2025_financial_statements.pdf",
+        "notes": "Download | Linked by https://www.airbus.com/en/investors/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:59.732873+00:00",
+        "extracted_characters": 73588
+      },
+      {
+        "kind": "document",
+        "url": "https://www.airbus.com/sites/g/files/jlcbta136/files/2025-07/en-press-release-airbus-h12025-results.pdf",
+        "notes": "Download | Linked by https://www.airbus.com/en/investors/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:28:03.698131+00:00",
+        "extracted_characters": 25412
+      },
+      {
+        "kind": "index",
+        "url": "https://www.airbus.com/en/innovation/future-aircraft-operations/air-traffic-management",
+        "notes": "Optimising aircraft operations and air traffic management is another way we can unlock CO2 savings and reduce emissions. Air Traffic Management | Linked by https://www.airbus.com/en/investors/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:06.822158+00:00",
+        "extracted_characters": 4181
+      },
+      {
+        "kind": "index",
+        "url": "https://www.airbus.com/en/innovation/future-aircraft-operations/airbus-unmanned-traffic-management",
+        "notes": "Discover Airbus\u2019 approach to unmanned traffic management, which aims to incorporate autonomy into today\u2019s airspace. Airbus Unmanned Traffic Management | Linked by https://www.airbus.com/en/investors/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:07.289902+00:00",
+        "extracted_characters": 3620
+      },
+      {
+        "kind": "index",
+        "url": "https://www.airbus.com/en/investors",
+        "notes": "Investors | Linked by https://www.airbus.com/en/investors/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:07.876521+00:00",
+        "extracted_characters": 2474
+      },
+      {
+        "kind": "index",
+        "url": "https://www.airbus.com/en/newsroom",
+        "notes": "Newsroom | Linked by https://www.airbus.com/en/investors/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:08.012109+00:00",
+        "extracted_characters": 5314
+      }
+    ]
+  },
+  {
+    "ticker": "KUO.SI",
+    "name": "International Cement Group",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": null,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://internationalcementgroup.com/categories-investors/announcements/",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:08.502718+00:00",
+        "extracted_characters": 1305
+      },
+      {
+        "kind": "document",
+        "url": "https://internationalcementgroup.com/wp-content/uploads/2026/04/ICG-Annual-Report-2025.pdf",
+        "notes": "Official FY2025 annual report; verify publication date in document.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:25.047854+00:00",
+        "extracted_characters": 358482
+      },
+      {
+        "kind": "rss",
+        "url": "https://internationalcementgroup.com/feed/",
+        "notes": "Feed linked by official issuer page; no automatic inference of independent corroboration.",
+        "check": "feed parsed",
+        "items": 10,
+        "checked_at": "2026-10-21T18:27:30.210879+00:00"
+      },
+      {
+        "kind": "rss",
+        "url": "https://internationalcementgroup.com/categories-investors/announcements/feed/",
+        "notes": "Feed linked by official issuer page; no automatic inference of independent corroboration.",
+        "check": "feed parsed",
+        "items": 10,
+        "checked_at": "2026-10-21T18:27:31.423455+00:00"
+      },
+      {
+        "kind": "index",
+        "url": "https://internationalcementgroup.com/categories-investors/press-releases/",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:10.080943+00:00",
+        "extracted_characters": 3692
+      },
+      {
+        "kind": "index",
+        "url": "https://internationalcementgroup.com/investor/",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:11.601593+00:00",
+        "extracted_characters": 591
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22International%20Cement%20Group%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:27:31.925171+00:00",
+        "items": 30
+      },
+      {
+        "kind": "rss",
+        "url": "https://internationalcementgroup.com/categories-investors/press-releases/feed/",
+        "notes": "https://internationalcementgroup.com/categories-investors/press-releases/feed/ | Linked by https://internationalcementgroup.com/categories-investors/press-releases/",
+        "auto_discovered": true,
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:27:33.194777+00:00",
+        "items": 10
+      },
+      {
+        "kind": "document",
+        "url": "https://internationalcementgroup.com/wp-content/uploads/2026/08/1H2026-Results-Announcement.pdf",
+        "notes": "Read More | Linked by https://internationalcementgroup.com/press-releases/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:35.411853+00:00",
+        "extracted_characters": 77673
+      },
+      {
+        "kind": "document",
+        "url": "https://internationalcementgroup.com/wp-content/uploads/2026/08/1H2026-ICG-Results-Press-Release.pdf",
+        "notes": "Read More | Linked by https://internationalcementgroup.com/press-releases/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:38.977037+00:00",
+        "extracted_characters": 7637
+      },
+      {
+        "kind": "document",
+        "url": "https://internationalcementgroup.com/wp-content/uploads/2026/03/FY2025-ICG-Results-Press-Release.pdf",
+        "notes": "Read More | Linked by https://internationalcementgroup.com/press-releases/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:41.100118+00:00",
+        "extracted_characters": 7202
+      },
+      {
+        "kind": "document",
+        "url": "https://internationalcementgroup.com/wp-content/uploads/2025/08/1H2025-ICG-Results-Press-Release_12-Aug-2025.pdf",
+        "notes": "Read More | Linked by https://internationalcementgroup.com/press-releases/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:43.085707+00:00",
+        "extracted_characters": 6601
+      },
+      {
+        "kind": "document",
+        "url": "https://internationalcementgroup.com/wp-content/uploads/2025/04/Press-release-International-Cement-Group-Welcomes-Kazakhstan-Prime-Minister-to-Korcem-Cement-Plant.pdf",
+        "notes": "Read More | Linked by https://internationalcementgroup.com/press-releases/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:45.638601+00:00",
+        "extracted_characters": 4973
+      },
+      {
+        "kind": "document",
+        "url": "https://internationalcementgroup.com/wp-content/uploads/2025/03/ICG-FY2024-Results-Press-Release-28-Feb-2025.pdf",
+        "notes": "Read More | Linked by https://internationalcementgroup.com/press-releases/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:47.796559+00:00",
+        "extracted_characters": 5873
+      },
+      {
+        "kind": "document",
+        "url": "https://internationalcementgroup.com/wp-content/uploads/2024/11/Press-release-ICG-Expands-Capacity-with-Opening-of-Largest-Cement-Plant-in-Kazakhstan.pdf",
+        "notes": "Read More | Linked by https://internationalcementgroup.com/press-releases/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:50.724732+00:00",
+        "extracted_characters": 5832
+      },
+      {
+        "kind": "document",
+        "url": "https://internationalcementgroup.com/wp-content/uploads/2024/09/ICG-wins-corporate-governance-award-at-SIAS-Investors-Choice-Awards-2024-18-Sep-2024.pdf",
+        "notes": "Read More | Linked by https://internationalcementgroup.com/press-releases/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:54.026799+00:00",
+        "extracted_characters": 4087
+      },
+      {
+        "kind": "document",
+        "url": "https://internationalcementgroup.com/wp-content/uploads/2024/08/ICG-1H2024-Results_Press-Release_13-Aug-2024.pdf",
+        "notes": "Read More | Linked by https://internationalcementgroup.com/press-releases/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:56.070035+00:00",
+        "extracted_characters": 5886
+      },
+      {
+        "kind": "document",
+        "url": "https://internationalcementgroup.com/wp-content/uploads/2024/04/ICG-1H2023-Results_Press-Release_14-Aug-2023.pdf",
+        "notes": "Read More | Linked by https://internationalcementgroup.com/press-releases/",
+        "auto_discovered": true,
+        "check": "fetch failed",
+        "checked_at": "2026-10-21T18:31:20.344220+00:00",
+        "error": "cryptography>=3.1 is required for AES algorithm"
+      },
+      {
+        "kind": "document",
+        "url": "https://internationalcementgroup.com/wp-content/uploads/2024/03/ICG-1H2022-Results_Press-Release.pdf",
+        "notes": "Read More | Linked by https://internationalcementgroup.com/press-releases/",
+        "auto_discovered": true,
+        "check": "fetch failed",
+        "checked_at": "2026-10-21T18:31:22.194182+00:00",
+        "error": "cryptography>=3.1 is required for AES algorithm"
+      },
+      {
+        "kind": "document",
+        "url": "https://internationalcementgroup.com/wp-content/uploads/2024/03/ICG-FY2021-Results-Press-Release_24-February-2022.pdf",
+        "notes": "Read More | Linked by https://internationalcementgroup.com/press-releases/",
+        "auto_discovered": true,
+        "check": "fetch failed",
+        "checked_at": "2026-10-21T18:31:24.044027+00:00",
+        "error": "cryptography>=3.1 is required for AES algorithm"
+      },
+      {
+        "kind": "index",
+        "url": "https://internationalcementgroup.com/group-announcements/",
+        "notes": "Investors | Linked by https://internationalcementgroup.com/categories-investors/announcements/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:13.301766+00:00",
+        "extracted_characters": 1113
+      },
+      {
+        "kind": "index",
+        "url": "https://internationalcementgroup.com/press-releases/",
+        "notes": "Press Releases | Linked by https://internationalcementgroup.com/categories-investors/announcements/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:14.997322+00:00",
+        "extracted_characters": 6253
+      },
+      {
+        "kind": "index",
+        "url": "https://internationalcementgroup.com/annual-reports/",
+        "notes": "Annual Reports | Linked by https://internationalcementgroup.com/categories-investors/announcements/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:16.640344+00:00",
+        "extracted_characters": 1516
+      },
+      {
+        "kind": "index",
+        "url": "https://internationalcementgroup.com/sustainability-reports/",
+        "notes": "Sustainability Reports | Linked by https://internationalcementgroup.com/categories-investors/announcements/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:18.361492+00:00",
+        "extracted_characters": 2056
+      }
+    ]
+  },
+  {
+    "ticker": "KLNG",
+    "name": "Koil Energy Solutions",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": 1110607,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://www.koilenergy.com/Investors/",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:08.227787+00:00",
+        "extracted_characters": 1311
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22Koil%20Energy%20Solutions%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:27:51.197237+00:00",
+        "items": 39
+      },
+      {
+        "kind": "fred",
+        "url": "DCOILBRENTEU",
+        "relation": "macro",
+        "perspective": "official economic data",
+        "notes": "Brent crude, USD/barrel; upstream investment context, not a direct earnings model.",
+        "check": "fetch failed",
+        "checked_at": "2026-10-21T18:31:09.393505+00:00",
+        "error": "Not an economic CSV"
+      },
+      {
+        "kind": "document",
+        "url": "https://s3.amazonaws.com/b2icontent.irpass.cc/2086/181038.pdf",
+        "notes": "Anonymous Reporting Policy | Linked by https://www.koilenergy.com/Investors/Events/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:52.093448+00:00",
+        "extracted_characters": 10916
+      },
+      {
+        "kind": "document",
+        "url": "https://s3.amazonaws.com/b2icontent.irpass.cc/2086/181036.pdf",
+        "notes": "Financial Officer's Code of Ethical Conduct | Linked by https://www.koilenergy.com/Investors/Events/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:52.939062+00:00",
+        "extracted_characters": 4443
+      },
+      {
+        "kind": "index",
+        "url": "https://www.koilenergy.com/Investors/SEC-Filings/",
+        "notes": "View SEC Filings | Linked by https://www.koilenergy.com/Investors/",
+        "auto_discovered": true,
+        "check": "thin page / coverage gap",
+        "checked_at": "2026-10-21T18:31:08.411905+00:00",
+        "extracted_characters": 35
+      },
+      {
+        "kind": "index",
+        "url": "https://www.koilenergy.com/Investors/Events/",
+        "notes": "View Events and Presentations | Linked by https://www.koilenergy.com/Investors/",
+        "auto_discovered": true,
+        "check": "thin page / coverage gap",
+        "checked_at": "2026-10-21T18:31:08.625464+00:00",
+        "extracted_characters": 198
+      },
+      {
+        "kind": "index",
+        "url": "https://www.koilenergy.com/Investors/Governance/",
+        "notes": "View Our Leadership | Linked by https://www.koilenergy.com/Investors/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:08.897864+00:00",
+        "extracted_characters": 406
+      },
+      {
+        "kind": "index",
+        "url": "https://www.koilenergy.com/Investors/Press-Releases/",
+        "notes": "Read All News | Linked by https://www.koilenergy.com/Investors/",
+        "auto_discovered": true,
+        "check": "thin page / coverage gap",
+        "checked_at": "2026-10-21T18:31:09.197184+00:00",
+        "extracted_characters": 111
+      },
+      {
+        "kind": "document",
+        "url": "https://s3.amazonaws.com/b2icontent.irpass.cc/2086/181037.pdf",
+        "notes": "Director's Code of Ethical Conduct | Linked by https://www.koilenergy.com/Investors/Events/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:09.747603+00:00",
+        "extracted_characters": 5637
+      }
+    ]
+  },
+  {
+    "ticker": "ARKO",
+    "name": "ARKO",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": 1823794,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://www.arkocorp.com/financial-information/financial-results",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:10.051785+00:00",
+        "extracted_characters": 3122
+      },
+      {
+        "kind": "rss",
+        "url": "https://www.arkocorp.com/news-events/press-releases/rss",
+        "notes": "Feed linked by official issuer page; no automatic inference of independent corroboration.",
+        "check": "feed parsed",
+        "items": 10,
+        "checked_at": "2026-10-21T18:27:55.089521+00:00"
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_353de27e7b73aca7305bc00c7bd11a39/arkocorp/news/2026-08-07_ARKO_Corp_Reports_Second_Quarter_2026_213.pdf",
+        "notes": "Document link discovered on official IR index https://www.arkocorp.com/financial-information/financial-results. Not yet downloaded; date unknown until verified.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:55.602942+00:00",
+        "extracted_characters": 44475
+      },
+      {
+        "kind": "document",
+        "url": "https://www.arkocorp.com/sec-filings/all-sec-filings/content/0001193125-26-339096/0001193125-26-339096.pdf",
+        "notes": "Document link discovered on official IR index https://www.arkocorp.com/financial-information/financial-results. Not yet downloaded; date unknown until verified.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:27:58.347691+00:00",
+        "extracted_characters": 211428
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22ARKO%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:28:05.134641+00:00",
+        "items": 100
+      },
+      {
+        "kind": "fred",
+        "url": "GASREGW",
+        "relation": "macro",
+        "perspective": "official economic data",
+        "notes": "US regular gasoline price, USD/gallon; not retail fuel margin.",
+        "check": "fetch failed",
+        "checked_at": "2026-10-21T18:31:10.940407+00:00",
+        "error": "Not an economic CSV"
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_353de27e7b73aca7305bc00c7bd11a39/arkocorp/news/2026-05-07_ARKO_Corp_Reports_First_Quarter_2026_211.pdf",
+        "notes": "PDF: ARKO Corp. Reports First Quarter 2026 Results PDF | Linked by https://www.arkocorp.com/financial-information/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:28:05.719861+00:00",
+        "extracted_characters": 34848
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_353de27e7b73aca7305bc00c7bd11a39/arkocorp/news/2026-02-25_ARKO_Corp_Reports_Fourth_Quarter_and_Full_Year_205.pdf",
+        "notes": "PDF: ARKO Corp. Reports Fourth Quarter and Full Year 2025 Results PDF | Linked by https://www.arkocorp.com/financial-information/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:28:07.632963+00:00",
+        "extracted_characters": 45848
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_353de27e7b73aca7305bc00c7bd11a39/arkocorp/news/2025-11-05_ARKO_Corp_Reports_Third_Quarter_2025_191.pdf",
+        "notes": "PDF: ARKO Corp. Reports Third Quarter 2025 Results PDF | Linked by https://www.arkocorp.com/financial-information/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:28:09.960361+00:00",
+        "extracted_characters": 38052
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_353de27e7b73aca7305bc00c7bd11a39/arkocorp/news/2025-08-06_ARKO_Corp_Reports_Second_Quarter_2025_186.pdf",
+        "notes": "PDF: ARKO Corp. Reports Second Quarter 2025 Results PDF | Linked by https://www.arkocorp.com/financial-information/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:28:11.940966+00:00",
+        "extracted_characters": 36640
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_353de27e7b73aca7305bc00c7bd11a39/arkocorp/news/2025-05-08_ARKO_Corp_Reports_First_Quarter_2025_181.pdf",
+        "notes": "PDF: ARKO Corp. Reports First Quarter 2025 Results PDF | Linked by https://www.arkocorp.com/financial-information/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:28:13.876986+00:00",
+        "extracted_characters": 34526
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_353de27e7b73aca7305bc00c7bd11a39/arkocorp/news/2025-02-26_ARKO_Corp_Reports_Fourth_Quarter_and_Full_Year_179.pdf",
+        "notes": "PDF: ARKO Corp. Reports Fourth Quarter and Full Year 2024 Results PDF | Linked by https://www.arkocorp.com/financial-information/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:28:15.832563+00:00",
+        "extracted_characters": 42242
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_353de27e7b73aca7305bc00c7bd11a39/arkocorp/news/2024-11-07_ARKO_Corp_Reports_Third_Quarter_2024_175.pdf",
+        "notes": "PDF: ARKO Corp. Reports Third Quarter 2024 Results PDF | Linked by https://www.arkocorp.com/financial-information/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:28:19.273683+00:00",
+        "extracted_characters": 39738
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_353de27e7b73aca7305bc00c7bd11a39/arkocorp/news/2024-08-06_ARKO_Corp_Reports_Second_Quarter_2024_172.pdf",
+        "notes": "PDF: ARKO Corp. Reports Second Quarter 2024 Results PDF | Linked by https://www.arkocorp.com/financial-information/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:28:22.936972+00:00",
+        "extracted_characters": 46285
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_353de27e7b73aca7305bc00c7bd11a39/arkocorp/news/2024-05-07_ARKO_Corp_Reports_First_Quarter_2024_168.pdf",
+        "notes": "PDF: ARKO Corp. Reports First Quarter 2024 Results PDF | Linked by https://www.arkocorp.com/financial-information/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:28:26.428008+00:00",
+        "extracted_characters": 37758
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_353de27e7b73aca7305bc00c7bd11a39/arkocorp/news/2024-02-27_ARKO_Corp_Reports_Fourth_Quarter_and_Full_Year_160.pdf",
+        "notes": "PDF: ARKO Corp. Reports Fourth Quarter and Full Year 2023 Results PDF | Linked by https://www.arkocorp.com/financial-information/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:28:29.219264+00:00",
+        "extracted_characters": 51995
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_353de27e7b73aca7305bc00c7bd11a39/arkocorp/db/1117/9839/earnings_presentation/ARKO_Q4-2023-Presentation+vF.pdf",
+        "notes": "Earnings Presentation PDF | Linked by https://www.arkocorp.com/financial-information/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:28:33.138520+00:00",
+        "extracted_characters": 19234
+      },
+      {
+        "kind": "document",
+        "url": "https://d1io3yog0oux5.cloudfront.net/_353de27e7b73aca7305bc00c7bd11a39/arkocorp/news/2023-11-06_ARKO_Corp_Reports_Third_Quarter_2023_155.pdf",
+        "notes": "PDF: ARKO Corp. Reports Third Quarter 2023 Results PDF | Linked by https://www.arkocorp.com/financial-information/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:28:34.243601+00:00",
+        "extracted_characters": 40920
+      },
+      {
+        "kind": "index",
+        "url": "https://www.arkocorp.com/",
+        "notes": "Investors | Linked by https://www.arkocorp.com/financial-information/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:10.218631+00:00",
+        "extracted_characters": 2671
+      },
+      {
+        "kind": "index",
+        "url": "https://www.arkocorp.com/news-events",
+        "notes": "Overview | Linked by https://www.arkocorp.com/financial-information/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:10.337787+00:00",
+        "extracted_characters": 318
+      },
+      {
+        "kind": "index",
+        "url": "https://www.arkocorp.com/news-events/press-releases",
+        "notes": "Press Releases | Linked by https://www.arkocorp.com/financial-information/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:10.515149+00:00",
+        "extracted_characters": 1328
+      },
+      {
+        "kind": "index",
+        "url": "https://www.arkocorp.com/news-events/email-alerts",
+        "notes": "Email Alerts | Linked by https://www.arkocorp.com/financial-information/financial-results",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:10.710866+00:00",
+        "extracted_characters": 811
+      }
+    ]
+  },
+  {
+    "ticker": "3006.TW",
+    "name": "Elite Semiconductor Microelectronics Technology",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": null,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://www.esmt.com.tw/en/investor/financial",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:11.698008+00:00",
+        "extracted_characters": 4916
+      },
+      {
+        "kind": "document",
+        "url": "https://www.esmt.com.tw/upload/2026_09_15/26_202609151358568cfkqgDRF0.pdf",
+        "notes": "Document link discovered on official IR index https://www.esmt.com.tw/en/investor/financial. Not yet downloaded; date unknown until verified.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:28:15.208912+00:00",
+        "extracted_characters": 137746
+      },
+      {
+        "kind": "index",
+        "url": "https://www.esmt.com.tw/en/press-room/2026070201?category=all",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:13.504606+00:00",
+        "extracted_characters": 3563
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22Elite%20Semiconductor%20Microelectronics%20Technology%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:28:21.808242+00:00",
+        "items": 8
+      },
+      {
+        "kind": "index",
+        "url": "https://www.esmt.com.tw/en/press-room",
+        "notes": "Official product and monthly revenue news.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:15.255252+00:00",
+        "extracted_characters": 4234
+      },
+      {
+        "kind": "index",
+        "url": "https://www.esmt.com.tw/en/investor",
+        "notes": "Overview | Linked by https://www.esmt.com.tw/en/investor/financial",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:17.174660+00:00",
+        "extracted_characters": 3063
+      },
+      {
+        "kind": "index",
+        "url": "https://www.esmt.com.tw/en/esg/report",
+        "notes": "ESG Report | Linked by https://www.esmt.com.tw/en/investor/financial",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:19.132140+00:00",
+        "extracted_characters": 2785
+      },
+      {
+        "kind": "index",
+        "url": "https://www.esmt.com.tw/download/ESMT-AnnualReport2025?open=1",
+        "notes": "https://www.esmt.com.tw/download/ESMT-AnnualReport2025?open=1 | Linked by https://www.esmt.com.tw/en/investor/financial",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:25.868091+00:00",
+        "extracted_characters": 378852
+      },
+      {
+        "kind": "index",
+        "url": "https://www.esmt.com.tw/download/ESMT-AnnualReport2024?open=1",
+        "notes": "https://www.esmt.com.tw/download/ESMT-AnnualReport2024?open=1 | Linked by https://www.esmt.com.tw/en/investor/financial",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:39.593218+00:00",
+        "extracted_characters": 358687
+      }
+    ]
+  },
+  {
+    "ticker": "ENH.OL",
+    "name": "SED Energy Holdings",
+    "origin": "User toy improvement screen 2026-10-21",
+    "sec_cik": null,
+    "sources": [
+      {
+        "kind": "index",
+        "url": "https://www.energyholdings.cy/investors/financial-reports/",
+        "notes": "Official publisher discovery index. Follow linked reports and news; do not treat index text as a full report.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:11.516276+00:00",
+        "extracted_characters": 347
+      },
+      {
+        "kind": "index",
+        "url": "https://live.euronext.com/en/listview/company-press-release/124848",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:11.925629+00:00",
+        "extracted_characters": 16636
+      },
+      {
+        "kind": "index",
+        "url": "https://www.mfn.se/a/energy-holdings/energy-holdings-annual-report-2025",
+        "notes": "Researched issuer or publisher index; discovered through web search on 2026-10-21. Refresh follows bounded relevant links.",
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:13.001785+00:00",
+        "extracted_characters": 10122
+      },
+      {
+        "kind": "news_search",
+        "url": "https://news.google.com/rss/search?q=%22SED%20Energy%20Holdings%22&hl=en-US&gl=US&ceid=US:en",
+        "perspective": "news aggregator / unverified leads",
+        "notes": "Broad news discovery. Snippets only; identity and original publisher must be checked. Syndicated releases are not independent corroboration.",
+        "check": "feed parsed",
+        "checked_at": "2026-10-21T18:28:09.274143+00:00",
+        "items": 91
+      },
+      {
+        "kind": "fred",
+        "url": "DCOILBRENTEU",
+        "relation": "macro",
+        "perspective": "official economic data",
+        "notes": "Brent crude, USD/barrel; offshore investment context.",
+        "check": "fetch failed",
+        "checked_at": "2026-10-21T18:31:15.152047+00:00",
+        "error": "Not an economic CSV"
+      },
+      {
+        "kind": "document",
+        "url": "https://storage.mfn.se/80e0463f-2b37-4cf8-92df-dc459b7122a5/sed-energy-holdings-plc-annual-report-2025.pdf",
+        "notes": "SED Energy Holdings Plc Annual Report 2025 | Linked by https://www.mfn.se/a/energy-holdings/energy-holdings-annual-report-2025",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:28:19.252736+00:00",
+        "extracted_characters": 278088
+      },
+      {
+        "kind": "index",
+        "url": "https://www.energyholdings.cy/investors/",
+        "notes": "Investors | Linked by https://www.energyholdings.cy/investors/financial-reports/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:13.514414+00:00",
+        "extracted_characters": 996
+      },
+      {
+        "kind": "index",
+        "url": "https://www.energyholdings.cy/investors/share-informaton/",
+        "notes": "Share information | Linked by https://www.energyholdings.cy/investors/financial-reports/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:14.036990+00:00",
+        "extracted_characters": 643
+      },
+      {
+        "kind": "index",
+        "url": "https://www.energyholdings.cy/investors/share-informaton/shareholders/",
+        "notes": "Shareholders | Linked by https://www.energyholdings.cy/investors/financial-reports/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:14.526562+00:00",
+        "extracted_characters": 452
+      },
+      {
+        "kind": "index",
+        "url": "https://www.energyholdings.cy/investors/share-informaton/shareholderdistributions/",
+        "notes": "Shareholder distributions | Linked by https://www.energyholdings.cy/investors/financial-reports/",
+        "auto_discovered": true,
+        "check": "thin page / coverage gap",
+        "checked_at": "2026-10-21T18:31:14.913497+00:00",
+        "extracted_characters": 230
+      },
+      {
+        "kind": "document",
+        "url": "https://www.energyholdings.cy/files/energydrilling.pdf",
+        "notes": "PDF | Linked by https://www.energyholdings.cy/investors/financial-reports/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:16.641221+00:00",
+        "extracted_characters": 117528
+      },
+      {
+        "kind": "document",
+        "url": "https://www.energyholdings.cy/files/Reports/sed-energy-holdings-plc-q2-2026-report-1.pdf",
+        "notes": "Report | Linked by https://www.energyholdings.cy/investors/",
+        "auto_discovered": true,
+        "check": "fetch failed",
+        "checked_at": "2026-10-21T18:31:20.952670+00:00",
+        "error": "cryptography>=3.1 is required for AES algorithm"
+      },
+      {
+        "kind": "document",
+        "url": "https://www.energyholdings.cy/files/Reports/sed-energy-holdings-plc-q2-2026-presentation.pdf",
+        "notes": "Presentation | Linked by https://www.energyholdings.cy/investors/",
+        "auto_discovered": true,
+        "check": "fetch failed",
+        "checked_at": "2026-10-21T18:31:23.645863+00:00",
+        "error": "cryptography>=3.1 is required for AES algorithm"
+      },
+      {
+        "kind": "document",
+        "url": "https://www.energyholdings.cy/files/presentations/2026/energy_holdings_company-presentation-september-2026.pdf",
+        "notes": "Download presentation | Linked by https://www.energyholdings.cy/investors/",
+        "auto_discovered": true,
+        "check": "retrieved",
+        "checked_at": "2026-10-21T18:31:27.609239+00:00",
+        "extracted_characters": 32292
+      }
+    ]
+  }
+]
