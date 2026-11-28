@@ -159,7 +159,9 @@ pick = st.dataframe(
                    'Criteria': '; '.join(s['criteria'])} for s in ps.SCREENS]),
     hide_index=True, width='stretch', height=35 * (len(ps.SCREENS) + 1) + 3,
     on_select='rerun', selection_mode='single-row', key='primary_list',
-    column_config={'#': st.column_config.TextColumn(width='small'), 'Screen': st.column_config.TextColumn(width='medium'),
+    column_config={'#': st.column_config.TextColumn(width=40),
+                   # wide enough for the longest screen name, so names are never cut off
+                   'Screen': st.column_config.TextColumn(width=min(460, 30 + 8 * max(len(s['name']) for s in ps.SCREENS))),
                    'Names': st.column_config.NumberColumn(width='small'), 'Criteria': st.column_config.TextColumn(width='large')})
 if pick.selection.rows:
     st.session_state['primary_selected'] = pick.selection.rows[0]
@@ -185,4 +187,6 @@ with st.container(border=True):
         show(load(str(etfs), etfs.stat().st_mtime), 'primary_etfs')
 
 with st.expander('Strategies not screened here'):
-    st.dataframe(pd.DataFrame(ps.NOT_SCREENED, columns=['#', 'Strategy', 'Status']), hide_index=True, width='stretch')
+    st.dataframe(pd.DataFrame(ps.NOT_SCREENED, columns=['#', 'Strategy', 'Status']), hide_index=True, width='stretch',
+                 column_config={'#': st.column_config.TextColumn(width=40),
+                                'Strategy': st.column_config.TextColumn(width=min(460, 30 + 8 * max((len(str(r[1])) for r in ps.NOT_SCREENED), default=10)))})

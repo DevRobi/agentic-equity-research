@@ -92,10 +92,11 @@ def screeners():
                        'Criteria': '; '.join(s['criteria'])} for s in screens]),
         hide_index=True, width='stretch', height=35 * (len(screens) + 1) + 3,
         on_select='rerun', selection_mode='single-row', key='screen_list',
-        column_config={'#': st.column_config.NumberColumn(width='small'),
-                       'Screener': st.column_config.TextColumn(width='medium'),
-                       'Names': st.column_config.NumberColumn(width='small'),
-                       'Result date': st.column_config.TextColumn(width='small'),
+        column_config={'#': st.column_config.NumberColumn(width=40),
+                       # wide enough for the longest screener name and a full date, so neither is cut off
+                       'Screener': st.column_config.TextColumn(width=min(460, 30 + 8 * max((len(s['name']) for s in screens), default=10))),
+                       'Names': st.column_config.NumberColumn(width=70),
+                       'Result date': st.column_config.TextColumn(width=110),
                        'Status': st.column_config.TextColumn(width='small'),
                        'Criteria': st.column_config.TextColumn(width='large')})
     rows = pick.selection.rows
