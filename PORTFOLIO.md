@@ -37,8 +37,8 @@ claude   # then /research-memo OMER: research in Claude Code, no API cost
 
 ## Best views to screenshot
 
-- **Research results**: the sortable table, then OMER's memo: KPIs, value-vs-price bars, FCFF fan, sources.
-- `examples/OMER_2026-06-01_memo.html`: the exported one-pager.
+- **Research results**: the sortable table, then AMRZ's memo: KPIs, value-vs-price bars, FCFF fan, sources.
+- `examples/AMRZ_2026-11-25_memo.html`: the exported one-pager.
 - **Quality screen**, "Show only below 10×" on.
 
 ## Stack

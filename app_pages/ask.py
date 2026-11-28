@@ -53,7 +53,7 @@ def recorded_answers():
         return
     companies = sorted({t for e in examples for t in e['tickers']})
     chosen = st.multiselect('Companies', companies, placeholder='All recorded companies', key='ask_tickers')
-    st.caption(f"{len(examples)} answers recorded from the running app on {examples[0].get('recorded_at', '?')} · "
+    st.caption(f"{len(examples)} answer{'' if len(examples) == 1 else 's'} recorded from the running app on {examples[0].get('recorded_at', '?')} · "
                f"model: {examples[0].get('model') or 'Claude'} via Claude Code")
     for turn in examples:
         if chosen and not set(turn['tickers']) & set(chosen):

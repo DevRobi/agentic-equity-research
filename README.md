@@ -11,7 +11,7 @@ New agentic research values a forward business transition over ten explicit fore
 - [PORTFOLIO.md](PORTFOLIO.md) — short overview: what this is and how I use it.
 - `equity_research/` — the package (CLI: `python3 -m equity_research --help`); `streamlit_app.py` — the web app; `tests/` — unittest suite.
 - `docs/` — design and workflow notes: [research contract](docs/agentic_research_contract.md), [investing process](docs/investing_process_v0.md), [technical architecture](docs/technical_architecture_v0.md), [data and AI plan](docs/equity_research_v0_data_and_ai.md), [screener spec](docs/ai_screener_spec.md), [Capital IQ export guide](docs/CAPITAL_IQ_EXPORT_GUIDE.md), [event sources](docs/EVENT_SOURCES.md), [disclosure workflow](docs/DISCLOSURE_WORKFLOW.md), [improvement workflow](docs/IMPROVEMENT_WORKFLOW.md), [retrieval](docs/RETRIEVAL_WORKFLOW.md), [free news](docs/FREE_NEWS_WORKFLOW.md), [institutional source map](docs/INSTITUTIONAL_SOURCE_MAP.md), [research prompts](docs/RESEARCH_PROMPTS.md), [source coverage export](docs/SOURCE_COVERAGE.md).
-- `examples/` — a rendered one-page memo (`OMER_2026-06-01_memo.html`, historical replay) and the original synthetic two-lane report.
+- `examples/` — a rendered one-page memo (`AMRZ_2026-11-25_memo.html`, Amrize) and the original synthetic two-lane report.
 - `outputs/` — saved research runs and their databases (local data, not in this public repo; the live snapshot includes a few).
 
 ### One-page memo and memo viewer

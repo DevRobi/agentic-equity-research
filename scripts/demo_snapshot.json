@@ -1,15 +1,11 @@
 {
- "_comment": "Runs copied into the static demo by scripts/export_demo_snapshot.py. {data} = --data-dir, {project} = --project, {repo} = this checkout.",
+ "_comment": "Runs copied into the static demo by scripts/export_demo_snapshot.py. {data} = --data-dir, {project} = --project, {repo} = this checkout. The main workspace adds no memos; it supplies the quality-screen lists.",
  "workspaces": [
-  {"name": "EquityResearch", "label": "Research run", "db": "{data}/research.sqlite3", "tickers": ["TKR", "RBC"],
+  {"name": "EquityResearch", "label": "Research run", "db": "{data}/research.sqlite3", "tickers": [],
    "tables": ["quality_watchlist", "quality_imports"]},
-  {"name": "EquityResearch-test10", "label": "Research run", "db": "{data}-test10/research.sqlite3", "tickers": ["AMRZ", "PESI"]},
-  {"name": "EquityResearch-TPB_2026-11-24", "label": "Research run (cutoff 2026-11-24)",
-   "db": "{project}/outputs/historical-tests/runs/TPB_2026-11-24_ae9130bc73/research.sqlite3", "tickers": ["TPB"]},
-  {"name": "EquityResearch-OMER_replay_2026-06-01", "label": "Historical replay (cutoff 2026-06-01)",
-   "db": "{project}/outputs/historical-tests/runs/OMER_2026-06-01_0196a563f8/research.sqlite3", "tickers": ["OMER"]}
+  {"name": "EquityResearch-test10", "label": "Research run", "db": "{data}-test10/research.sqlite3", "tickers": ["AMRZ"]}
  ],
  "ask_answers": "{repo}/examples/demo_ask_answers.json",
  "log": {"path": "{data}-test10/research-logs/AMRZ.log", "ticker": "AMRZ"},
- "samples": ["TPB", "OMER", "AMRZ"]
+ "samples": ["AMRZ"]
 }

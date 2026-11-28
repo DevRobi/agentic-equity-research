@@ -269,6 +269,7 @@ def main(argv=None):
         path = export_workspace(workspace, values, snapshot, omitted, memos)
         dbs.update({t: path for t in workspace['tickers']})
     answers = json.loads(Path(expand(spec['ask_answers'], values)).read_text())
+    answers = [a for a in answers if set(a.get('tickers') or ()) <= set(dbs)]  # only companies with a memo in the demo
     (snapshot / 'ask_examples.json').write_text(json.dumps(sanitize_answers(answers, omitted), ensure_ascii=False))
     if spec.get('log'):
         (snapshot / 'research_log.txt').write_text(clean_log(expand(spec['log']['path'], values)))

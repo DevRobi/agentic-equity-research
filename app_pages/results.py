@@ -36,7 +36,8 @@ def results():
     for r in rows:
         r['date'] = (r['created_at'] or '')[:10]
     dates = sorted({r['date'] for r in rows}, reverse=True)
-    st.caption(f'{len(rows)} memos across {len(dates)} days. Each date keeps the memos written that day; '
+    st.caption(f"{len(rows)} memo{'' if len(rows) == 1 else 's'} across {len(dates)} day{'' if len(dates) == 1 else 's'}. "
+               'Each date keeps the memos written that day; '
                'a later run of the same company does not remove earlier ones.')
 
     for i, day in enumerate(dates):
